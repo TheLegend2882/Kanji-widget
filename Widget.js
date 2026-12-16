@@ -116,9 +116,9 @@ switch (state) {
             feedback.centerAlignContent()
 
             feedback.addSpacer()
-                feedback.addButton("✔️",{id:"Good"})
+                feedback.addButton("✔",{id:"Good"})
             feedback.addSpacer()
-                feedback.addButton("✖️",{id:"Bad"})
+                feedback.addButton("✘",{id:"Bad"})
             feedback.addSpacer()
             
 
