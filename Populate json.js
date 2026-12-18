@@ -8,7 +8,7 @@ function writeData() {
         return
     }
     else {
-        console.log(`added ${newData.length} new kanji`)
+        console.log(`No unseen kanji left, added ${newData.length} new kanji`)
         kanjiList.fresh = newData
         fm.writeString(path,JSON.stringify(kanjiList))
     }
