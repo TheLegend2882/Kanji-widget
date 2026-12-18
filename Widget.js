@@ -11,26 +11,37 @@
 //write code for refreshing
 
 
-const kanji = "海"
-const kunyomi = "うみ"
-const onyomi = "カイ"
-const english = "Ocean"
+// const kanji = "海"
+// const kunyomi = "うみ"
+// const onyomi = "カイ"
+// const english = "Ocean"
 
 
 const writeData = {
     "state" : 1,
-    "refresh" : Date.now() - 60 * 60 * 1000
+    "refresh" : Date.now() + 60 * 60 * 1000,
+
+    "id": 1,
+    "kanji" : "海",
+    "kunyomi" : "うみ",
+    "onyomi" : "カイ",
+    "english" : "Ocean"
 }
 
 // #region import files 
     const fm = FileManager.local()
     const path = fm.joinPath(fm.documentsDirectory(),"state.json")
-    fm.writeString(path,JSON.stringify(writeData))
+    // fm.writeString(path,JSON.stringify(writeData))
 
     const data = JSON.parse(fm.readString(path))
     console.log(Date.now(), data.refresh)
+
+    const kanjiList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
 // #endregion
 
+
+//temporary RNG
+    const tempId = Math.round(Math.random() * 799) 
 
 
 //check if the widget should be Reset
@@ -38,9 +49,21 @@ if (data.refresh < Date.now()) {
     //pick a new kanji and reset the state
     console.log("time to refresh")
     data.state = 1
+    data.refresh = Date.now() + 60 * 60 * 1000,
+
+    
+    console.log(kanjiList.fresh[tempId].id)
+    data.id = kanjiList.fresh[tempId].id
+    data.kanji = kanjiList.fresh[tempId].kanji
+    data.kunyomi = kanjiList.fresh[tempId].kunyomi
+    data.onyomi = kanjiList.fresh[tempId].onyomi
+    data.english = kanjiList.fresh[tempId].english
 }
 
-
+const kanji = data.kanji
+const kunyomi = data.kunyomi
+const onyomi = data.onyomi
+const english = data.english
 
 function displayKanji(kanji,vertstack) {
     const kanjirow = vertstack.addStack()
@@ -88,15 +111,11 @@ if (args.widgetAction?.id === "Reveal") {
 }
 else if (args.widgetAction?.id === "Good") {
     data.state = 3
-    console.log(data.refresh)
-    data.refresh = Date.now() + 60 * 60 * 1000
-    console.log(data.refresh)
     fm.writeString(path,JSON.stringify(data))
     //code to update frequency
 }
 else if (args.widgetAction?.id === "Bad") {
     data.state = 3
-    data.refresh = Date.now() + 60 * 60 * 1000
     fm.writeString(path,JSON.stringify(data))
     //code to update frequency
 }
@@ -141,9 +160,9 @@ switch (data.state) {
             feedback.centerAlignContent()
 
             feedback.addSpacer()
-                feedback.addButton("✔",{id:"Good"})
+                feedback.addButton("✔️",{id:"Good"})
             feedback.addSpacer()
-                feedback.addButton("✘",{id:"Bad"})
+                feedback.addButton("✖️",{id:"Bad"})
             feedback.addSpacer()
             
 
