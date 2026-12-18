@@ -16,13 +16,31 @@ const kunyomi = "うみ"
 const onyomi = "カイ"
 const english = "Ocean"
 
+
+const writeData = {
+    "state" : 1,
+    "refresh" : Date.now() - 60 * 60 * 1000
+}
+
 // #region import files 
     const fm = FileManager.local()
     const path = fm.joinPath(fm.documentsDirectory(),"state.json")
-    // fm.writeString(path,JSON.stringify({"state":2}))
+    fm.writeString(path,JSON.stringify(writeData))
 
-    const state = JSON.parse(fm.readString(path)).state
+    const data = JSON.parse(fm.readString(path))
+    console.log(Date.now(), data.refresh)
 // #endregion
+
+
+
+//check if the widget should be Reset
+if (data.refresh < Date.now()) {
+    //pick a new kanji and reset the state
+    console.log("time to refresh")
+    data.state = 1
+}
+
+
 
 function displayKanji(kanji,vertstack) {
     const kanjirow = vertstack.addStack()
@@ -65,14 +83,21 @@ function displayKana(kana,vertstack) {
 
 
 if (args.widgetAction?.id === "Reveal") {
-    fm.writeString(path,JSON.stringify({"state":2}))
+    data.state = 2
+    fm.writeString(path,JSON.stringify(data))
 }
 else if (args.widgetAction?.id === "Good") {
-    fm.writeString(path,JSON.stringify({"state":3}))
+    data.state = 3
+    console.log(data.refresh)
+    data.refresh = Date.now() + 60 * 60 * 1000
+    console.log(data.refresh)
+    fm.writeString(path,JSON.stringify(data))
     //code to update frequency
 }
 else if (args.widgetAction?.id === "Bad") {
-    fm.writeString(path,JSON.stringify({"state":3}))
+    data.state = 3
+    data.refresh = Date.now() + 60 * 60 * 1000
+    fm.writeString(path,JSON.stringify(data))
     //code to update frequency
 }
 
@@ -81,7 +106,7 @@ const widget = new ListWidget();
 
 
 
-switch (state) {
+switch (data.state) {
     case 1: {
         displayKanji(kanji,widget)
         console.log("test1")
