@@ -51,13 +51,14 @@ if (data.refresh < Date.now()) {
     data.state = 1
     data.refresh = Date.now() + 60 * 60 * 1000,
 
-    
     console.log(kanjiList.fresh[tempId].id)
     data.id = kanjiList.fresh[tempId].id
     data.kanji = kanjiList.fresh[tempId].kanji
     data.kunyomi = kanjiList.fresh[tempId].kunyomi
     data.onyomi = kanjiList.fresh[tempId].onyomi
     data.english = kanjiList.fresh[tempId].english
+
+    fm.writeString(path,JSON.stringify(data))
 }
 
 const kanji = data.kanji
@@ -163,6 +164,8 @@ switch (data.state) {
                 feedback.addButton("✔️",{id:"Good"})
             feedback.addSpacer()
                 feedback.addButton("✖️",{id:"Bad"})
+            feedback.addSpacer()
+                displayEnglish("1st appearance",feedback)
             feedback.addSpacer()
             
 
