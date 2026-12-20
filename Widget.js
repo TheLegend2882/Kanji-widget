@@ -4,22 +4,17 @@
 // structure:
 // json to keep all kanji
 // json to remember which kanji is currently selected and its state
+// upon appearance edit familiarity
 
+//quirk: widget refreshes after every button press
 
-//to do:
-//build the json for storing kanji
-//write code for refreshing
-
-
-// const kanji = "海"
-// const kunyomi = "うみ"
-// const onyomi = "カイ"
-// const english = "Ocean"
 
 
 const writeData = {
     "state" : 1,
     "refresh" : Date.now() - 60 * 60 * 1000,
+    "rank" : "fresh",
+    "pos" : 1,
 
     "id": 1,
     "kanji" : "海",
@@ -34,38 +29,80 @@ const writeData = {
 
     const data = JSON.parse(fm.readString(path))
     console.log(data)
-
 // #endregion
 
 
-//temporary RNG
-    const tempId = Math.round(Math.random() * 499) + 1
+//temporary RNG for weighted selection, NEED TO ACCOUNT FOR EMPTY
+//rolls every refresh, but should only be effective when new kanji is selected
+
+function randomRank() {
+    const weight = Math.random()
+    let listLength, kanjiList
+
+    if (weight <= 0.4) {
+        console.log("fresh tier")
+        kanjiList = fullList.fresh
+        listLength = fullList.info.rank_4_count
+        data.rank = "fresh"
+    }
+    else if (weight <= 0.7) {
+        console.log("unfamiliar tier")
+        kanjiList = fullList.unfamiliar
+        listLength = fullList.info.rank_3_count
+        data.rank = "unfamiliar"
+    }
+    else if (weight <= 0.9) {
+        console.log("normal tier")
+        kanjiList = fullList.normal
+        listLength = fullList.info.rank_2_count
+        data.rank = "normal"
+    }
+    else if (weight <= 1.0) {
+        console.log("familiar tier")
+        kanjiList = fullList.familiar
+        listLength = fullList.info.rank_1_count
+        data.rank = "familiar"
+    }
+
+    return (listList,kanjiList)
+}
+
 
 
 //check if the widget should be reset
 if (data.refresh < Date.now()) {
+
     //read the kanji json
-    const kanjiList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
+    const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
+
+    //select tier class
+    const listLength=500, kanjiList=fullList.fresh
+    // const (listLength,kanjiList) = randomRank()
+
+    //random kanji from selected rank list
+    const randID = Math.floor(Math.random() * (listLength))
+
 
     //pick a new kanji and reset the state
     console.log("time to refresh")
     data.state = 1
     data.refresh = Date.now() + 60 * 60 * 1000,
+    data.pos = randID 
 
-    console.log(kanjiList.fresh[tempId].id)
-    data.id = kanjiList.fresh[tempId].id
-    data.kanji = kanjiList.fresh[tempId].kanji
-    data.reading = kanjiList.fresh[tempId].reading
-    data.english = kanjiList.fresh[tempId].english
-    data.appearance = kanjiList.fresh[tempId].appearance
-//prefix ++ to count appearances
+    console.log(kanjiList[randID].id,fullList[data.rank][data.pos].id)
+
+    data.id = kanjiList[randID].id
+    data.kanji = kanjiList[randID].kanji
+    data.reading = kanjiList[randID].reading
+    data.english = kanjiList[randID].english
+    data.appearance = kanjiList[randID].appearance
 
     fm.writeString(path,JSON.stringify(data))
 }
 
 const kanji = data.kanji
 const kana = data.reading
-const english = data.english[0].toUpperCase() + data.english.splice(1)
+const english = data.english[0].toUpperCase() + data.english.slice(1)
 const appearance = data.appearance
 
 function displayKanji(kanji,vertstack,size) {
@@ -99,7 +136,7 @@ function displayKana(kana,vertstack,size) {
         kanarow.addSpacer()
         const kanatext = kanarow.addText(kana)
             kanatext.font = new Font("hiraginoSans-W4",size)
-            kanatext.lineLimit = 0
+            kanatext.lineLimit = 1
             kanatext.minimumScaleFactor = 0.25
             kanatext.leftAlignText()
         kanarow.addSpacer()
@@ -115,14 +152,80 @@ if (args.widgetAction?.id === "Reveal") {
 }
 else if (args.widgetAction?.id === "Good") {
     data.state = 3
+    
+    //read the kanji json
+    const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
+
+    //increment appearance
+    fullList[data.rank][data.pos].appearance++
+
+    //promote rank of kanji
+    if (data.rank!="familiar") {
+        const ranks = ["fresh","unfamiliar","normal","familiar"]
+        const rankCount = ["rank_4_count","rank_3_count","rank_2_count","rank_1_count"]
+        const currentRankPos = ranks.indexOf(data.rank) //returns position in array       
+        const listLength = fullList.info[rankCount[currentRankPos]]
+        console.log("swapping and popping for promote")
+
+        //swap temp with last element to pop in O(1)
+        const temp = fullList[data.rank][data.pos]
+        fullList[data.rank][data.pos] = fullList[data.rank][listLength-1]
+
+        //pop last element without swapping temp in
+        fullList[data.rank].pop()
+        fullList.info[rankCount[currentRankPos]]--
+
+        //append temp to next rank
+        fullList[ranks[currentRankPos+1]].push(temp)
+        fullList.info[rankCount[currentRankPos+1]]++
+
+        //update data rank and pos
+        data.rank = ranks[currentRankPos+1]
+        data.pos = fullList[data.rank].length - 1
+    }
+
     fm.writeString(path,JSON.stringify(data))
-    //code to update frequency
+    fm.writeString(fm.joinPath(fm.documentsDirectory(),"kanji.json"),JSON.stringify(fullList))
 }
+
 else if (args.widgetAction?.id === "Bad") {
     data.state = 3
+
+    //read the kanji json
+    const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
+
+    //increment appearance
+    fullList[data.rank][data.pos].appearance++
+
+    //demote rank of kanji
+    if (data.rank!="fresh") {
+        const ranks = ["fresh","unfamiliar","normal","familiar"]
+        const rankCount = ["rank_4_count","rank_3_count","rank_2_count","rank_1_count"]
+        const currentRankPos = ranks.indexOf(data.rank) //returns position in array       
+        const listLength = fullList.info[rankCount[currentRankPos]]
+        console.log("swapping and popping for demote")
+
+        //swap temp with last element to pop in O(1)
+        const temp = fullList[data.rank][data.pos]
+        fullList[data.rank][data.pos] = fullList[data.rank][listLength-1]
+
+        //pop last element without swapping temp in
+        fullList[data.rank].pop()
+        fullList.info[rankCount[currentRankPos]]--
+
+        //append temp to PREV rank
+        fullList[ranks[currentRankPos-1]].push(temp)
+        fullList.info[rankCount[currentRankPos-1]]++
+
+        //update data rank and pos
+        data.rank = ranks[currentRankPos-1]
+        data.pos = fullList[data.rank].length - 1
+    }
+
     fm.writeString(path,JSON.stringify(data))
-    //code to update frequency
+    fm.writeString(fm.joinPath(fm.documentsDirectory(),"kanji.json"),JSON.stringify(fullList))
 }
+
 
 
 const widget = new ListWidget();
@@ -218,7 +321,6 @@ function displayLockScreen() {
     }
 }
 
-
 function displayHomeScreen() {
     switch (data.state) {
         case 1: {
@@ -228,13 +330,18 @@ function displayHomeScreen() {
                 check.layoutVertically()
 
                 check.addSpacer()
-                    displayKanji(kanji,check,80)
+                    displayKanji(kanji,check,45)
                 check.addSpacer()
                     const button = check.addStack() //horizontal stack for centering
                         button.addSpacer()
                         button.addButton("Show",{id:"Reveal"})
                         button.addSpacer()
-                check.addSpacer()
+                check.addSpacer(5)
+
+                    const count = check.addStack()
+                    count.addSpacer()
+                        count.addText(`Seen: ${appearance} `).font = Font.systemFont(9)
+
             break;
         }
 
@@ -243,21 +350,18 @@ function displayHomeScreen() {
             const sides = widget.addStack()
             //horizontal stacking
             sides.centerAlignContent()
-//             sides.addSpacer()
             
             const answer = sides.addStack()
                 answer.layoutVertically()
                 answer.centerAlignContent()
 
                 answer.addSpacer()
-                    displayKana(kana,answer,20)
+                    displayKana(kana,answer,15)
                 answer.addSpacer(3)
-                    displayKanji(kanji,answer,60)
+                    displayKanji(kanji,answer,50)
                 answer.addSpacer(5)
-                    displayEnglish(english,answer,20)
+                    displayEnglish(english,answer,10)
                 answer.addSpacer()
-            
-//             sides.addSpacer(10)
 
             //take feedback using buttons
             const feedback = sides.addStack()
@@ -266,47 +370,28 @@ function displayHomeScreen() {
 
                 feedback.addSpacer()
                     feedback.addButton("✔️",{id:"Good"})
-                feedback.addSpacer(2)
+                feedback.addSpacer(5)
                     feedback.addButton("✖️",{id:"Bad"})
                 feedback.addSpacer()
-                
 
-            
-//             sides.addSpacer()
-            
             break;
         }
 
         case 3: {
             console.log("test3")
-            const sides = widget.addStack()
-            //horizontal stacking
-            sides.centerAlignContent()
-            sides.addSpacer()
 
-            const words = sides.addStack()
+            const words = widget.addStack()
                 words.layoutVertically()
                 words.centerAlignContent()
 
-//                 words.addSpacer()            
+                words.addSpacer()            
                     displayKana(kana,words,15) //FURIGANA
-                words.addSpacer(3)
+                words.addSpacer(5)
                     displayKanji(kanji,words,40) //KANJI
-//                 words.addSpacer()
+                words.addSpacer()
+                    displayEnglish(english,words,15)
+                words.addSpacer(15)
 
-            sides.addSpacer(0)
-            // words.backgroundColor = Color.green()
-
-            const meaning = sides.addStack()
-                meaning.layoutVertically() //vertical stack
-                meaning.centerAlignContent()
-                
-                meaning.addSpacer()
-                    displayEnglish(english,meaning,15)
-                meaning.addSpacer()
-
-//             sides.addSpacer()
-            // reading.backgroundColor = Color.green();
             break;
         }
 
