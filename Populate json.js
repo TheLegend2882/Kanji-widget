@@ -1,6 +1,9 @@
+
+const fm = FileManager.local()
+const path = fm.joinPath(fm.documentsDirectory(),"kanji.json")
+
+//adds new entries to existing JSON
 function writeData() {
-    const fm = FileManager.local()
-    const path = fm.joinPath(fm.documentsDirectory(),"kanji.json")
     const kanjiList = JSON.parse(fm.readString(path))
 
     if (kanjiList.fresh.length!=0) {
@@ -14,6 +17,19 @@ function writeData() {
     }
 }
 
+//REMOVES ALL EXISTING DATA
+function nukeData() {
+    fm.writeString(path,JSON.stringify(resetData))
+}
+
+//format: only kanji entries
 // newData = {}
 
+
+//format: entire json including overview stats
+// resetData = {}
+
+
+
 writeData()
+//nukeData()
