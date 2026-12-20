@@ -23,8 +23,7 @@ const writeData = {
 
     "id": 1,
     "kanji" : "海",
-    "kunyomi" : "うみ",
-    "onyomi" : "カイ",
+    "reading" : "うみ,カイ",
     "english" : "Ocean"
 }
 
@@ -34,18 +33,20 @@ const writeData = {
     // fm.writeString(path,JSON.stringify(writeData))
 
     const data = JSON.parse(fm.readString(path))
-    console.log(Date.now(), data.refresh)
+    console.log(data)
 
-    const kanjiList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
 // #endregion
 
 
 //temporary RNG
-    const tempId = Math.round(Math.random() * 799) 
+    const tempId = Math.round(Math.random() * 499) + 1
 
 
-//check if the widget should be Reset
+//check if the widget should be reset
 if (data.refresh < Date.now()) {
+    //read the kanji json
+    const kanjiList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
+
     //pick a new kanji and reset the state
     console.log("time to refresh")
     data.state = 1
@@ -54,7 +55,7 @@ if (data.refresh < Date.now()) {
     console.log(kanjiList.fresh[tempId].id)
     data.id = kanjiList.fresh[tempId].id
     data.kanji = kanjiList.fresh[tempId].kanji
-    data.kunyomi = kanjiList.fresh[tempId].reading
+    data.reading = kanjiList.fresh[tempId].reading
     data.english = kanjiList.fresh[tempId].english
     data.appearance = kanjiList.fresh[tempId].appearance
 //prefix ++ to count appearances
@@ -64,54 +65,48 @@ if (data.refresh < Date.now()) {
 
 const kanji = data.kanji
 const kana = data.reading
-const english = data.english
+const english = data.english[0].toUpperCase() + data.english.splice(1)
 const appearance = data.appearance
 
-function displayKanji(kanji,vertstack) {
+function displayKanji(kanji,vertstack,size) {
     const kanjirow = vertstack.addStack()
         kanjirow.addSpacer()
         const kanjitext = kanjirow.addText(kanji) 
-            kanjitext.font = new Font("hiraginoSans-W6",40)
+            kanjitext.font = new Font("hiraginoSans-W6",size)
             kanjitext.lineLimit = 1
-            kanjitext.minimumScaleFactor = 0.5
+            kanjitext.minimumScaleFactor = 0.25
             kanjitext.centerAlignText()
         kanjirow.addSpacer()
 
     return kanjitext;
 }
 
-function displayEnglish(english,vertstack) {
+function displayEnglish(english,vertstack,size) {
     const englishrow = vertstack.addStack()
             englishrow.addSpacer()
             const englishtext = englishrow.addText(english)
-                englishtext.font = Font.semiboldSystemFont(10)
+                englishtext.font = Font.semiboldSystemFont(size)
                 englishtext.lineLimit = 0
-                englishtext.minimumScaleFactor = 0.5
+                englishtext.minimumScaleFactor = 0.25
                 englishtext.leftAlignText()
             englishrow.addSpacer()
 
     return englishtext;
 }
 
-function displayKana(kana,vertstack) {
+function displayKana(kana,vertstack,size) {
     const kanarow = vertstack.addStack()
         kanarow.addSpacer()
         const kanatext = kanarow.addText(kana)
-            kanatext.font = new Font("hiraginoSans-W4",20)
+            kanatext.font = new Font("hiraginoSans-W4",size)
             kanatext.lineLimit = 0
-            kanatext.minimumScaleFactor = 0.5
+            kanatext.minimumScaleFactor = 0.25
             kanatext.leftAlignText()
         kanarow.addSpacer()
     
     return kanatext;
 }
 
-function displayCenterElement(element,horistack) {
-    const row = horistack.addStack()
-        row.addSpacer()
-            row.addText(element)
-        row.addSpacer()
-}
 
 
 if (args.widgetAction?.id === "Reveal") {
@@ -135,9 +130,9 @@ const isLockScreen = config.widgetFamily?.startsWith("accessory");
 if (isLockScreen) {
     displayLockScreen()
 }
-// else {
-//     displayHomeScreen()
-// }
+else {
+    displayHomeScreen()
+}
 //display must switch depending on home or lock screen
 
 
@@ -147,11 +142,15 @@ function displayLockScreen() {
             console.log("test1")
             const check = widget.addStack()
                 check.centerAlignContent()
+                check.layoutVertically()
 
                 check.addSpacer()
-                    displayKanji(kanji,check)
+                    displayKanji(kanji,check,80)
                 check.addSpacer()
-                    check.addButton("Show",{id:"Reveal"}).Font.semiboldSystemFont(10)
+                    const button = check.addStack() //horizontal stack for centering
+                        button.addSpacer()
+                        button.addButton("Show",{id:"Reveal"})
+                        button.addSpacer()
                 check.addSpacer()
             break;
         }
@@ -161,21 +160,18 @@ function displayLockScreen() {
             const sides = widget.addStack()
             //horizontal stacking
             sides.centerAlignContent()
-            sides.addSpacer()
-            
+
             const answer = sides.addStack()
                 answer.layoutVertically()
                 answer.centerAlignContent()
 
                 answer.addSpacer()
-                    displayKana(reading,answer)
+                    displayKana(kana,answer,20)
+                answer.addSpacer(3)
+                    displayKanji(kanji,answer,60)
+                answer.addSpacer(5)
+                    displayEnglish(english,answer,20)
                 answer.addSpacer()
-                    displayKanji(kanji,answer)
-                answer.addSpacer()
-                    displayEnglish(english,answer)
-                answer.addSpacer()
-            
-            sides.addSpacer(10)
 
             //take feedback using buttons
             const feedback = sides.addStack()
@@ -184,13 +180,99 @@ function displayLockScreen() {
 
                 feedback.addSpacer()
                     feedback.addButton("✔️",{id:"Good"})
+                feedback.addSpacer(2)
+                    feedback.addButton("✖️",{id:"Bad"})
                 feedback.addSpacer()
+            
+            break;
+        }
+
+        case 3: {
+            console.log("test3")
+            const sides = widget.addStack()
+            //horizontal stacking
+            sides.centerAlignContent()
+            sides.addSpacer()
+
+            const words = sides.addStack()
+                words.layoutVertically()
+                words.centerAlignContent()
+    
+                    displayKana(kana,words,15) //FURIGANA
+                words.addSpacer(3)
+                    displayKanji(kanji,words,40) //KANJI
+
+            sides.addSpacer(0)
+
+            const meaning = sides.addStack()
+                meaning.layoutVertically() //vertical stack
+                meaning.centerAlignContent()
+                
+                meaning.addSpacer()
+                    displayEnglish(english,meaning,15)
+                meaning.addSpacer()
+
+            break;
+        }
+
+    }
+}
+
+
+function displayHomeScreen() {
+    switch (data.state) {
+        case 1: {
+            console.log("test1")
+            const check = widget.addStack()
+                check.centerAlignContent()
+                check.layoutVertically()
+
+                check.addSpacer()
+                    displayKanji(kanji,check,80)
+                check.addSpacer()
+                    const button = check.addStack() //horizontal stack for centering
+                        button.addSpacer()
+                        button.addButton("Show",{id:"Reveal"})
+                        button.addSpacer()
+                check.addSpacer()
+            break;
+        }
+
+        case 2: {
+            console.log("test2")
+            const sides = widget.addStack()
+            //horizontal stacking
+            sides.centerAlignContent()
+//             sides.addSpacer()
+            
+            const answer = sides.addStack()
+                answer.layoutVertically()
+                answer.centerAlignContent()
+
+                answer.addSpacer()
+                    displayKana(kana,answer,20)
+                answer.addSpacer(3)
+                    displayKanji(kanji,answer,60)
+                answer.addSpacer(5)
+                    displayEnglish(english,answer,20)
+                answer.addSpacer()
+            
+//             sides.addSpacer(10)
+
+            //take feedback using buttons
+            const feedback = sides.addStack()
+                feedback.layoutVertically()
+                feedback.centerAlignContent()
+
+                feedback.addSpacer()
+                    feedback.addButton("✔️",{id:"Good"})
+                feedback.addSpacer(2)
                     feedback.addButton("✖️",{id:"Bad"})
                 feedback.addSpacer()
                 
 
             
-            sides.addSpacer()
+//             sides.addSpacer()
             
             break;
         }
@@ -206,129 +288,30 @@ function displayLockScreen() {
                 words.layoutVertically()
                 words.centerAlignContent()
 
-                words.addSpacer()            
-                    displayKana(kana,words) //KANJI
-                words.addSpacer(5)
-                    displayKanji(kanji,words) //ENGLISH
-                words.addSpacer()
+//                 words.addSpacer()            
+                    displayKana(kana,words,15) //FURIGANA
+                words.addSpacer(3)
+                    displayKanji(kanji,words,40) //KANJI
+//                 words.addSpacer()
 
-            sides.addSpacer(5)
+            sides.addSpacer(0)
             // words.backgroundColor = Color.green()
 
-            const reading = sides.addStack()
-                reading.layoutVertically()
-                reading.centerAlignContent()
+            const meaning = sides.addStack()
+                meaning.layoutVertically() //vertical stack
+                meaning.centerAlignContent()
                 
-                reading.addSpacer()
-                    displayEnglish(english.reading)
-                reading.addSpacer()
+                meaning.addSpacer()
+                    displayEnglish(english,meaning,15)
+                meaning.addSpacer()
 
-            sides.addSpacer()
+//             sides.addSpacer()
             // reading.backgroundColor = Color.green();
             break;
         }
 
     }
 }
-
-
-// function displayHomeScreen {
-//     switch (data.state) {
-//         case 1: {
-//             console.log("test1")
-//             const check = widget.addStack()
-//                 check.layoutVertically()
-//                 check.centerAlignContent()
-
-//                 check.addSpacer()
-//                     displayKanji(kanji,check)
-//                 check.addSpacer()
-//                     const row  = check.addStack()
-//                     row.addSpacer()
-//                         row.addButton("Reveal",{id:"Reveal"})
-//                     row.addSpacer()
-//                 check.addSpacer()
-//             break;
-//         }
-
-//         case 2: {
-//             console.log("test2")
-//             const sides = widget.addStack()
-//             //horizontal stacking
-//             sides.centerAlignContent()
-//             sides.addSpacer()
-            
-//             const answer = sides.addStack()
-//                 answer.layoutVertically()
-//                 answer.centerAlignContent()
-
-//                 answer.addSpacer()
-//                     displayKana(kunyomi,answer)
-//                 answer.addSpacer()
-//                     displayKana(onyomi,answer)
-//                 answer.addSpacer()
-//                     displayEnglish(english,answer)
-//                 answer.addSpacer()
-            
-//             sides.addSpacer(10)
-
-//             //take feedback using buttons
-//             const feedback = sides.addStack()
-//                 feedback.layoutVertically()
-//                 feedback.centerAlignContent()
-
-//                 feedback.addSpacer()
-//                     feedback.addButton("✔️",{id:"Good"})
-//                 feedback.addSpacer()
-//                     feedback.addButton("✖️",{id:"Bad"})
-//                 feedback.addSpacer()
-//                     displayEnglish("1st appearance",feedback)
-//                 feedback.addSpacer()
-                
-
-            
-//             sides.addSpacer()
-            
-//             break;
-//         }
-
-//         case 3: {
-//             console.log("test3")
-//             const sides = widget.addStack()
-//             //horizontal stacking
-//             sides.centerAlignContent()
-//             sides.addSpacer()
-
-//             const words = sides.addStack()
-//                 words.layoutVertically()
-//                 words.centerAlignContent()
-
-//                 words.addSpacer()            
-//                     displayKanji(kanji,words) //KANJI
-//                 words.addSpacer(5)
-//                     displayEnglish(english,words) //ENGLISH
-//                 words.addSpacer()
-
-//             sides.addSpacer(10)
-//             // words.backgroundColor = Color.green()
-
-//             const reading = sides.addStack()
-//                 reading.layoutVertically()
-//                 reading.centerAlignContent()
-                
-//                 reading.addSpacer()
-//                     displayKana(kunyomi,reading) //KUNYOMI
-//                 reading.addSpacer()
-//                     displayKana(onyomi,reading) //ONYOMI
-//                 reading.addSpacer()
-
-//             sides.addSpacer()
-//             // reading.backgroundColor = Color.green();
-//             break;
-//         }
-
-//     }
-// }
 
 
 Script.setWidget(widget)
