@@ -1,6 +1,6 @@
 {
     "info" : {
-        "total" : 800,
+        "total" : 500,
         "rank_1_count" : 0,
         "rank_2_count" : 0,
         "rank_3_count" : 0,
@@ -16,5603 +16,3503 @@
     "fresh" : [
         {
             "id": 1,
-            "kanji": "日",
-            "kunyomi": "ひ/び/か",
-            "onyomi": "ニチ/ジツ",
-            "english": "day"
+            "kanji": "経験",
+            "reading": "ケイケン",
+            "english": "experience",
+            "appearance": 0
         },
         {
             "id": 2,
-            "kanji": "国",
-            "kunyomi": "くに",
-            "onyomi": "コク",
-            "english": "country"
+            "kanji": "理由",
+            "reading": "リユウ",
+            "english": "reason",
+            "appearance": 0
         },
         {
             "id": 3,
-            "kanji": "会",
-            "kunyomi": "あう/あわせる/あつまる",
-            "onyomi": "カイ/エ",
-            "english": "meeting"
+            "kanji": "原因",
+            "reading": "ゲンイン",
+            "english": "cause",
+            "appearance": 0
         },
         {
             "id": 4,
-            "kanji": "人",
-            "kunyomi": "ひと/と/り",
-            "onyomi": "ジン/ニン",
-            "english": "person"
+            "kanji": "結果",
+            "reading": "ケッカ",
+            "english": "result",
+            "appearance": 0
         },
         {
             "id": 5,
-            "kanji": "年",
-            "kunyomi": "とし",
-            "onyomi": "ネン",
-            "english": "year"
+            "kanji": "予定",
+            "reading": "ヨテイ",
+            "english": "plan",
+            "appearance": 0
         },
         {
             "id": 6,
-            "kanji": "大",
-            "kunyomi": "おお/おおきい/おおいに",
-            "onyomi": "ダイ/タイ",
-            "english": "large"
+            "kanji": "約束",
+            "reading": "ヤクソク",
+            "english": "promise",
+            "appearance": 0
         },
         {
             "id": 7,
-            "kanji": "本",
-            "kunyomi": "もと",
-            "onyomi": "ホン",
-            "english": "book"
+            "kanji": "用事",
+            "reading": "ヨウジ",
+            "english": "errand",
+            "appearance": 0
         },
         {
             "id": 8,
-            "kanji": "中",
-            "kunyomi": "なか/うち/あたる",
-            "onyomi": "チュウ",
-            "english": "in"
+            "kanji": "都合",
+            "reading": "ツゴウ",
+            "english": "availability",
+            "appearance": 0
         },
         {
             "id": 9,
-            "kanji": "長",
-            "kunyomi": "ながい/おさ",
-            "onyomi": "チョウ",
-            "english": "long"
+            "kanji": "機会",
+            "reading": "キカイ",
+            "english": "opportunity",
+            "appearance": 0
         },
         {
             "id": 10,
-            "kanji": "出",
-            "kunyomi": "で/でる/だす",
-            "onyomi": "シュツ/スイ",
-            "english": "exit"
+            "kanji": "場合",
+            "reading": "バアイ",
+            "english": "case",
+            "appearance": 0
         },
         {
             "id": 11,
-            "kanji": "同",
-            "kunyomi": "おなじ",
-            "onyomi": "ドウ",
-            "english": "same"
+            "kanji": "状況",
+            "reading": "ジョウキョウ",
+            "english": "situation",
+            "appearance": 0
         },
         {
             "id": 12,
-            "kanji": "時",
-            "kunyomi": "とき/どき",
-            "onyomi": "ジ",
-            "english": "time"
+            "kanji": "事情",
+            "reading": "ジジョウ",
+            "english": "circumstances",
+            "appearance": 0
         },
         {
             "id": 13,
-            "kanji": "政",
-            "kunyomi": "まつりごと/まん",
-            "onyomi": "セイ/ショウ",
-            "english": "politics"
+            "kanji": "関係",
+            "reading": "カンケイ",
+            "english": "relationship",
+            "appearance": 0
         },
         {
             "id": 14,
-            "kanji": "事",
-            "kunyomi": "こと/つかう/つかえる",
-            "onyomi": "ジ/ズ",
-            "english": "matter"
+            "kanji": "問題",
+            "reading": "モンダイ",
+            "english": "problem",
+            "appearance": 0
         },
         {
             "id": 15,
-            "kanji": "自",
-            "kunyomi": "みずから/おのずから/おのずと",
-            "onyomi": "ジ/シ",
-            "english": "oneself"
+            "kanji": "質問",
+            "reading": "シツモン",
+            "english": "question",
+            "appearance": 0
         },
         {
             "id": 16,
-            "kanji": "行",
-            "kunyomi": "いく/ゆく/ゆき",
-            "onyomi": "コウ/ギョウ",
-            "english": "going"
+            "kanji": "答え",
+            "reading": "こたえ",
+            "english": "answer",
+            "appearance": 0
         },
         {
             "id": 17,
-            "kanji": "社",
-            "kunyomi": "やしろ",
-            "onyomi": "シャ",
-            "english": "company"
+            "kanji": "意見",
+            "reading": "イケン",
+            "english": "opinion",
+            "appearance": 0
         },
         {
             "id": 18,
-            "kanji": "見",
-            "kunyomi": "みる/みえる/みせる",
-            "onyomi": "ケン",
-            "english": "see"
+            "kanji": "考え",
+            "reading": "かんがえ",
+            "english": "idea",
+            "appearance": 0
         },
         {
             "id": 19,
-            "kanji": "月",
-            "kunyomi": "つき",
-            "onyomi": "ゲツ/ガツ",
-            "english": "month"
+            "kanji": "意味",
+            "reading": "イミ",
+            "english": "meaning",
+            "appearance": 0
         },
         {
             "id": 20,
-            "kanji": "分",
-            "kunyomi": "わける/わけ/わかれる",
-            "onyomi": "ブン/フン",
-            "english": "part"
+            "kanji": "説明",
+            "reading": "セツメイ",
+            "english": "explanation",
+            "appearance": 0
         },
         {
             "id": 21,
-            "kanji": "議",
-            "kunyomi": "",
-            "onyomi": "ギ",
-            "english": "deliberation"
+            "kanji": "方法",
+            "reading": "ホウホウ",
+            "english": "method",
+            "appearance": 0
         },
         {
             "id": 22,
-            "kanji": "後",
-            "kunyomi": "のち/あと/うしろ",
-            "onyomi": "ゴ/コウ",
-            "english": "behind"
+            "kanji": "内容",
+            "reading": "ナイヨウ",
+            "english": "content",
+            "appearance": 0
         },
         {
             "id": 23,
-            "kanji": "前",
-            "kunyomi": "まえ",
-            "onyomi": "ゼン",
-            "english": "in front"
+            "kanji": "情報",
+            "reading": "ジョウホウ",
+            "english": "information",
+            "appearance": 0
         },
         {
             "id": 24,
-            "kanji": "民",
-            "kunyomi": "たみ",
-            "onyomi": "ミン",
-            "english": "people"
+            "kanji": "連絡",
+            "reading": "レンラク",
+            "english": "contact",
+            "appearance": 0
         },
         {
             "id": 25,
-            "kanji": "生",
-            "kunyomi": "き/なま/う",
-            "onyomi": "セイ/ショウ",
-            "english": "life"
+            "kanji": "返事",
+            "reading": "ヘンジ",
+            "english": "reply",
+            "appearance": 0
         },
         {
             "id": 26,
-            "kanji": "連",
-            "kunyomi": "つらなる/つらねる/つれる",
-            "onyomi": "レン",
-            "english": "take along"
+            "kanji": "相談",
+            "reading": "ソウダン",
+            "english": "consultation",
+            "appearance": 0
         },
         {
             "id": 27,
-            "kanji": "発",
-            "kunyomi": "たつ/あばく/おこる",
-            "onyomi": "ハツ/ホツ",
-            "english": "departure"
+            "kanji": "確認",
+            "reading": "カクニン",
+            "english": "confirmation",
+            "appearance": 0
         },
         {
             "id": 28,
-            "kanji": "間",
-            "kunyomi": "あいだ/ま/あい",
-            "onyomi": "カン/ケン",
-            "english": "interval"
+            "kanji": "準備",
+            "reading": "ジュンビ",
+            "english": "preparation",
+            "appearance": 0
         },
         {
             "id": 29,
-            "kanji": "対",
-            "kunyomi": "あいて/こたえる/そろい",
-            "onyomi": "タイ/ツイ",
-            "english": "vis-a-vis"
+            "kanji": "予約",
+            "reading": "ヨヤク",
+            "english": "reservation",
+            "appearance": 0
         },
         {
             "id": 30,
-            "kanji": "上",
-            "kunyomi": "うえ/うわ/かみ",
-            "onyomi": "ジョウ/ショウ",
-            "english": "above"
+            "kanji": "受付",
+            "reading": "うけつけ",
+            "english": "reception",
+            "appearance": 0
         },
         {
             "id": 31,
-            "kanji": "部",
-            "kunyomi": "べ",
-            "onyomi": "ブ",
-            "english": "section"
+            "kanji": "案内",
+            "reading": "アンナイ",
+            "english": "guidance",
+            "appearance": 0
         },
         {
             "id": 32,
-            "kanji": "東",
-            "kunyomi": "ひがし",
-            "onyomi": "トウ",
-            "english": "east"
+            "kanji": "注意",
+            "reading": "チュウイ",
+            "english": "caution",
+            "appearance": 0
         },
         {
             "id": 33,
-            "kanji": "者",
-            "kunyomi": "もの",
-            "onyomi": "シャ",
-            "english": "someone"
+            "kanji": "危険",
+            "reading": "キケン",
+            "english": "danger",
+            "appearance": 0
         },
         {
             "id": 34,
-            "kanji": "党",
-            "kunyomi": "なかま/むら",
-            "onyomi": "トウ",
-            "english": "party"
+            "kanji": "安全",
+            "reading": "アンゼン",
+            "english": "safety",
+            "appearance": 0
         },
         {
             "id": 35,
-            "kanji": "地",
-            "kunyomi": "",
-            "onyomi": "チ/ジ",
-            "english": "ground"
+            "kanji": "安心",
+            "reading": "アンシン",
+            "english": "relief",
+            "appearance": 0
         },
         {
             "id": 36,
-            "kanji": "合",
-            "kunyomi": "あい/あう/あわす",
-            "onyomi": "ゴウ/ガッ",
-            "english": "fit"
+            "kanji": "心配",
+            "reading": "シンパイ",
+            "english": "worry",
+            "appearance": 0
         },
         {
             "id": 37,
-            "kanji": "市",
-            "kunyomi": "いち",
-            "onyomi": "シ",
-            "english": "market"
+            "kanji": "気持ち",
+            "reading": "きもち",
+            "english": "feeling",
+            "appearance": 0
         },
         {
             "id": 38,
-            "kanji": "業",
-            "kunyomi": "わざ",
-            "onyomi": "ギョウ/ゴウ",
-            "english": "business"
+            "kanji": "気分",
+            "reading": "キブン",
+            "english": "mood",
+            "appearance": 0
         },
         {
             "id": 39,
-            "kanji": "内",
-            "kunyomi": "うち",
-            "onyomi": "ナイ/ダイ",
-            "english": "inside"
+            "kanji": "気温",
+            "reading": "キオン",
+            "english": "temperature",
+            "appearance": 0
         },
         {
             "id": 40,
-            "kanji": "相",
-            "kunyomi": "あい",
-            "onyomi": "ソウ/ショウ",
-            "english": "inter-"
+            "kanji": "天気予報",
+            "reading": "テンキヨホウ",
+            "english": "weather forecast",
+            "appearance": 0
         },
         {
             "id": 41,
-            "kanji": "方",
-            "kunyomi": "かた/がた",
-            "onyomi": "ホウ",
-            "english": "direction"
+            "kanji": "季節",
+            "reading": "キセツ",
+            "english": "season",
+            "appearance": 0
         },
         {
             "id": 42,
-            "kanji": "定",
-            "kunyomi": "さだめる/さだまる/さだか",
-            "onyomi": "テイ/ジョウ",
-            "english": "determine"
+            "kanji": "景色",
+            "reading": "ケシキ",
+            "english": "scenery",
+            "appearance": 0
         },
         {
             "id": 43,
-            "kanji": "今",
-            "kunyomi": "いま",
-            "onyomi": "コン/キン",
-            "english": "now"
+            "kanji": "場所",
+            "reading": "ばしょ",
+            "english": "place",
+            "appearance": 0
         },
         {
             "id": 44,
-            "kanji": "回",
-            "kunyomi": "まわる/まわり/まわす",
-            "onyomi": "カイ/エ",
-            "english": "-times"
+            "kanji": "近所",
+            "reading": "キンジョ",
+            "english": "neighborhood",
+            "appearance": 0
         },
         {
             "id": 45,
-            "kanji": "新",
-            "kunyomi": "あら/にい/あたらしい",
-            "onyomi": "シン",
-            "english": "new"
+            "kanji": "周り",
+            "reading": "まわり",
+            "english": "surroundings",
+            "appearance": 0
         },
         {
             "id": 46,
-            "kanji": "場",
-            "kunyomi": "ば",
-            "onyomi": "ジョウ/チョウ",
-            "english": "location"
+            "kanji": "途中",
+            "reading": "トチュウ",
+            "english": "on the way",
+            "appearance": 0
         },
         {
             "id": 47,
-            "kanji": "金",
-            "kunyomi": "かね/かな/がね",
-            "onyomi": "キン/コン",
-            "english": "gold"
+            "kanji": "方向",
+            "reading": "ホウコウ",
+            "english": "direction",
+            "appearance": 0
         },
         {
             "id": 48,
-            "kanji": "員",
-            "kunyomi": "",
-            "onyomi": "イン",
-            "english": "employee"
+            "kanji": "距離",
+            "reading": "キョリ",
+            "english": "distance",
+            "appearance": 0
         },
         {
             "id": 49,
-            "kanji": "入",
-            "kunyomi": "いる/いり/いれる",
-            "onyomi": "ニュウ/ジュ",
-            "english": "enter"
+            "kanji": "交通",
+            "reading": "コウツウ",
+            "english": "traffic",
+            "appearance": 0
         },
         {
             "id": 50,
-            "kanji": "選",
-            "kunyomi": "えらぶ",
-            "onyomi": "セン",
-            "english": "elect"
+            "kanji": "交差点",
+            "reading": "コウサテン",
+            "english": "intersection",
+            "appearance": 0
         },
         {
             "id": 51,
-            "kanji": "立",
-            "kunyomi": "たつ/たち/たてる",
-            "onyomi": "リツ/リュウ",
-            "english": "stand up"
+            "kanji": "信号",
+            "reading": "シンゴウ",
+            "english": "traffic light",
+            "appearance": 0
         },
         {
             "id": 52,
-            "kanji": "開",
-            "kunyomi": "ひらく/ひらき/びらき",
-            "onyomi": "カイ",
-            "english": "open"
+            "kanji": "踏切",
+            "reading": "ふみきり",
+            "english": "rail crossing",
+            "appearance": 0
         },
         {
             "id": 53,
-            "kanji": "手",
-            "kunyomi": "て/た",
-            "onyomi": "シュ/ズ",
-            "english": "hand"
+            "kanji": "乗り換え",
+            "reading": "のりかえ",
+            "english": "transfer",
+            "appearance": 0
         },
         {
             "id": 54,
-            "kanji": "米",
-            "kunyomi": "こめ/よね",
-            "onyomi": "ベイ/マイ",
-            "english": "rice"
+            "kanji": "改札口",
+            "reading": "かいさつぐち",
+            "english": "ticket gate",
+            "appearance": 0
         },
         {
             "id": 55,
-            "kanji": "力",
-            "kunyomi": "ちから",
-            "onyomi": "リョク/リキ",
-            "english": "power"
+            "kanji": "運転",
+            "reading": "ウンテン",
+            "english": "driving",
+            "appearance": 0
         },
         {
             "id": 56,
-            "kanji": "学",
-            "kunyomi": "まなぶ",
-            "onyomi": "ガク",
-            "english": "study"
+            "kanji": "駐車場",
+            "reading": "チュウシャジョウ",
+            "english": "parking lot",
+            "appearance": 0
         },
         {
             "id": 57,
-            "kanji": "問",
-            "kunyomi": "とん/とう/とい",
-            "onyomi": "モン",
-            "english": "question"
+            "kanji": "通勤",
+            "reading": "ツウキン",
+            "english": "commute",
+            "appearance": 0
         },
         {
             "id": 58,
-            "kanji": "高",
-            "kunyomi": "たか/たかい/だか",
-            "onyomi": "コウ",
-            "english": "tall"
+            "kanji": "出張",
+            "reading": "シュッチョウ",
+            "english": "business trip",
+            "appearance": 0
         },
         {
             "id": 59,
-            "kanji": "代",
-            "kunyomi": "しろ/かわる/かわり",
-            "onyomi": "ダイ/タイ",
-            "english": "substitute"
+            "kanji": "旅行",
+            "reading": "リョコウ",
+            "english": "travel",
+            "appearance": 0
         },
         {
             "id": 60,
-            "kanji": "明",
-            "kunyomi": "あかり/あかるい/あかるむ",
-            "onyomi": "メイ/ミョウ",
-            "english": "bright"
+            "kanji": "観光",
+            "reading": "カンコウ",
+            "english": "sightseeing",
+            "appearance": 0
         },
         {
             "id": 61,
-            "kanji": "実",
-            "kunyomi": "み/みのる/まこと",
-            "onyomi": "ジツ/シツ",
-            "english": "reality"
+            "kanji": "旅館",
+            "reading": "リョカン",
+            "english": "inn",
+            "appearance": 0
         },
         {
             "id": 62,
-            "kanji": "円",
-            "kunyomi": "まる/まるい/まど",
-            "onyomi": "エン",
-            "english": "circle"
+            "kanji": "荷物",
+            "reading": "にもつ",
+            "english": "luggage",
+            "appearance": 0
         },
         {
             "id": 63,
-            "kanji": "関",
-            "kunyomi": "せき/ぜき/かかわる",
-            "onyomi": "カン",
-            "english": "connection"
+            "kanji": "財布",
+            "reading": "サイフ",
+            "english": "wallet",
+            "appearance": 0
         },
         {
             "id": 64,
-            "kanji": "決",
-            "kunyomi": "きめる/ぎめ/きまる",
-            "onyomi": "ケツ",
-            "english": "decide"
+            "kanji": "現金",
+            "reading": "ゲンキン",
+            "english": "cash",
+            "appearance": 0
         },
         {
             "id": 65,
-            "kanji": "子",
-            "kunyomi": "こ/ね",
-            "onyomi": "シ/ス",
-            "english": "child"
+            "kanji": "料金",
+            "reading": "リョウキン",
+            "english": "fee",
+            "appearance": 0
         },
         {
             "id": 66,
-            "kanji": "動",
-            "kunyomi": "うごく/うごかす",
-            "onyomi": "ドウ",
-            "english": "move"
+            "kanji": "値段",
+            "reading": "ねだん",
+            "english": "price",
+            "appearance": 0
         },
         {
             "id": 67,
-            "kanji": "京",
-            "kunyomi": "みやこ",
-            "onyomi": "キョウ/ケイ",
-            "english": "capital"
+            "kanji": "割引",
+            "reading": "わりびき",
+            "english": "discount",
+            "appearance": 0
         },
         {
             "id": 68,
-            "kanji": "全",
-            "kunyomi": "まったく/すべて",
-            "onyomi": "ゼン",
-            "english": "whole"
+            "kanji": "お釣り",
+            "reading": "おつり",
+            "english": "change",
+            "appearance": 0
         },
         {
             "id": 69,
-            "kanji": "目",
-            "kunyomi": "め/ま",
-            "onyomi": "モク/ボク",
-            "english": "eye"
+            "kanji": "注文",
+            "reading": "チュウモン",
+            "english": "order",
+            "appearance": 0
         },
         {
             "id": 70,
-            "kanji": "表",
-            "kunyomi": "おもて/あらわす/あらわれる",
-            "onyomi": "ヒョウ",
-            "english": "surface"
+            "kanji": "会計",
+            "reading": "カイケイ",
+            "english": "checkout",
+            "appearance": 0
         },
         {
             "id": 71,
-            "kanji": "戦",
-            "kunyomi": "いくさ/たたかう/おののく",
-            "onyomi": "セン",
-            "english": "war"
+            "kanji": "商品",
+            "reading": "ショウヒン",
+            "english": "product",
+            "appearance": 0
         },
         {
             "id": 72,
-            "kanji": "経",
-            "kunyomi": "へる/たつ/たていと",
-            "onyomi": "ケイ/キョウ",
-            "english": "sutra"
+            "kanji": "売り場",
+            "reading": "うりば",
+            "english": "sales floor",
+            "appearance": 0
         },
         {
             "id": 73,
-            "kanji": "通",
-            "kunyomi": "とおる/とおり/どおり",
-            "onyomi": "ツウ/ツ",
-            "english": "traffic"
+            "kanji": "品物",
+            "reading": "しなもの",
+            "english": "goods",
+            "appearance": 0
         },
         {
             "id": 74,
-            "kanji": "外",
-            "kunyomi": "そと/ほか/はずす",
-            "onyomi": "ガイ/ゲ",
-            "english": "outside"
+            "kanji": "食事",
+            "reading": "ショクジ",
+            "english": "meal",
+            "appearance": 0
         },
         {
             "id": 75,
-            "kanji": "最",
-            "kunyomi": "もっとも/つま",
-            "onyomi": "サイ/シュ",
-            "english": "utmost"
+            "kanji": "材料",
+            "reading": "ザイリョウ",
+            "english": "ingredients",
+            "appearance": 0
         },
         {
             "id": 76,
-            "kanji": "言",
-            "kunyomi": "こと/いう",
-            "onyomi": "ゲン/ゴン",
-            "english": "say"
+            "kanji": "味付け",
+            "reading": "あじつけ",
+            "english": "seasoning",
+            "appearance": 0
         },
         {
             "id": 77,
-            "kanji": "氏",
-            "kunyomi": "うじ",
-            "onyomi": "シ",
-            "english": "family name"
+            "kanji": "飲み物",
+            "reading": "のみもの",
+            "english": "drink",
+            "appearance": 0
         },
         {
             "id": 78,
-            "kanji": "現",
-            "kunyomi": "あらわれる/あらわす/うつつ",
-            "onyomi": "ゲン",
-            "english": "present"
+            "kanji": "弁当",
+            "reading": "ベントウ",
+            "english": "packed lunch",
+            "appearance": 0
         },
         {
             "id": 79,
-            "kanji": "理",
-            "kunyomi": "ことわり",
-            "onyomi": "リ",
-            "english": "logic"
+            "kanji": "定食",
+            "reading": "テイショク",
+            "english": "set meal",
+            "appearance": 0
         },
         {
             "id": 80,
-            "kanji": "調",
-            "kunyomi": "しらべる/しらべ/ととのう",
-            "onyomi": "チョウ",
-            "english": "tune"
+            "kanji": "食欲",
+            "reading": "ショクヨク",
+            "english": "appetite",
+            "appearance": 0
         },
         {
             "id": 81,
-            "kanji": "体",
-            "kunyomi": "からだ/かたち",
-            "onyomi": "タイ/テイ",
-            "english": "body"
+            "kanji": "健康",
+            "reading": "ケンコウ",
+            "english": "health",
+            "appearance": 0
         },
         {
             "id": 82,
-            "kanji": "化",
-            "kunyomi": "ばける/ばかす/ふける",
-            "onyomi": "カ/ケ",
-            "english": "change"
+            "kanji": "体調",
+            "reading": "タイチョウ",
+            "english": "physical condition",
+            "appearance": 0
         },
         {
             "id": 83,
-            "kanji": "田",
-            "kunyomi": "た",
-            "onyomi": "デン",
-            "english": "rice field"
+            "kanji": "病気",
+            "reading": "ビョウキ",
+            "english": "illness",
+            "appearance": 0
         },
         {
             "id": 84,
-            "kanji": "当",
-            "kunyomi": "あたる/あたり/あてる",
-            "onyomi": "トウ",
-            "english": "hit"
+            "kanji": "症状",
+            "reading": "ショウジョウ",
+            "english": "symptom",
+            "appearance": 0
         },
         {
             "id": 85,
-            "kanji": "約",
-            "kunyomi": "つづまる/つづめる/つづまやか",
-            "onyomi": "ヤク",
-            "english": "promise"
+            "kanji": "診察",
+            "reading": "シンサツ",
+            "english": "medical exam",
+            "appearance": 0
         },
         {
             "id": 86,
-            "kanji": "主",
-            "kunyomi": "ぬし/おも/あるじ",
-            "onyomi": "シュ/ス",
-            "english": "lord"
+            "kanji": "薬局",
+            "reading": "ヤッキョク",
+            "english": "pharmacy",
+            "appearance": 0
         },
         {
             "id": 87,
-            "kanji": "題",
-            "kunyomi": "",
-            "onyomi": "ダイ",
-            "english": "topic"
+            "kanji": "怪我",
+            "reading": "けが",
+            "english": "injury",
+            "appearance": 0
         },
         {
             "id": 88,
-            "kanji": "下",
-            "kunyomi": "した/しも/もと",
-            "onyomi": "カ/ゲ",
-            "english": "below"
+            "kanji": "熱",
+            "reading": "ネツ",
+            "english": "fever",
+            "appearance": 0
         },
         {
             "id": 89,
-            "kanji": "首",
-            "kunyomi": "くび",
-            "onyomi": "シュ",
-            "english": "neck"
+            "kanji": "咳",
+            "reading": "せき",
+            "english": "cough",
+            "appearance": 0
         },
         {
             "id": 90,
-            "kanji": "意",
-            "kunyomi": "",
-            "onyomi": "イ",
-            "english": "idea"
+            "kanji": "頭痛",
+            "reading": "ズツウ",
+            "english": "headache",
+            "appearance": 0
         },
         {
             "id": 91,
-            "kanji": "法",
-            "kunyomi": "のり",
-            "onyomi": "ホウ/ハッ",
-            "english": "method"
+            "kanji": "睡眠",
+            "reading": "スイミン",
+            "english": "sleep",
+            "appearance": 0
         },
         {
             "id": 92,
-            "kanji": "不",
-            "kunyomi": "",
-            "onyomi": "フ/ブ",
-            "english": "negative"
+            "kanji": "運動",
+            "reading": "ウンドウ",
+            "english": "exercise",
+            "appearance": 0
         },
         {
             "id": 93,
-            "kanji": "来",
-            "kunyomi": "くる/きたる/きたす",
-            "onyomi": "ライ/タイ",
-            "english": "come"
+            "kanji": "習慣",
+            "reading": "シュウカン",
+            "english": "habit",
+            "appearance": 0
         },
         {
             "id": 94,
-            "kanji": "作",
-            "kunyomi": "つくる/つくり/づくり",
-            "onyomi": "サク/サ",
-            "english": "make"
+            "kanji": "生活",
+            "reading": "セイカツ",
+            "english": "daily life",
+            "appearance": 0
         },
         {
             "id": 95,
-            "kanji": "性",
-            "kunyomi": "さが",
-            "onyomi": "セイ/ショウ",
-            "english": "sex"
+            "kanji": "家事",
+            "reading": "カジ",
+            "english": "housework",
+            "appearance": 0
         },
         {
             "id": 96,
-            "kanji": "的",
-            "kunyomi": "まと",
-            "onyomi": "テキ",
-            "english": "bull's eye"
+            "kanji": "洗濯",
+            "reading": "センタク",
+            "english": "laundry",
+            "appearance": 0
         },
         {
             "id": 97,
-            "kanji": "要",
-            "kunyomi": "かなめ/いる",
-            "onyomi": "ヨウ",
-            "english": "need"
+            "kanji": "掃除",
+            "reading": "ソウジ",
+            "english": "cleaning",
+            "appearance": 0
         },
         {
             "id": 98,
-            "kanji": "用",
-            "kunyomi": "もちいる",
-            "onyomi": "ヨウ",
-            "english": "utilize"
+            "kanji": "片付け",
+            "reading": "かたづけ",
+            "english": "tidying",
+            "appearance": 0
         },
         {
             "id": 99,
-            "kanji": "制",
-            "kunyomi": "",
-            "onyomi": "セイ",
-            "english": "system"
+            "kanji": "留守",
+            "reading": "ルス",
+            "english": "absence",
+            "appearance": 0
         },
         {
             "id": 100,
-            "kanji": "治",
-            "kunyomi": "おさめる/おさまる/なおる",
-            "onyomi": "ジ/チ",
-            "english": "reign"
+            "kanji": "引っ越し",
+            "reading": "ひっこし",
+            "english": "moving house",
+            "appearance": 0
         },
         {
             "id": 101,
-            "kanji": "度",
-            "kunyomi": "たび/たい",
-            "onyomi": "ド/ト",
-            "english": "degrees"
+            "kanji": "住所",
+            "reading": "ジュウショ",
+            "english": "address",
+            "appearance": 0
         },
         {
             "id": 102,
-            "kanji": "務",
-            "kunyomi": "つとめる",
-            "onyomi": "ム",
-            "english": "task"
+            "kanji": "近道",
+            "reading": "ちかみち",
+            "english": "shortcut",
+            "appearance": 0
         },
         {
             "id": 103,
-            "kanji": "強",
-            "kunyomi": "つよい/つよまる/つよめる",
-            "onyomi": "キョウ/ゴウ",
-            "english": "strong"
+            "kanji": "玄関",
+            "reading": "ゲンカン",
+            "english": "entryway",
+            "appearance": 0
         },
         {
             "id": 104,
-            "kanji": "気",
-            "kunyomi": "いき",
-            "onyomi": "キ/ケ",
-            "english": "spirit"
+            "kanji": "台所",
+            "reading": "だいどころ",
+            "english": "kitchen",
+            "appearance": 0
         },
         {
             "id": 105,
-            "kanji": "小",
-            "kunyomi": "こ/お/ちいさい",
-            "onyomi": "ショウ",
-            "english": "little"
+            "kanji": "寝室",
+            "reading": "シンシツ",
+            "english": "bedroom",
+            "appearance": 0
         },
         {
             "id": 106,
-            "kanji": "成",
-            "kunyomi": "なる/なす",
-            "onyomi": "セイ/ジョウ",
-            "english": "turn into"
+            "kanji": "冷蔵庫",
+            "reading": "レイゾウコ",
+            "english": "fridge",
+            "appearance": 0
         },
         {
             "id": 107,
-            "kanji": "期",
-            "kunyomi": "",
-            "onyomi": "キ/ゴ",
-            "english": "period"
+            "kanji": "暖房",
+            "reading": "ダンボウ",
+            "english": "heating",
+            "appearance": 0
         },
         {
             "id": 108,
-            "kanji": "公",
-            "kunyomi": "おおやけ",
-            "onyomi": "コウ/ク",
-            "english": "public"
+            "kanji": "冷房",
+            "reading": "レイボウ",
+            "english": "air conditioning",
+            "appearance": 0
         },
         {
             "id": 109,
-            "kanji": "持",
-            "kunyomi": "もつ/もち/もてる",
-            "onyomi": "ジ",
-            "english": "hold"
+            "kanji": "電気代",
+            "reading": "デンキダイ",
+            "english": "electricity bill",
+            "appearance": 0
         },
         {
             "id": 110,
-            "kanji": "野",
-            "kunyomi": "の",
-            "onyomi": "ヤ/ショ",
-            "english": "plains"
+            "kanji": "家賃",
+            "reading": "やちん",
+            "english": "rent",
+            "appearance": 0
         },
         {
             "id": 111,
-            "kanji": "協",
-            "kunyomi": "",
-            "onyomi": "キョウ",
-            "english": "co-"
+            "kanji": "生活費",
+            "reading": "セイカツヒ",
+            "english": "living expenses",
+            "appearance": 0
         },
         {
             "id": 112,
-            "kanji": "取",
-            "kunyomi": "とる/とり/どり",
-            "onyomi": "シュ",
-            "english": "take"
+            "kanji": "給料",
+            "reading": "キュウリョウ",
+            "english": "salary",
+            "appearance": 0
         },
         {
             "id": 113,
-            "kanji": "都",
-            "kunyomi": "みやこ",
-            "onyomi": "ト/ツ",
-            "english": "metropolis"
+            "kanji": "仕事",
+            "reading": "しごと",
+            "english": "work",
+            "appearance": 0
         },
         {
             "id": 114,
-            "kanji": "和",
-            "kunyomi": "やわらぐ/やわらげる/なごむ",
-            "onyomi": "ワ/オ",
-            "english": "harmony"
+            "kanji": "職場",
+            "reading": "しょくば",
+            "english": "workplace",
+            "appearance": 0
         },
         {
             "id": 115,
-            "kanji": "統",
-            "kunyomi": "すべる/ほびる",
-            "onyomi": "トウ",
-            "english": "overall"
+            "kanji": "同僚",
+            "reading": "ドウリョウ",
+            "english": "coworker",
+            "appearance": 0
         },
         {
             "id": 116,
-            "kanji": "以",
-            "kunyomi": "もって",
-            "onyomi": "イ",
-            "english": "by means of"
+            "kanji": "上司",
+            "reading": "ジョウシ",
+            "english": "boss",
+            "appearance": 0
         },
         {
             "id": 117,
-            "kanji": "機",
-            "kunyomi": "はた",
-            "onyomi": "キ",
-            "english": "loom"
+            "kanji": "会議",
+            "reading": "カイギ",
+            "english": "meeting",
+            "appearance": 0
         },
         {
             "id": 118,
-            "kanji": "平",
-            "kunyomi": "たいら/ひら/だいら",
-            "onyomi": "ヘイ/ビョウ",
-            "english": "even"
+            "kanji": "資料",
+            "reading": "シリョウ",
+            "english": "materials",
+            "appearance": 0
         },
         {
             "id": 119,
-            "kanji": "総",
-            "kunyomi": "すべて/ふさ",
-            "onyomi": "ソウ",
-            "english": "general"
+            "kanji": "書類",
+            "reading": "ショルイ",
+            "english": "documents",
+            "appearance": 0
         },
         {
             "id": 120,
-            "kanji": "加",
-            "kunyomi": "くわえる/くわわる",
-            "onyomi": "カ",
-            "english": "add"
+            "kanji": "受付時間",
+            "reading": "うけつけじかん",
+            "english": "reception hours",
+            "appearance": 0
         },
         {
             "id": 121,
-            "kanji": "山",
-            "kunyomi": "やま",
-            "onyomi": "サン/セン",
-            "english": "mountain"
+            "kanji": "締め切り",
+            "reading": "しめきり",
+            "english": "deadline",
+            "appearance": 0
         },
         {
             "id": 122,
-            "kanji": "思",
-            "kunyomi": "おもう/おもえらく/おぼす",
-            "onyomi": "シ",
-            "english": "think"
+            "kanji": "残業",
+            "reading": "ザンギョウ",
+            "english": "overtime",
+            "appearance": 0
         },
         {
             "id": 123,
-            "kanji": "家",
-            "kunyomi": "いえ/や/うち",
-            "onyomi": "カ/ケ",
-            "english": "house"
+            "kanji": "休憩",
+            "reading": "キュウケイ",
+            "english": "break",
+            "appearance": 0
         },
         {
             "id": 124,
-            "kanji": "話",
-            "kunyomi": "はなし/はなす",
-            "onyomi": "ワ",
-            "english": "tale"
+            "kanji": "休日",
+            "reading": "キュウジツ",
+            "english": "day off",
+            "appearance": 0
         },
         {
             "id": 125,
-            "kanji": "世",
-            "kunyomi": "よ",
-            "onyomi": "セイ/セ",
-            "english": "generation"
+            "kanji": "平日",
+            "reading": "ヘイジツ",
+            "english": "weekday",
+            "appearance": 0
         },
         {
             "id": 126,
-            "kanji": "受",
-            "kunyomi": "うける/うけ/うかる",
-            "onyomi": "ジュ",
-            "english": "accept"
+            "kanji": "週末",
+            "reading": "シュウマツ",
+            "english": "weekend",
+            "appearance": 0
         },
         {
             "id": 127,
-            "kanji": "区",
-            "kunyomi": "",
-            "onyomi": "ク/オウ",
-            "english": "ward"
+            "kanji": "連休",
+            "reading": "レンキュウ",
+            "english": "consecutive holidays",
+            "appearance": 0
         },
         {
             "id": 128,
-            "kanji": "領",
-            "kunyomi": "えり",
-            "onyomi": "リョウ",
-            "english": "jurisdiction"
+            "kanji": "翌日",
+            "reading": "ヨクジツ",
+            "english": "next day",
+            "appearance": 0
         },
         {
             "id": 129,
-            "kanji": "多",
-            "kunyomi": "おおい/まさに/まさる",
-            "onyomi": "タ",
-            "english": "many"
+            "kanji": "先日",
+            "reading": "センジツ",
+            "english": "the other day",
+            "appearance": 0
         },
         {
             "id": 130,
-            "kanji": "県",
-            "kunyomi": "かける",
-            "onyomi": "ケン",
-            "english": "prefecture"
+            "kanji": "最近",
+            "reading": "サイキン",
+            "english": "recently",
+            "appearance": 0
         },
         {
             "id": 131,
-            "kanji": "続",
-            "kunyomi": "つづく/つづける/つぐない",
-            "onyomi": "ゾク/ショク",
-            "english": "continue"
+            "kanji": "将来",
+            "reading": "ショウライ",
+            "english": "future",
+            "appearance": 0
         },
         {
             "id": 132,
-            "kanji": "進",
-            "kunyomi": "すすむ/すすめる",
-            "onyomi": "シン",
-            "english": "advance"
+            "kanji": "昔",
+            "reading": "むかし",
+            "english": "long ago",
+            "appearance": 0
         },
         {
             "id": 133,
-            "kanji": "正",
-            "kunyomi": "まさ/ただしい/ただす",
-            "onyomi": "セイ/ショウ",
-            "english": "correct"
+            "kanji": "時代",
+            "reading": "ジダイ",
+            "english": "era",
+            "appearance": 0
         },
         {
             "id": 134,
-            "kanji": "安",
-            "kunyomi": "やす/やすい/やすまる",
-            "onyomi": "アン",
-            "english": "relax"
+            "kanji": "時間帯",
+            "reading": "ジカンタイ",
+            "english": "time slot",
+            "appearance": 0
         },
         {
             "id": 135,
-            "kanji": "設",
-            "kunyomi": "もうける",
-            "onyomi": "セツ",
-            "english": "establishment"
+            "kanji": "期間",
+            "reading": "キカン",
+            "english": "period",
+            "appearance": 0
         },
         {
             "id": 136,
-            "kanji": "保",
-            "kunyomi": "たもつ",
-            "onyomi": "ホ/ホウ",
-            "english": "protect"
+            "kanji": "期限",
+            "reading": "キゲン",
+            "english": "deadline",
+            "appearance": 0
         },
         {
             "id": 137,
-            "kanji": "改",
-            "kunyomi": "あらためる/あらたまる",
-            "onyomi": "カイ",
-            "english": "reformation"
+            "kanji": "順番",
+            "reading": "ジュンバン",
+            "english": "turn",
+            "appearance": 0
         },
         {
             "id": 138,
-            "kanji": "数",
-            "kunyomi": "かず/かぞえる/しばしば",
-            "onyomi": "スウ/ス",
-            "english": "number"
+            "kanji": "順序",
+            "reading": "ジュンジョ",
+            "english": "order",
+            "appearance": 0
         },
         {
             "id": 139,
-            "kanji": "記",
-            "kunyomi": "しるす",
-            "onyomi": "キ",
-            "english": "scribe"
+            "kanji": "手続き",
+            "reading": "てつづき",
+            "english": "procedure",
+            "appearance": 0
         },
         {
             "id": 140,
-            "kanji": "院",
-            "kunyomi": "",
-            "onyomi": "イン",
-            "english": "inst."
+            "kanji": "種類",
+            "reading": "シュルイ",
+            "english": "type",
+            "appearance": 0
         },
         {
             "id": 141,
-            "kanji": "女",
-            "kunyomi": "おんな/め",
-            "onyomi": "ジョ/ニョ",
-            "english": "woman"
+            "kanji": "部分",
+            "reading": "ブブン",
+            "english": "part",
+            "appearance": 0
         },
         {
             "id": 142,
-            "kanji": "初",
-            "kunyomi": "はつ/はじめ/はじめて",
-            "onyomi": "ショ",
-            "english": "first time"
+            "kanji": "全体",
+            "reading": "ゼンタイ",
+            "english": "whole",
+            "appearance": 0
         },
         {
             "id": 143,
-            "kanji": "北",
-            "kunyomi": "きた",
-            "onyomi": "ホク",
-            "english": "north"
+            "kanji": "程度",
+            "reading": "テイド",
+            "english": "degree",
+            "appearance": 0
         },
         {
             "id": 144,
-            "kanji": "午",
-            "kunyomi": "うま",
-            "onyomi": "ゴ",
-            "english": "noon"
+            "kanji": "違い",
+            "reading": "ちがい",
+            "english": "difference",
+            "appearance": 0
         },
         {
             "id": 145,
-            "kanji": "指",
-            "kunyomi": "ゆび/さす/さし",
-            "onyomi": "シ",
-            "english": "finger"
+            "kanji": "共通点",
+            "reading": "キョウツウテン",
+            "english": "similarity",
+            "appearance": 0
         },
         {
             "id": 146,
-            "kanji": "権",
-            "kunyomi": "おもり/かり/はかる",
-            "onyomi": "ケン/ゴン",
-            "english": "authority"
+            "kanji": "特徴",
+            "reading": "トクチョウ",
+            "english": "feature",
+            "appearance": 0
         },
         {
             "id": 147,
-            "kanji": "心",
-            "kunyomi": "こころ/ごころ",
-            "onyomi": "シン",
-            "english": "heart"
+            "kanji": "目的",
+            "reading": "モクテキ",
+            "english": "purpose",
+            "appearance": 0
         },
         {
             "id": 148,
-            "kanji": "界",
-            "kunyomi": "",
-            "onyomi": "カイ",
-            "english": "world"
+            "kanji": "目標",
+            "reading": "モクヒョウ",
+            "english": "goal",
+            "appearance": 0
         },
         {
             "id": 149,
-            "kanji": "支",
-            "kunyomi": "ささえる/つかえる/かう",
-            "onyomi": "シ",
-            "english": "branch"
+            "kanji": "努力",
+            "reading": "ドリョク",
+            "english": "effort",
+            "appearance": 0
         },
         {
             "id": 150,
-            "kanji": "第",
-            "kunyomi": "",
-            "onyomi": "ダイ/テイ",
-            "english": "no."
+            "kanji": "成功",
+            "reading": "セイコウ",
+            "english": "success",
+            "appearance": 0
         },
         {
             "id": 151,
-            "kanji": "産",
-            "kunyomi": "うむ/うまれる/うぶ",
-            "onyomi": "サン",
-            "english": "products"
+            "kanji": "失敗",
+            "reading": "シッパイ",
+            "english": "failure",
+            "appearance": 0
         },
         {
             "id": 152,
-            "kanji": "結",
-            "kunyomi": "むすぶ/ゆう/ゆわえる",
-            "onyomi": "ケツ/ケチ",
-            "english": "tie"
+            "kanji": "練習",
+            "reading": "レンシュウ",
+            "english": "practice",
+            "appearance": 0
         },
         {
             "id": 153,
-            "kanji": "派",
-            "kunyomi": "",
-            "onyomi": "ハ",
-            "english": "faction"
+            "kanji": "復習",
+            "reading": "フクシュウ",
+            "english": "review",
+            "appearance": 0
         },
         {
             "id": 154,
-            "kanji": "点",
-            "kunyomi": "つける/つく/たてる",
-            "onyomi": "テン",
-            "english": "spot"
+            "kanji": "予習",
+            "reading": "ヨシュウ",
+            "english": "preview",
+            "appearance": 0
         },
         {
             "id": 155,
-            "kanji": "教",
-            "kunyomi": "おしえる/おそわる",
-            "onyomi": "キョウ",
-            "english": "teach"
+            "kanji": "授業",
+            "reading": "ジュギョウ",
+            "english": "class",
+            "appearance": 0
         },
         {
             "id": 156,
-            "kanji": "報",
-            "kunyomi": "むくいる",
-            "onyomi": "ホウ",
-            "english": "report"
+            "kanji": "宿題",
+            "reading": "シュクダイ",
+            "english": "homework",
+            "appearance": 0
         },
         {
             "id": 157,
-            "kanji": "済",
-            "kunyomi": "すむ/ずみ/すまない",
-            "onyomi": "サイ/セイ",
-            "english": "settle (debt, etc.)"
+            "kanji": "試験",
+            "reading": "シケン",
+            "english": "exam",
+            "appearance": 0
         },
         {
             "id": 158,
-            "kanji": "書",
-            "kunyomi": "かく/がき",
-            "onyomi": "ショ",
-            "english": "write"
+            "kanji": "成績",
+            "reading": "セイセキ",
+            "english": "grades",
+            "appearance": 0
         },
         {
             "id": 159,
-            "kanji": "府",
-            "kunyomi": "",
-            "onyomi": "フ",
-            "english": "borough"
+            "kanji": "留学",
+            "reading": "リュウガク",
+            "english": "study abroad",
+            "appearance": 0
         },
         {
             "id": 160,
-            "kanji": "活",
-            "kunyomi": "いきる/いかす/いける",
-            "onyomi": "カツ",
-            "english": "lively"
+            "kanji": "卒業",
+            "reading": "ソツギョウ",
+            "english": "graduation",
+            "appearance": 0
         },
         {
             "id": 161,
-            "kanji": "原",
-            "kunyomi": "はら",
-            "onyomi": "ゲン",
-            "english": "meadow"
+            "kanji": "入学",
+            "reading": "ニュウガク",
+            "english": "enrollment",
+            "appearance": 0
         },
         {
             "id": 162,
-            "kanji": "先",
-            "kunyomi": "さき/まず",
-            "onyomi": "セン",
-            "english": "before"
+            "kanji": "趣味",
+            "reading": "シュミ",
+            "english": "hobby",
+            "appearance": 0
         },
         {
             "id": 163,
-            "kanji": "共",
-            "kunyomi": "とも/ともに/ども",
-            "onyomi": "キョウ",
-            "english": "together"
+            "kanji": "興味",
+            "reading": "キョウミ",
+            "english": "interest",
+            "appearance": 0
         },
         {
             "id": 164,
-            "kanji": "得",
-            "kunyomi": "える/うる",
-            "onyomi": "トク",
-            "english": "gain"
+            "kanji": "文化",
+            "reading": "ブンカ",
+            "english": "culture",
+            "appearance": 0
         },
         {
             "id": 165,
-            "kanji": "解",
-            "kunyomi": "とく/とかす/とける",
-            "onyomi": "カイ/ゲ",
-            "english": "unravel"
+            "kanji": "習い事",
+            "reading": "ならいごと",
+            "english": "lessons",
+            "appearance": 0
         },
         {
             "id": 166,
-            "kanji": "名",
-            "kunyomi": "な",
-            "onyomi": "メイ/ミョウ",
-            "english": "name"
+            "kanji": "思い出",
+            "reading": "おもいで",
+            "english": "memory",
+            "appearance": 0
         },
         {
             "id": 167,
-            "kanji": "交",
-            "kunyomi": "まじわる/まじえる/まじる",
-            "onyomi": "コウ",
-            "english": "mingle"
+            "kanji": "お土産",
+            "reading": "おみやげ",
+            "english": "souvenir",
+            "appearance": 0
         },
         {
             "id": 168,
-            "kanji": "資",
-            "kunyomi": "",
-            "onyomi": "シ",
-            "english": "assets"
+            "kanji": "贈り物",
+            "reading": "おくりもの",
+            "english": "gift",
+            "appearance": 0
         },
         {
             "id": 169,
-            "kanji": "予",
-            "kunyomi": "あらかじめ",
-            "onyomi": "ヨ/シャ",
-            "english": "beforehand"
+            "kanji": "誕生日",
+            "reading": "たんじょうび",
+            "english": "birthday",
+            "appearance": 0
         },
         {
             "id": 170,
-            "kanji": "川",
-            "kunyomi": "かわ",
-            "onyomi": "セン",
-            "english": "stream"
+            "kanji": "結婚",
+            "reading": "ケッコン",
+            "english": "marriage",
+            "appearance": 0
         },
         {
             "id": 171,
-            "kanji": "向",
-            "kunyomi": "むく/むい/むき",
-            "onyomi": "コウ",
-            "english": "yonder"
+            "kanji": "夫婦",
+            "reading": "フウフ",
+            "english": "married couple",
+            "appearance": 0
         },
         {
             "id": 172,
-            "kanji": "際",
-            "kunyomi": "きわ/ぎわ",
-            "onyomi": "サイ",
-            "english": "occasion"
+            "kanji": "親戚",
+            "reading": "シンセキ",
+            "english": "relative",
+            "appearance": 0
         },
         {
             "id": 173,
-            "kanji": "査",
-            "kunyomi": "",
-            "onyomi": "サ",
-            "english": "investigate"
+            "kanji": "両親",
+            "reading": "リョウシン",
+            "english": "parents",
+            "appearance": 0
         },
         {
             "id": 174,
-            "kanji": "勝",
-            "kunyomi": "かつ/がち/まさる",
-            "onyomi": "ショウ",
-            "english": "victory"
+            "kanji": "友人",
+            "reading": "ユウジン",
+            "english": "friend",
+            "appearance": 0
         },
         {
             "id": 175,
-            "kanji": "面",
-            "kunyomi": "おも/おもて/つら",
-            "onyomi": "メン/ベン",
-            "english": "mask"
+            "kanji": "知り合い",
+            "reading": "しりあい",
+            "english": "acquaintance",
+            "appearance": 0
         },
         {
             "id": 176,
-            "kanji": "委",
-            "kunyomi": "ゆだねる",
-            "onyomi": "イ",
-            "english": "committee"
+            "kanji": "相手",
+            "reading": "あいて",
+            "english": "partner",
+            "appearance": 0
         },
         {
             "id": 177,
-            "kanji": "告",
-            "kunyomi": "つげる",
-            "onyomi": "コク",
-            "english": "revelation"
+            "kanji": "仲間",
+            "reading": "なかま",
+            "english": "companion",
+            "appearance": 0
         },
         {
             "id": 178,
-            "kanji": "軍",
-            "kunyomi": "いくさ",
-            "onyomi": "グン",
-            "english": "army"
+            "kanji": "性格",
+            "reading": "セイカク",
+            "english": "personality",
+            "appearance": 0
         },
         {
             "id": 179,
-            "kanji": "文",
-            "kunyomi": "ふみ/あや",
-            "onyomi": "ブン/モン",
-            "english": "sentence"
+            "kanji": "気配",
+            "reading": "ケハイ",
+            "english": "sign",
+            "appearance": 0
         },
         {
             "id": 180,
-            "kanji": "反",
-            "kunyomi": "そる/そらす/かえす",
-            "onyomi": "ハン/ホン",
-            "english": "anti-"
+            "kanji": "表情",
+            "reading": "ヒョウジョウ",
+            "english": "expression",
+            "appearance": 0
         },
         {
             "id": 181,
-            "kanji": "元",
-            "kunyomi": "もと",
-            "onyomi": "ゲン/ガン",
-            "english": "beginning"
+            "kanji": "笑顔",
+            "reading": "えがお",
+            "english": "smile",
+            "appearance": 0
         },
         {
             "id": 182,
-            "kanji": "重",
-            "kunyomi": "え/おも/おもい",
-            "onyomi": "ジュウ/チョウ",
-            "english": "heavy"
+            "kanji": "話し声",
+            "reading": "はなしごえ",
+            "english": "voices",
+            "appearance": 0
         },
         {
             "id": 183,
-            "kanji": "近",
-            "kunyomi": "ちかい",
-            "onyomi": "キン/コン",
-            "english": "near"
+            "kanji": "物音",
+            "reading": "ものおと",
+            "english": "noise",
+            "appearance": 0
         },
         {
             "id": 184,
-            "kanji": "考",
-            "kunyomi": "かんがえる/かんがえ",
-            "onyomi": "コウ",
-            "english": "consider"
+            "kanji": "匂い",
+            "reading": "におい",
+            "english": "smell",
+            "appearance": 0
         },
         {
             "id": 185,
-            "kanji": "判",
-            "kunyomi": "わかる",
-            "onyomi": "ハン/バン",
-            "english": "judgement"
+            "kanji": "眺め",
+            "reading": "ながめ",
+            "english": "view",
+            "appearance": 0
         },
         {
             "id": 186,
-            "kanji": "認",
-            "kunyomi": "みとめる/したためる",
-            "onyomi": "ニン",
-            "english": "acknowledge"
+            "kanji": "印象",
+            "reading": "インショウ",
+            "english": "impression",
+            "appearance": 0
         },
         {
             "id": 187,
-            "kanji": "画",
-            "kunyomi": "えがく/かくする/かぎる",
-            "onyomi": "ガ/カク",
-            "english": "brush-stroke"
+            "kanji": "評判",
+            "reading": "ヒョウバン",
+            "english": "reputation",
+            "appearance": 0
         },
         {
             "id": 188,
-            "kanji": "海",
-            "kunyomi": "うみ",
-            "onyomi": "カイ",
-            "english": "sea"
+            "kanji": "人気",
+            "reading": "ニンキ",
+            "english": "popularity",
+            "appearance": 0
         },
         {
             "id": 189,
-            "kanji": "売",
-            "kunyomi": "うる/うれる",
-            "onyomi": "バイ",
-            "english": "sell"
+            "kanji": "自由",
+            "reading": "ジユウ",
+            "english": "freedom",
+            "appearance": 0
         },
         {
             "id": 190,
-            "kanji": "利",
-            "kunyomi": "きく",
-            "onyomi": "リ",
-            "english": "profit"
+            "kanji": "責任",
+            "reading": "セキニン",
+            "english": "responsibility",
+            "appearance": 0
         },
         {
             "id": 191,
-            "kanji": "組",
-            "kunyomi": "くみ/くむ/ぐみ",
-            "onyomi": "ソ",
-            "english": "association"
+            "kanji": "規則",
+            "reading": "キソク",
+            "english": "rule",
+            "appearance": 0
         },
         {
             "id": 192,
-            "kanji": "知",
-            "kunyomi": "しる/しらせる",
-            "onyomi": "チ",
-            "english": "know"
+            "kanji": "法律",
+            "reading": "ホウリツ",
+            "english": "law",
+            "appearance": 0
         },
         {
             "id": 193,
-            "kanji": "案",
-            "kunyomi": "つくえ",
-            "onyomi": "アン",
-            "english": "plan"
+            "kanji": "社会",
+            "reading": "シャカイ",
+            "english": "society",
+            "appearance": 0
         },
         {
             "id": 194,
-            "kanji": "道",
-            "kunyomi": "みち/いう",
-            "onyomi": "ドウ/トウ",
-            "english": "road-way"
+            "kanji": "環境",
+            "reading": "カンキョウ",
+            "english": "environment",
+            "appearance": 0
         },
         {
             "id": 195,
-            "kanji": "信",
-            "kunyomi": "",
-            "onyomi": "シン",
-            "english": "faith"
+            "kanji": "自然",
+            "reading": "シゼン",
+            "english": "nature",
+            "appearance": 0
         },
         {
             "id": 196,
-            "kanji": "策",
-            "kunyomi": "",
-            "onyomi": "サク",
-            "english": "scheme"
+            "kanji": "地震",
+            "reading": "ジシン",
+            "english": "earthquake",
+            "appearance": 0
         },
         {
             "id": 197,
-            "kanji": "集",
-            "kunyomi": "あつまる/あつめる/つどう",
-            "onyomi": "シュウ",
-            "english": "gather"
+            "kanji": "台風",
+            "reading": "タイフウ",
+            "english": "typhoon",
+            "appearance": 0
         },
         {
             "id": 198,
-            "kanji": "在",
-            "kunyomi": "ある",
-            "onyomi": "ザイ",
-            "english": "exist"
+            "kanji": "事故",
+            "reading": "ジコ",
+            "english": "accident",
+            "appearance": 0
         },
         {
             "id": 199,
-            "kanji": "件",
-            "kunyomi": "くだん",
-            "onyomi": "ケン",
-            "english": "affair"
+            "kanji": "故障",
+            "reading": "コショウ",
+            "english": "breakdown",
+            "appearance": 0
         },
         {
             "id": 200,
-            "kanji": "団",
-            "kunyomi": "かたまり/まるい",
-            "onyomi": "ダン/トン",
-            "english": "group"
+            "kanji": "工事",
+            "reading": "コウジ",
+            "english": "construction",
+            "appearance": 0
         },
         {
             "id": 201,
-            "kanji": "別",
-            "kunyomi": "わかれる/わける",
-            "onyomi": "ベツ",
-            "english": "separate"
+            "kanji": "間に合う",
+            "reading": "まにあう",
+            "english": "be on time",
+            "appearance": 0
         },
         {
             "id": 202,
-            "kanji": "物",
-            "kunyomi": "もの",
-            "onyomi": "ブツ/モツ",
-            "english": "thing"
+            "kanji": "遅れる",
+            "reading": "おくれる",
+            "english": "be late",
+            "appearance": 0
         },
         {
             "id": 203,
-            "kanji": "側",
-            "kunyomi": "かわ/がわ/そば",
-            "onyomi": "ソク",
-            "english": "side"
+            "kanji": "急ぐ",
+            "reading": "いそぐ",
+            "english": "hurry",
+            "appearance": 0
         },
         {
             "id": 204,
-            "kanji": "任",
-            "kunyomi": "まかせる/まかす",
-            "onyomi": "ニン",
-            "english": "responsibility"
+            "kanji": "向かう",
+            "reading": "むかう",
+            "english": "head toward",
+            "appearance": 0
         },
         {
             "id": 205,
-            "kanji": "引",
-            "kunyomi": "ひく/ひき/びき",
-            "onyomi": "イン",
-            "english": "pull"
+            "kanji": "通う",
+            "reading": "かよう",
+            "english": "commute",
+            "appearance": 0
         },
         {
             "id": 206,
-            "kanji": "使",
-            "kunyomi": "つかう/つかい/づかい",
-            "onyomi": "シ",
-            "english": "use"
+            "kanji": "通る",
+            "reading": "とおる",
+            "english": "pass through",
+            "appearance": 0
         },
         {
             "id": 207,
-            "kanji": "求",
-            "kunyomi": "もとめる",
-            "onyomi": "キュウ/グ",
-            "english": "request"
+            "kanji": "渡る",
+            "reading": "わたる",
+            "english": "cross",
+            "appearance": 0
         },
         {
             "id": 208,
-            "kanji": "所",
-            "kunyomi": "ところ/どころ/とこ",
-            "onyomi": "ショ",
-            "english": "place"
+            "kanji": "曲がる",
+            "reading": "まがる",
+            "english": "turn",
+            "appearance": 0
         },
         {
             "id": 209,
-            "kanji": "次",
-            "kunyomi": "つぎ/つぐ",
-            "onyomi": "ジ/シ",
-            "english": "next"
+            "kanji": "戻る",
+            "reading": "もどる",
+            "english": "return",
+            "appearance": 0
         },
         {
             "id": 210,
-            "kanji": "水",
-            "kunyomi": "みず",
-            "onyomi": "スイ",
-            "english": "water"
+            "kanji": "戻す",
+            "reading": "もどす",
+            "english": "put back",
+            "appearance": 0
         },
         {
             "id": 211,
-            "kanji": "半",
-            "kunyomi": "なかば",
-            "onyomi": "ハン",
-            "english": "half"
+            "kanji": "出かける",
+            "reading": "でかける",
+            "english": "go out",
+            "appearance": 0
         },
         {
             "id": 212,
-            "kanji": "品",
-            "kunyomi": "しな",
-            "onyomi": "ヒン/ホン",
-            "english": "goods"
+            "kanji": "迎える",
+            "reading": "むかえる",
+            "english": "welcome",
+            "appearance": 0
         },
         {
             "id": 213,
-            "kanji": "昨",
-            "kunyomi": "",
-            "onyomi": "サク",
-            "english": "yesterday"
+            "kanji": "送る",
+            "reading": "おくる",
+            "english": "send",
+            "appearance": 0
         },
         {
             "id": 214,
-            "kanji": "論",
-            "kunyomi": "",
-            "onyomi": "ロン",
-            "english": "argument"
+            "kanji": "届ける",
+            "reading": "とどける",
+            "english": "deliver",
+            "appearance": 0
         },
         {
             "id": 215,
-            "kanji": "計",
-            "kunyomi": "はかる/はからう",
-            "onyomi": "ケイ",
-            "english": "plot"
+            "kanji": "届く",
+            "reading": "とどく",
+            "english": "arrive",
+            "appearance": 0
         },
         {
             "id": 216,
-            "kanji": "死",
-            "kunyomi": "しぬ/しに",
-            "onyomi": "シ",
-            "english": "death"
+            "kanji": "運ぶ",
+            "reading": "はこぶ",
+            "english": "carry",
+            "appearance": 0
         },
         {
             "id": 217,
-            "kanji": "官",
-            "kunyomi": "",
-            "onyomi": "カン",
-            "english": "bureaucrat"
+            "kanji": "移る",
+            "reading": "うつる",
+            "english": "move",
+            "appearance": 0
         },
         {
             "id": 218,
-            "kanji": "増",
-            "kunyomi": "ます/まし/ふえる",
-            "onyomi": "ゾウ",
-            "english": "increase"
+            "kanji": "移す",
+            "reading": "うつす",
+            "english": "transfer",
+            "appearance": 0
         },
         {
             "id": 219,
-            "kanji": "係",
-            "kunyomi": "かかり/かかる/がかり",
-            "onyomi": "ケイ",
-            "english": "person in charge"
+            "kanji": "乗り換える",
+            "reading": "のりかえる",
+            "english": "change trains",
+            "appearance": 0
         },
         {
             "id": 220,
-            "kanji": "感",
-            "kunyomi": "",
-            "onyomi": "カン",
-            "english": "emotion"
+            "kanji": "降りる",
+            "reading": "おりる",
+            "english": "get off",
+            "appearance": 0
         },
         {
             "id": 221,
-            "kanji": "特",
-            "kunyomi": "",
-            "onyomi": "トク",
-            "english": "special"
+            "kanji": "立ち寄る",
+            "reading": "たちよる",
+            "english": "stop by",
+            "appearance": 0
         },
         {
             "id": 222,
-            "kanji": "情",
-            "kunyomi": "なさけ",
-            "onyomi": "ジョウ/セイ",
-            "english": "feelings"
+            "kanji": "迷う",
+            "reading": "まよう",
+            "english": "get lost",
+            "appearance": 0
         },
         {
             "id": 223,
-            "kanji": "投",
-            "kunyomi": "なげる/なげ",
-            "onyomi": "トウ",
-            "english": "throw"
+            "kanji": "探す",
+            "reading": "さがす",
+            "english": "look for",
+            "appearance": 0
         },
         {
             "id": 224,
-            "kanji": "示",
-            "kunyomi": "しめす",
-            "onyomi": "ジ/シ",
-            "english": "show"
+            "kanji": "見つける",
+            "reading": "みつける",
+            "english": "find",
+            "appearance": 0
         },
         {
             "id": 225,
-            "kanji": "変",
-            "kunyomi": "かわる/かわり/かえる",
-            "onyomi": "ヘン",
-            "english": "unusual"
+            "kanji": "見つかる",
+            "reading": "みつかる",
+            "english": "be found",
+            "appearance": 0
         },
         {
             "id": 226,
-            "kanji": "打",
-            "kunyomi": "うつ/うち/ぶつ",
-            "onyomi": "ダ/ダアス",
-            "english": "strike"
+            "kanji": "選ぶ",
+            "reading": "えらぶ",
+            "english": "choose",
+            "appearance": 0
         },
         {
             "id": 227,
-            "kanji": "男",
-            "kunyomi": "おとこ/お",
-            "onyomi": "ダン/ナン",
-            "english": "male"
+            "kanji": "決める",
+            "reading": "きめる",
+            "english": "decide",
+            "appearance": 0
         },
         {
             "id": 228,
-            "kanji": "基",
-            "kunyomi": "もと/もとい",
-            "onyomi": "キ",
-            "english": "fundamentals"
+            "kanji": "決まる",
+            "reading": "きまる",
+            "english": "be decided",
+            "appearance": 0
         },
         {
             "id": 229,
-            "kanji": "私",
-            "kunyomi": "わたし/わたくし",
-            "onyomi": "シ",
-            "english": "private"
+            "kanji": "比べる",
+            "reading": "くらべる",
+            "english": "compare",
+            "appearance": 0
         },
         {
             "id": 230,
-            "kanji": "各",
-            "kunyomi": "おのおの",
-            "onyomi": "カク",
-            "english": "each"
+            "kanji": "調べる",
+            "reading": "しらべる",
+            "english": "look up",
+            "appearance": 0
         },
         {
             "id": 231,
-            "kanji": "始",
-            "kunyomi": "はじめる/はじまる",
-            "onyomi": "シ",
-            "english": "commence"
+            "kanji": "確かめる",
+            "reading": "たしかめる",
+            "english": "check",
+            "appearance": 0
         },
         {
             "id": 232,
-            "kanji": "島",
-            "kunyomi": "しま",
-            "onyomi": "トウ",
-            "english": "island"
+            "kanji": "尋ねる",
+            "reading": "たずねる",
+            "english": "ask",
+            "appearance": 0
         },
         {
             "id": 233,
-            "kanji": "直",
-            "kunyomi": "ただちに/なおす/なおる",
-            "onyomi": "チョク/ジキ",
-            "english": "straightaway"
+            "kanji": "訪ねる",
+            "reading": "たずねる",
+            "english": "visit",
+            "appearance": 0
         },
         {
             "id": 234,
-            "kanji": "両",
-            "kunyomi": "てる/ふたつ",
-            "onyomi": "リョウ",
-            "english": "both"
+            "kanji": "伝える",
+            "reading": "つたえる",
+            "english": "convey",
+            "appearance": 0
         },
         {
             "id": 235,
-            "kanji": "朝",
-            "kunyomi": "あさ",
-            "onyomi": "チョウ",
-            "english": "morning"
+            "kanji": "伝わる",
+            "reading": "つたわる",
+            "english": "get across",
+            "appearance": 0
         },
         {
             "id": 236,
-            "kanji": "革",
-            "kunyomi": "かわ",
-            "onyomi": "カク",
-            "english": "leather"
+            "kanji": "知らせる",
+            "reading": "しらせる",
+            "english": "notify",
+            "appearance": 0
         },
         {
             "id": 237,
-            "kanji": "価",
-            "kunyomi": "あたい",
-            "onyomi": "カ/ケ",
-            "english": "value"
+            "kanji": "受け取る",
+            "reading": "うけとる",
+            "english": "receive",
+            "appearance": 0
         },
         {
             "id": 238,
-            "kanji": "式",
-            "kunyomi": "",
-            "onyomi": "シキ",
-            "english": "style"
+            "kanji": "申し込む",
+            "reading": "もうしこむ",
+            "english": "apply",
+            "appearance": 0
         },
         {
             "id": 239,
-            "kanji": "確",
-            "kunyomi": "たしか/たしかめる",
-            "onyomi": "カク/コウ",
-            "english": "assurance"
+            "kanji": "申し出る",
+            "reading": "もうしでる",
+            "english": "offer",
+            "appearance": 0
         },
         {
             "id": 240,
-            "kanji": "村",
-            "kunyomi": "むら",
-            "onyomi": "ソン",
-            "english": "village"
+            "kanji": "頼む",
+            "reading": "たのむ",
+            "english": "request",
+            "appearance": 0
         },
         {
             "id": 241,
-            "kanji": "提",
-            "kunyomi": "さげる",
-            "onyomi": "テイ/チョウ",
-            "english": "propose"
+            "kanji": "断る",
+            "reading": "ことわる",
+            "english": "decline",
+            "appearance": 0
         },
         {
             "id": 242,
-            "kanji": "運",
-            "kunyomi": "はこぶ",
-            "onyomi": "ウン",
-            "english": "carry"
+            "kanji": "誘う",
+            "reading": "さそう",
+            "english": "invite",
+            "appearance": 0
         },
         {
             "id": 243,
-            "kanji": "終",
-            "kunyomi": "おわる/おえる/つい",
-            "onyomi": "シュウ",
-            "english": "end"
+            "kanji": "付き合う",
+            "reading": "つきあう",
+            "english": "associate",
+            "appearance": 0
         },
         {
             "id": 244,
-            "kanji": "挙",
-            "kunyomi": "あげる/あがる/こぞる",
-            "onyomi": "キョ",
-            "english": "raise"
+            "kanji": "手伝う",
+            "reading": "てつだう",
+            "english": "help",
+            "appearance": 0
         },
         {
             "id": 245,
-            "kanji": "果",
-            "kunyomi": "はたす/はてる/はて",
-            "onyomi": "カ",
-            "english": "fruit"
+            "kanji": "助ける",
+            "reading": "たすける",
+            "english": "rescue",
+            "appearance": 0
         },
         {
             "id": 246,
-            "kanji": "西",
-            "kunyomi": "にし",
-            "onyomi": "セイ/サイ",
-            "english": "west"
+            "kanji": "任せる",
+            "reading": "まかせる",
+            "english": "entrust",
+            "appearance": 0
         },
         {
             "id": 247,
-            "kanji": "勢",
-            "kunyomi": "いきおい/はずみ",
-            "onyomi": "セイ/ゼイ",
-            "english": "forces"
+            "kanji": "預ける",
+            "reading": "あずける",
+            "english": "leave in care",
+            "appearance": 0
         },
         {
             "id": 248,
-            "kanji": "減",
-            "kunyomi": "へる/へらす",
-            "onyomi": "ゲン",
-            "english": "dwindle"
+            "kanji": "預かる",
+            "reading": "あずかる",
+            "english": "look after",
+            "appearance": 0
         },
         {
             "id": 249,
-            "kanji": "台",
-            "kunyomi": "うてな/われ/つかさ",
-            "onyomi": "ダイ/タイ",
-            "english": "pedestal"
+            "kanji": "借りる",
+            "reading": "かりる",
+            "english": "borrow",
+            "appearance": 0
         },
         {
             "id": 250,
-            "kanji": "広",
-            "kunyomi": "ひろい/ひろまる/ひろめる",
-            "onyomi": "コウ",
-            "english": "wide"
+            "kanji": "貸す",
+            "reading": "かす",
+            "english": "lend",
+            "appearance": 0
         },
         {
             "id": 251,
-            "kanji": "容",
-            "kunyomi": "いれる",
-            "onyomi": "ヨウ",
-            "english": "contain"
+            "kanji": "返す",
+            "reading": "かえす",
+            "english": "return",
+            "appearance": 0
         },
         {
             "id": 252,
-            "kanji": "必",
-            "kunyomi": "かならず",
-            "onyomi": "ヒツ",
-            "english": "invariably"
+            "kanji": "支払う",
+            "reading": "しはらう",
+            "english": "pay",
+            "appearance": 0
         },
         {
             "id": 253,
-            "kanji": "応",
-            "kunyomi": "あたる/まさに/こたえる",
-            "onyomi": "オウ/ヨウ",
-            "english": "apply"
+            "kanji": "払う",
+            "reading": "はらう",
+            "english": "pay",
+            "appearance": 0
         },
         {
             "id": 254,
-            "kanji": "演",
-            "kunyomi": "",
-            "onyomi": "エン",
-            "english": "performance"
+            "kanji": "貯める",
+            "reading": "ためる",
+            "english": "save up",
+            "appearance": 0
         },
         {
             "id": 255,
-            "kanji": "電",
-            "kunyomi": "",
-            "onyomi": "デン",
-            "english": "electricity"
+            "kanji": "稼ぐ",
+            "reading": "かせぐ",
+            "english": "earn",
+            "appearance": 0
         },
         {
             "id": 256,
-            "kanji": "歳",
-            "kunyomi": "とし/とせ/よわい",
-            "onyomi": "サイ/セイ",
-            "english": "year-end"
+            "kanji": "使い切る",
+            "reading": "つかいきる",
+            "english": "use up",
+            "appearance": 0
         },
         {
             "id": 257,
-            "kanji": "住",
-            "kunyomi": "すむ/すまう/ずまい",
-            "onyomi": "ジュウ/ヂュウ",
-            "english": "dwell"
+            "kanji": "無くす",
+            "reading": "なくす",
+            "english": "lose",
+            "appearance": 0
         },
         {
             "id": 258,
-            "kanji": "争",
-            "kunyomi": "あらそう/いかでか",
-            "onyomi": "ソウ",
-            "english": "contend"
+            "kanji": "拾う",
+            "reading": "ひろう",
+            "english": "pick up",
+            "appearance": 0
         },
         {
             "id": 259,
-            "kanji": "談",
-            "kunyomi": "",
-            "onyomi": "ダン",
-            "english": "discuss"
+            "kanji": "落とす",
+            "reading": "おとす",
+            "english": "drop",
+            "appearance": 0
         },
         {
             "id": 260,
-            "kanji": "能",
-            "kunyomi": "よく",
-            "onyomi": "ノウ",
-            "english": "ability"
+            "kanji": "壊す",
+            "reading": "こわす",
+            "english": "break",
+            "appearance": 0
         },
         {
             "id": 261,
-            "kanji": "無",
-            "kunyomi": "ない",
-            "onyomi": "ム/ブ",
-            "english": "nothingness"
+            "kanji": "壊れる",
+            "reading": "こわれる",
+            "english": "break down",
+            "appearance": 0
         },
         {
             "id": 262,
-            "kanji": "再",
-            "kunyomi": "ふたたび",
-            "onyomi": "サイ/サ",
-            "english": "again"
+            "kanji": "直す",
+            "reading": "なおす",
+            "english": "fix",
+            "appearance": 0
         },
         {
             "id": 263,
-            "kanji": "位",
-            "kunyomi": "くらい/ぐらい",
-            "onyomi": "イ",
-            "english": "rank"
+            "kanji": "直る",
+            "reading": "なおる",
+            "english": "be fixed",
+            "appearance": 0
         },
         {
             "id": 264,
-            "kanji": "置",
-            "kunyomi": "おく/おき",
-            "onyomi": "チ",
-            "english": "placement"
+            "kanji": "治す",
+            "reading": "なおす",
+            "english": "cure",
+            "appearance": 0
         },
         {
             "id": 265,
-            "kanji": "企",
-            "kunyomi": "くわだてる/たくらむ",
-            "onyomi": "キ",
-            "english": "undertake"
+            "kanji": "治る",
+            "reading": "なおる",
+            "english": "recover",
+            "appearance": 0
         },
         {
             "id": 266,
-            "kanji": "真",
-            "kunyomi": "ま/まこと",
-            "onyomi": "シン",
-            "english": "true"
+            "kanji": "片付ける",
+            "reading": "かたづける",
+            "english": "tidy up",
+            "appearance": 0
         },
         {
             "id": 267,
-            "kanji": "流",
-            "kunyomi": "ながれる/ながれ/ながす",
-            "onyomi": "リュウ/ル",
-            "english": "current"
+            "kanji": "汚れる",
+            "reading": "よごれる",
+            "english": "get dirty",
+            "appearance": 0
         },
         {
             "id": 268,
-            "kanji": "格",
-            "kunyomi": "",
-            "onyomi": "カク/コウ",
-            "english": "status"
+            "kanji": "乾く",
+            "reading": "かわく",
+            "english": "dry",
+            "appearance": 0
         },
         {
             "id": 269,
-            "kanji": "有",
-            "kunyomi": "ある",
-            "onyomi": "ユウ/ウ",
-            "english": "possess"
+            "kanji": "濡れる",
+            "reading": "ぬれる",
+            "english": "get wet",
+            "appearance": 0
         },
         {
             "id": 270,
-            "kanji": "疑",
-            "kunyomi": "うたがう",
-            "onyomi": "ギ",
-            "english": "doubt"
+            "kanji": "沸く",
+            "reading": "わく",
+            "english": "boil",
+            "appearance": 0
         },
         {
             "id": 271,
-            "kanji": "口",
-            "kunyomi": "くち",
-            "onyomi": "コウ/ク",
-            "english": "mouth"
+            "kanji": "沸かす",
+            "reading": "わかす",
+            "english": "boil water",
+            "appearance": 0
         },
         {
             "id": 272,
-            "kanji": "過",
-            "kunyomi": "すぎる/すぎ/すごす",
-            "onyomi": "カ",
-            "english": "overdo"
+            "kanji": "焼く",
+            "reading": "やく",
+            "english": "grill",
+            "appearance": 0
         },
         {
             "id": 273,
-            "kanji": "局",
-            "kunyomi": "つぼね",
-            "onyomi": "キョク",
-            "english": "bureau"
+            "kanji": "煮る",
+            "reading": "にる",
+            "english": "simmer",
+            "appearance": 0
         },
         {
             "id": 274,
-            "kanji": "少",
-            "kunyomi": "すくない/すこし",
-            "onyomi": "ショウ",
-            "english": "few"
+            "kanji": "混ぜる",
+            "reading": "まぜる",
+            "english": "mix",
+            "appearance": 0
         },
         {
             "id": 275,
-            "kanji": "放",
-            "kunyomi": "はなす/っぱなし/はなつ",
-            "onyomi": "ホウ",
-            "english": "set free"
+            "kanji": "冷やす",
+            "reading": "ひやす",
+            "english": "chill",
+            "appearance": 0
         },
         {
             "id": 276,
-            "kanji": "税",
-            "kunyomi": "",
-            "onyomi": "ゼイ",
-            "english": "tax"
+            "kanji": "温める",
+            "reading": "あたためる",
+            "english": "warm up",
+            "appearance": 0
         },
         {
             "id": 277,
-            "kanji": "検",
-            "kunyomi": "しらべる",
-            "onyomi": "ケン",
-            "english": "examination"
+            "kanji": "残る",
+            "reading": "のこる",
+            "english": "remain",
+            "appearance": 0
         },
         {
             "id": 278,
-            "kanji": "藤",
-            "kunyomi": "ふじ",
-            "onyomi": "トウ/ドウ",
-            "english": "wisteria"
+            "kanji": "残す",
+            "reading": "のこす",
+            "english": "leave behind",
+            "appearance": 0
         },
         {
             "id": 279,
-            "kanji": "町",
-            "kunyomi": "まち",
-            "onyomi": "チョウ",
-            "english": "town"
+            "kanji": "足りる",
+            "reading": "たりる",
+            "english": "be enough",
+            "appearance": 0
         },
         {
             "id": 280,
-            "kanji": "常",
-            "kunyomi": "つね/とこ",
-            "onyomi": "ジョウ",
-            "english": "usual"
+            "kanji": "増える",
+            "reading": "ふえる",
+            "english": "increase",
+            "appearance": 0
         },
         {
             "id": 281,
-            "kanji": "校",
-            "kunyomi": "",
-            "onyomi": "コウ/キョウ",
-            "english": "exam"
+            "kanji": "増やす",
+            "reading": "ふやす",
+            "english": "increase",
+            "appearance": 0
         },
         {
             "id": 282,
-            "kanji": "料",
-            "kunyomi": "",
-            "onyomi": "リョウ",
-            "english": "fee"
+            "kanji": "減る",
+            "reading": "へる",
+            "english": "decrease",
+            "appearance": 0
         },
         {
             "id": 283,
-            "kanji": "沢",
-            "kunyomi": "さわ/うるおい/うるおす",
-            "onyomi": "タク",
-            "english": "swamp"
+            "kanji": "減らす",
+            "reading": "へらす",
+            "english": "reduce",
+            "appearance": 0
         },
         {
             "id": 284,
-            "kanji": "裁",
-            "kunyomi": "たつ/さばく",
-            "onyomi": "サイ",
-            "english": "tailor"
+            "kanji": "変わる",
+            "reading": "かわる",
+            "english": "change",
+            "appearance": 0
         },
         {
             "id": 285,
-            "kanji": "状",
-            "kunyomi": "",
-            "onyomi": "ジョウ",
-            "english": "status quo"
+            "kanji": "変える",
+            "reading": "かえる",
+            "english": "alter",
+            "appearance": 0
         },
         {
             "id": 286,
-            "kanji": "工",
-            "kunyomi": "",
-            "onyomi": "コウ/ク",
-            "english": "craft"
+            "kanji": "続く",
+            "reading": "つづく",
+            "english": "continue",
+            "appearance": 0
         },
         {
             "id": 287,
-            "kanji": "建",
-            "kunyomi": "たてる/たて/だて",
-            "onyomi": "ケン/コン",
-            "english": "build"
+            "kanji": "続ける",
+            "reading": "つづける",
+            "english": "keep doing",
+            "appearance": 0
         },
         {
             "id": 288,
-            "kanji": "語",
-            "kunyomi": "かたる/かたらう",
-            "onyomi": "ゴ",
-            "english": "word"
+            "kanji": "始まる",
+            "reading": "はじまる",
+            "english": "begin",
+            "appearance": 0
         },
         {
             "id": 289,
-            "kanji": "球",
-            "kunyomi": "たま",
-            "onyomi": "キュウ",
-            "english": "ball"
+            "kanji": "始める",
+            "reading": "はじめる",
+            "english": "start",
+            "appearance": 0
         },
         {
             "id": 290,
-            "kanji": "営",
-            "kunyomi": "いとなむ/いとなみ",
-            "onyomi": "エイ",
-            "english": "occupation"
+            "kanji": "済む",
+            "reading": "すむ",
+            "english": "be finished",
+            "appearance": 0
         },
         {
             "id": 291,
-            "kanji": "空",
-            "kunyomi": "そら/から/あく",
-            "onyomi": "クウ",
-            "english": "empty"
+            "kanji": "済ませる",
+            "reading": "すませる",
+            "english": "finish up",
+            "appearance": 0
         },
         {
             "id": 292,
-            "kanji": "職",
-            "kunyomi": "",
-            "onyomi": "ショク/ソク",
-            "english": "post"
+            "kanji": "終える",
+            "reading": "おえる",
+            "english": "finish",
+            "appearance": 0
         },
         {
             "id": 293,
-            "kanji": "証",
-            "kunyomi": "あかし",
-            "onyomi": "ショウ",
-            "english": "evidence"
+            "kanji": "止まる",
+            "reading": "とまる",
+            "english": "stop",
+            "appearance": 0
         },
         {
             "id": 294,
-            "kanji": "土",
-            "kunyomi": "つち",
-            "onyomi": "ド/ト",
-            "english": "soil"
+            "kanji": "止める",
+            "reading": "とめる",
+            "english": "stop",
+            "appearance": 0
         },
         {
             "id": 295,
-            "kanji": "与",
-            "kunyomi": "あたえる/あずかる/くみする",
-            "onyomi": "ヨ",
-            "english": "bestow"
+            "kanji": "辞める",
+            "reading": "やめる",
+            "english": "quit",
+            "appearance": 0
         },
         {
             "id": 296,
-            "kanji": "急",
-            "kunyomi": "いそぐ/いそぎ/せく",
-            "onyomi": "キュウ",
-            "english": "hurry"
+            "kanji": "進む",
+            "reading": "すすむ",
+            "english": "advance",
+            "appearance": 0
         },
         {
             "id": 297,
-            "kanji": "止",
-            "kunyomi": "とまる/どまり/とめる",
-            "onyomi": "シ",
-            "english": "stop"
+            "kanji": "進める",
+            "reading": "すすめる",
+            "english": "advance",
+            "appearance": 0
         },
         {
             "id": 298,
-            "kanji": "送",
-            "kunyomi": "おくる",
-            "onyomi": "ソウ",
-            "english": "escort"
+            "kanji": "慣れる",
+            "reading": "なれる",
+            "english": "get used to",
+            "appearance": 0
         },
         {
             "id": 299,
-            "kanji": "援",
-            "kunyomi": "",
-            "onyomi": "エン",
-            "english": "abet"
+            "kanji": "覚える",
+            "reading": "おぼえる",
+            "english": "memorize",
+            "appearance": 0
         },
         {
             "id": 300,
-            "kanji": "供",
-            "kunyomi": "とも/そなえる/ども",
-            "onyomi": "キョウ/ク",
-            "english": "submit"
+            "kanji": "思い出す",
+            "reading": "おもいだす",
+            "english": "recall",
+            "appearance": 0
         },
         {
             "id": 301,
-            "kanji": "可",
-            "kunyomi": "べき/べし",
-            "onyomi": "カ/コク",
-            "english": "can"
+            "kanji": "忘れる",
+            "reading": "わすれる",
+            "english": "forget",
+            "appearance": 0
         },
         {
             "id": 302,
-            "kanji": "役",
-            "kunyomi": "",
-            "onyomi": "ヤク/エキ",
-            "english": "duty"
+            "kanji": "間違える",
+            "reading": "まちがえる",
+            "english": "make a mistake",
+            "appearance": 0
         },
         {
             "id": 303,
-            "kanji": "構",
-            "kunyomi": "かまえる/かまう",
-            "onyomi": "コウ",
-            "english": "posture"
+            "kanji": "気付く",
+            "reading": "きづく",
+            "english": "notice",
+            "appearance": 0
         },
         {
             "id": 304,
-            "kanji": "木",
-            "kunyomi": "き/こ",
-            "onyomi": "ボク/モク",
-            "english": "tree"
+            "kanji": "認める",
+            "reading": "みとめる",
+            "english": "admit",
+            "appearance": 0
         },
         {
             "id": 305,
-            "kanji": "割",
-            "kunyomi": "わる/わり/われる",
-            "onyomi": "カツ",
-            "english": "proportion"
+            "kanji": "引き止める",
+            "reading": "ひきとめる",
+            "english": "hold back",
+            "appearance": 0
         },
         {
             "id": 306,
-            "kanji": "聞",
-            "kunyomi": "きく/きこえる",
-            "onyomi": "ブン/モン",
-            "english": "hear"
+            "kanji": "感じる",
+            "reading": "かんじる",
+            "english": "feel",
+            "appearance": 0
         },
         {
             "id": 307,
-            "kanji": "身",
-            "kunyomi": "み",
-            "onyomi": "シン",
-            "english": "somebody"
+            "kanji": "考える",
+            "reading": "かんがえる",
+            "english": "think",
+            "appearance": 0
         },
         {
             "id": 308,
-            "kanji": "費",
-            "kunyomi": "ついやす/ついえる",
-            "onyomi": "ヒ",
-            "english": "expense"
+            "kanji": "悩む",
+            "reading": "なやむ",
+            "english": "worry",
+            "appearance": 0
         },
         {
             "id": 309,
-            "kanji": "付",
-            "kunyomi": "つける/づける/つけ",
-            "onyomi": "フ",
-            "english": "adhere"
+            "kanji": "困る",
+            "reading": "こまる",
+            "english": "be troubled",
+            "appearance": 0
         },
         {
             "id": 310,
-            "kanji": "施",
-            "kunyomi": "ほどこす",
-            "onyomi": "シ/セ",
-            "english": "give"
+            "kanji": "驚く",
+            "reading": "おどろく",
+            "english": "be surprised",
+            "appearance": 0
         },
         {
             "id": 311,
-            "kanji": "切",
-            "kunyomi": "きる/きり/ぎり",
-            "onyomi": "セツ/サイ",
-            "english": "cut"
+            "kanji": "喜ぶ",
+            "reading": "よろこぶ",
+            "english": "rejoice",
+            "appearance": 0
         },
         {
             "id": 312,
-            "kanji": "由",
-            "kunyomi": "よし/よる",
-            "onyomi": "ユ/ユウ",
-            "english": "wherefore"
+            "kanji": "怒る",
+            "reading": "おこる",
+            "english": "get angry",
+            "appearance": 0
         },
         {
             "id": 313,
-            "kanji": "説",
-            "kunyomi": "とく",
-            "onyomi": "セツ/ゼイ",
-            "english": "opinion"
+            "kanji": "泣く",
+            "reading": "なく",
+            "english": "cry",
+            "appearance": 0
         },
         {
             "id": 314,
-            "kanji": "転",
-            "kunyomi": "ころがる/ころげる/ころがす",
-            "onyomi": "テン",
-            "english": "revolve"
+            "kanji": "笑う",
+            "reading": "わらう",
+            "english": "laugh",
+            "appearance": 0
         },
         {
             "id": 315,
-            "kanji": "食",
-            "kunyomi": "くう/くらう/たべる",
-            "onyomi": "ショク/ジキ",
-            "english": "eat"
+            "kanji": "楽しむ",
+            "reading": "たのしむ",
+            "english": "enjoy",
+            "appearance": 0
         },
         {
             "id": 316,
-            "kanji": "比",
-            "kunyomi": "くらべる",
-            "onyomi": "ヒ",
-            "english": "compare"
+            "kanji": "疲れる",
+            "reading": "つかれる",
+            "english": "get tired",
+            "appearance": 0
         },
         {
             "id": 317,
-            "kanji": "難",
-            "kunyomi": "かたい/がたい/むずかしい",
-            "onyomi": "ナン",
-            "english": "difficult"
+            "kanji": "眠る",
+            "reading": "ねむる",
+            "english": "sleep",
+            "appearance": 0
         },
         {
             "id": 318,
-            "kanji": "防",
-            "kunyomi": "ふせぐ",
-            "onyomi": "ボウ",
-            "english": "ward off"
+            "kanji": "起こす",
+            "reading": "おこす",
+            "english": "wake someone",
+            "appearance": 0
         },
         {
             "id": 319,
-            "kanji": "補",
-            "kunyomi": "おぎなう",
-            "onyomi": "ホ",
-            "english": "supplement"
+            "kanji": "過ごす",
+            "reading": "すごす",
+            "english": "spend time",
+            "appearance": 0
         },
         {
             "id": 320,
-            "kanji": "車",
-            "kunyomi": "くるま",
-            "onyomi": "シャ",
-            "english": "car"
+            "kanji": "暮らす",
+            "reading": "くらす",
+            "english": "live",
+            "appearance": 0
         },
         {
             "id": 321,
-            "kanji": "優",
-            "kunyomi": "やさしい/すぐれる/まさる",
-            "onyomi": "ユウ/ウ",
-            "english": "tenderness"
+            "kanji": "育つ",
+            "reading": "そだつ",
+            "english": "grow up",
+            "appearance": 0
         },
         {
             "id": 322,
-            "kanji": "夫",
-            "kunyomi": "おっと/それ",
-            "onyomi": "フ/フウ",
-            "english": "husband"
+            "kanji": "育てる",
+            "reading": "そだてる",
+            "english": "raise",
+            "appearance": 0
         },
         {
             "id": 323,
-            "kanji": "研",
-            "kunyomi": "とぐ",
-            "onyomi": "ケン",
-            "english": "polish"
+            "kanji": "働く",
+            "reading": "はたらく",
+            "english": "work",
+            "appearance": 0
         },
         {
             "id": 324,
-            "kanji": "収",
-            "kunyomi": "おさめる/おさまる",
-            "onyomi": "シュウ",
-            "english": "income"
+            "kanji": "勤める",
+            "reading": "つとめる",
+            "english": "be employed",
+            "appearance": 0
         },
         {
             "id": 325,
-            "kanji": "断",
-            "kunyomi": "たつ/ことわる/さだめる",
-            "onyomi": "ダン",
-            "english": "severance"
+            "kanji": "頑張る",
+            "reading": "がんばる",
+            "english": "do one's best",
+            "appearance": 0
         },
         {
             "id": 326,
-            "kanji": "井",
-            "kunyomi": "い",
-            "onyomi": "セイ/ショウ",
-            "english": "well"
+            "kanji": "間違う",
+            "reading": "まちがう",
+            "english": "be mistaken",
+            "appearance": 0
         },
         {
             "id": 327,
-            "kanji": "何",
-            "kunyomi": "なに/なん",
-            "onyomi": "カ",
-            "english": "what"
+            "kanji": "似る",
+            "reading": "にる",
+            "english": "resemble",
+            "appearance": 0
         },
         {
             "id": 328,
-            "kanji": "南",
-            "kunyomi": "みなみ",
-            "onyomi": "ナン/ナ",
-            "english": "south"
+            "kanji": "似合う",
+            "reading": "にあう",
+            "english": "suit",
+            "appearance": 0
         },
         {
             "id": 329,
-            "kanji": "石",
-            "kunyomi": "いし",
-            "onyomi": "セキ/シャク",
-            "english": "stone"
+            "kanji": "合う",
+            "reading": "あう",
+            "english": "fit",
+            "appearance": 0
         },
         {
             "id": 330,
-            "kanji": "足",
-            "kunyomi": "あし/たりる/たる",
-            "onyomi": "ソク",
-            "english": "leg"
+            "kanji": "合わせる",
+            "reading": "あわせる",
+            "english": "match",
+            "appearance": 0
         },
         {
             "id": 331,
-            "kanji": "違",
-            "kunyomi": "ちがう/ちがい/ちがえる",
-            "onyomi": "イ",
-            "english": "difference"
+            "kanji": "受ける",
+            "reading": "うける",
+            "english": "take",
+            "appearance": 0
         },
         {
             "id": 332,
-            "kanji": "消",
-            "kunyomi": "きえる/けす",
-            "onyomi": "ショウ",
-            "english": "extinguish"
+            "kanji": "受かる",
+            "reading": "うかる",
+            "english": "pass an exam",
+            "appearance": 0
         },
         {
             "id": 333,
-            "kanji": "境",
-            "kunyomi": "さかい",
-            "onyomi": "キョウ/ケイ",
-            "english": "boundary"
+            "kanji": "落ちる",
+            "reading": "おちる",
+            "english": "fall",
+            "appearance": 0
         },
         {
             "id": 334,
-            "kanji": "神",
-            "kunyomi": "かみ/かん/こう",
-            "onyomi": "シン/ジン",
-            "english": "gods"
+            "kanji": "申し訳ない",
+            "reading": "もうしわけない",
+            "english": "sorry",
+            "appearance": 0
         },
         {
             "id": 335,
-            "kanji": "番",
-            "kunyomi": "つがい",
-            "onyomi": "バン",
-            "english": "turn"
+            "kanji": "許す",
+            "reading": "ゆるす",
+            "english": "forgive",
+            "appearance": 0
         },
         {
             "id": 336,
-            "kanji": "規",
-            "kunyomi": "",
-            "onyomi": "キ",
-            "english": "standard"
+            "kanji": "守る",
+            "reading": "まもる",
+            "english": "protect",
+            "appearance": 0
         },
         {
             "id": 337,
-            "kanji": "術",
-            "kunyomi": "すべ",
-            "onyomi": "ジュツ",
-            "english": "art"
+            "kanji": "破る",
+            "reading": "やぶる",
+            "english": "break a rule",
+            "appearance": 0
         },
         {
             "id": 338,
-            "kanji": "護",
-            "kunyomi": "まもる",
-            "onyomi": "ゴ",
-            "english": "safeguard"
+            "kanji": "避ける",
+            "reading": "さける",
+            "english": "avoid",
+            "appearance": 0
         },
         {
             "id": 339,
-            "kanji": "展",
-            "kunyomi": "",
-            "onyomi": "テン",
-            "english": "unfold"
+            "kanji": "防ぐ",
+            "reading": "ふせぐ",
+            "english": "prevent",
+            "appearance": 0
         },
         {
             "id": 340,
-            "kanji": "態",
-            "kunyomi": "わざと",
-            "onyomi": "タイ",
-            "english": "attitude"
+            "kanji": "起こる",
+            "reading": "おこる",
+            "english": "happen",
+            "appearance": 0
         },
         {
             "id": 341,
-            "kanji": "導",
-            "kunyomi": "みちびく",
-            "onyomi": "ドウ",
-            "english": "guidance"
+            "kanji": "起きる",
+            "reading": "おきる",
+            "english": "occur",
+            "appearance": 0
         },
         {
             "id": 342,
-            "kanji": "鮮",
-            "kunyomi": "あざやか",
-            "onyomi": "セン",
-            "english": "fresh"
+            "kanji": "見送る",
+            "reading": "みおくる",
+            "english": "see off",
+            "appearance": 0
         },
         {
             "id": 343,
-            "kanji": "備",
-            "kunyomi": "そなえる/そなわる/つぶさに",
-            "onyomi": "ビ",
-            "english": "equip"
+            "kanji": "見直す",
+            "reading": "みなおす",
+            "english": "review",
+            "appearance": 0
         },
         {
             "id": 344,
-            "kanji": "宅",
-            "kunyomi": "",
-            "onyomi": "タク",
-            "english": "home"
+            "kanji": "取り消す",
+            "reading": "とりけす",
+            "english": "cancel",
+            "appearance": 0
         },
         {
             "id": 345,
-            "kanji": "害",
-            "kunyomi": "",
-            "onyomi": "ガイ",
-            "english": "harm"
+            "kanji": "取り替える",
+            "reading": "とりかえる",
+            "english": "replace",
+            "appearance": 0
         },
         {
             "id": 346,
-            "kanji": "配",
-            "kunyomi": "くばる",
-            "onyomi": "ハイ",
-            "english": "distribute"
+            "kanji": "取り出す",
+            "reading": "とりだす",
+            "english": "take out",
+            "appearance": 0
         },
         {
             "id": 347,
-            "kanji": "副",
-            "kunyomi": "",
-            "onyomi": "フク",
-            "english": "vice-"
+            "kanji": "引き出す",
+            "reading": "ひきだす",
+            "english": "withdraw",
+            "appearance": 0
         },
         {
             "id": 348,
-            "kanji": "算",
-            "kunyomi": "そろ",
-            "onyomi": "サン",
-            "english": "calculate"
+            "kanji": "引き受ける",
+            "reading": "ひきうける",
+            "english": "undertake",
+            "appearance": 0
         },
         {
             "id": 349,
-            "kanji": "視",
-            "kunyomi": "みる",
-            "onyomi": "シ",
-            "english": "inspection"
+            "kanji": "振り返る",
+            "reading": "ふりかえる",
+            "english": "look back",
+            "appearance": 0
         },
         {
             "id": 350,
-            "kanji": "条",
-            "kunyomi": "えだ/すじ",
-            "onyomi": "ジョウ/チョウ",
-            "english": "article"
+            "kanji": "思いつく",
+            "reading": "おもいつく",
+            "english": "think of",
+            "appearance": 0
         },
         {
             "id": 351,
-            "kanji": "幹",
-            "kunyomi": "みき",
-            "onyomi": "カン",
-            "english": "tree trunk"
+            "kanji": "楽しい",
+            "reading": "たのしい",
+            "english": "fun",
+            "appearance": 0
         },
         {
             "id": 352,
-            "kanji": "独",
-            "kunyomi": "ひとり",
-            "onyomi": "ドク/トク",
-            "english": "single"
+            "kanji": "嬉しい",
+            "reading": "うれしい",
+            "english": "happy",
+            "appearance": 0
         },
         {
             "id": 353,
-            "kanji": "警",
-            "kunyomi": "いましめる",
-            "onyomi": "ケイ",
-            "english": "admonish"
+            "kanji": "悲しい",
+            "reading": "かなしい",
+            "english": "sad",
+            "appearance": 0
         },
         {
             "id": 354,
-            "kanji": "宮",
-            "kunyomi": "みや",
-            "onyomi": "キュウ/グウ",
-            "english": "shinto shrine"
+            "kanji": "寂しい",
+            "reading": "さびしい,さみしい",
+            "english": "lonely",
+            "appearance": 0
         },
         {
             "id": 355,
-            "kanji": "究",
-            "kunyomi": "きわめる",
-            "onyomi": "キュウ/ク",
-            "english": "research"
+            "kanji": "懐かしい",
+            "reading": "なつかしい",
+            "english": "nostalgic",
+            "appearance": 0
         },
         {
             "id": 356,
-            "kanji": "育",
-            "kunyomi": "そだつ/そだち/そだてる",
-            "onyomi": "イク",
-            "english": "bring up"
+            "kanji": "恥ずかしい",
+            "reading": "はずかしい",
+            "english": "embarrassing",
+            "appearance": 0
         },
         {
             "id": 357,
-            "kanji": "席",
-            "kunyomi": "むしろ",
-            "onyomi": "セキ",
-            "english": "seat"
+            "kanji": "悔しい",
+            "reading": "くやしい",
+            "english": "frustrating",
+            "appearance": 0
         },
         {
             "id": 358,
-            "kanji": "輸",
-            "kunyomi": "",
-            "onyomi": "ユ/シュ",
-            "english": "transport"
+            "kanji": "羨ましい",
+            "reading": "うらやましい",
+            "english": "enviable",
+            "appearance": 0
         },
         {
             "id": 359,
-            "kanji": "訪",
-            "kunyomi": "おとずれる/たずねる/とう",
-            "onyomi": "ホウ",
-            "english": "call on"
+            "kanji": "恐ろしい",
+            "reading": "おそろしい",
+            "english": "terrifying",
+            "appearance": 0
         },
         {
             "id": 360,
-            "kanji": "楽",
-            "kunyomi": "たのしい/たのしむ/このむ",
-            "onyomi": "ガク/ラク",
-            "english": "music"
+            "kanji": "苦しい",
+            "reading": "くるしい",
+            "english": "painful",
+            "appearance": 0
         },
         {
             "id": 361,
-            "kanji": "起",
-            "kunyomi": "おきる/おこる/おこす",
-            "onyomi": "キ",
-            "english": "rouse"
+            "kanji": "辛い",
+            "reading": "つらい",
+            "english": "tough",
+            "appearance": 0
         },
         {
             "id": 362,
-            "kanji": "着",
-            "kunyomi": "きる/ぎ/きせる",
-            "onyomi": "チャク/ジャク",
-            "english": "don"
+            "kanji": "眠い",
+            "reading": "ねむい",
+            "english": "sleepy",
+            "appearance": 0
         },
         {
             "id": 363,
-            "kanji": "乗",
-            "kunyomi": "のる/のり/のせる",
-            "onyomi": "ジョウ/ショウ",
-            "english": "ride"
+            "kanji": "だるい",
+            "reading": "だるい",
+            "english": "sluggish",
+            "appearance": 0
         },
         {
             "id": 364,
-            "kanji": "店",
-            "kunyomi": "みせ/たな",
-            "onyomi": "テン",
-            "english": "store"
+            "kanji": "面倒",
+            "reading": "メンドウ",
+            "english": "troublesome",
+            "appearance": 0
         },
         {
             "id": 365,
-            "kanji": "述",
-            "kunyomi": "のべる",
-            "onyomi": "ジュツ",
-            "english": "mention"
+            "kanji": "大変",
+            "reading": "タイヘン",
+            "english": "difficult",
+            "appearance": 0
         },
         {
             "id": 366,
-            "kanji": "残",
-            "kunyomi": "のこる/のこす/そこなう",
-            "onyomi": "ザン/サン",
-            "english": "remainder"
+            "kanji": "大切",
+            "reading": "タイセツ",
+            "english": "important",
+            "appearance": 0
         },
         {
             "id": 367,
-            "kanji": "想",
-            "kunyomi": "おもう",
-            "onyomi": "ソウ/ソ",
-            "english": "concept"
+            "kanji": "大事",
+            "reading": "ダイジ",
+            "english": "important",
+            "appearance": 0
         },
         {
             "id": 368,
-            "kanji": "線",
-            "kunyomi": "すじ",
-            "onyomi": "セン",
-            "english": "line"
+            "kanji": "必要",
+            "reading": "ヒツヨウ",
+            "english": "required",
+            "appearance": 0
         },
         {
             "id": 369,
-            "kanji": "率",
-            "kunyomi": "ひきいる",
-            "onyomi": "ソツ/リツ",
-            "english": "ratio"
+            "kanji": "十分",
+            "reading": "ジュウブン",
+            "english": "sufficient",
+            "appearance": 0
         },
         {
             "id": 370,
-            "kanji": "病",
-            "kunyomi": "やまい/やむ/やみ",
-            "onyomi": "ビョウ/ヘイ",
-            "english": "ill"
+            "kanji": "無理",
+            "reading": "ムリ",
+            "english": "impossible",
+            "appearance": 0
         },
         {
             "id": 371,
-            "kanji": "農",
-            "kunyomi": "",
-            "onyomi": "ノウ",
-            "english": "agriculture"
+            "kanji": "可能",
+            "reading": "カノウ",
+            "english": "possible",
+            "appearance": 0
         },
         {
             "id": 372,
-            "kanji": "州",
-            "kunyomi": "す",
-            "onyomi": "シュウ/ス",
-            "english": "state"
+            "kanji": "不便",
+            "reading": "フベン",
+            "english": "inconvenient",
+            "appearance": 0
         },
         {
             "id": 373,
-            "kanji": "武",
-            "kunyomi": "たけ/たけし",
-            "onyomi": "ブ/ム",
-            "english": "warrior"
+            "kanji": "便利",
+            "reading": "ベンリ",
+            "english": "convenient",
+            "appearance": 0
         },
         {
             "id": 374,
-            "kanji": "声",
-            "kunyomi": "こえ/こわ",
-            "onyomi": "セイ/ショウ",
-            "english": "voice"
+            "kanji": "複雑",
+            "reading": "フクザツ",
+            "english": "complicated",
+            "appearance": 0
         },
         {
             "id": 375,
-            "kanji": "質",
-            "kunyomi": "たち/ただす/もと",
-            "onyomi": "シツ/シチ",
-            "english": "substance"
+            "kanji": "簡単",
+            "reading": "カンタン",
+            "english": "simple",
+            "appearance": 0
         },
         {
             "id": 376,
-            "kanji": "念",
-            "kunyomi": "",
-            "onyomi": "ネン",
-            "english": "wish"
+            "kanji": "丁寧",
+            "reading": "テイネイ",
+            "english": "polite",
+            "appearance": 0
         },
         {
             "id": 377,
-            "kanji": "待",
-            "kunyomi": "まつ/まち",
-            "onyomi": "タイ",
-            "english": "wait"
+            "kanji": "失礼",
+            "reading": "シツレイ",
+            "english": "rude",
+            "appearance": 0
         },
         {
             "id": 378,
-            "kanji": "試",
-            "kunyomi": "こころみる/ためす",
-            "onyomi": "シ",
-            "english": "test"
+            "kanji": "真面目",
+            "reading": "まじめ",
+            "english": "serious",
+            "appearance": 0
         },
         {
             "id": 379,
-            "kanji": "族",
-            "kunyomi": "",
-            "onyomi": "ゾク",
-            "english": "tribe"
+            "kanji": "正直",
+            "reading": "ショウジキ",
+            "english": "honest",
+            "appearance": 0
         },
         {
             "id": 380,
-            "kanji": "象",
-            "kunyomi": "かたどる",
-            "onyomi": "ショウ/ゾウ",
-            "english": "elephant"
+            "kanji": "素直",
+            "reading": "すなお",
+            "english": "honest",
+            "appearance": 0
         },
         {
             "id": 381,
-            "kanji": "銀",
-            "kunyomi": "しろがね",
-            "onyomi": "ギン",
-            "english": "silver"
+            "kanji": "親切",
+            "reading": "シンセツ",
+            "english": "kind",
+            "appearance": 0
         },
         {
             "id": 382,
-            "kanji": "域",
-            "kunyomi": "",
-            "onyomi": "イキ",
-            "english": "range"
+            "kanji": "得意",
+            "reading": "トクイ",
+            "english": "skilled",
+            "appearance": 0
         },
         {
             "id": 383,
-            "kanji": "助",
-            "kunyomi": "すけ/たすける/たすかる",
-            "onyomi": "ジョ",
-            "english": "help"
+            "kanji": "苦手",
+            "reading": "にがて",
+            "english": "weak at",
+            "appearance": 0
         },
         {
             "id": 384,
-            "kanji": "労",
-            "kunyomi": "ろうする/いたわる/いたずき",
-            "onyomi": "ロウ",
-            "english": "labor"
+            "kanji": "上手",
+            "reading": "じょうず",
+            "english": "skillful",
+            "appearance": 0
         },
         {
             "id": 385,
-            "kanji": "例",
-            "kunyomi": "たとえる",
-            "onyomi": "レイ",
-            "english": "example"
+            "kanji": "下手",
+            "reading": "へた",
+            "english": "unskilled",
+            "appearance": 0
         },
         {
             "id": 386,
-            "kanji": "衛",
-            "kunyomi": "",
-            "onyomi": "エイ/エ",
-            "english": "defense"
+            "kanji": "熱心",
+            "reading": "ネッシン",
+            "english": "enthusiastic",
+            "appearance": 0
         },
         {
             "id": 387,
-            "kanji": "然",
-            "kunyomi": "しか/さ/しかり",
-            "onyomi": "ゼン/ネン",
-            "english": "sort of thing"
+            "kanji": "積極的",
+            "reading": "セッキョクテキ",
+            "english": "proactive",
+            "appearance": 0
         },
         {
             "id": 388,
-            "kanji": "早",
-            "kunyomi": "はや/さ/はやい",
-            "onyomi": "ソウ/サッ",
-            "english": "early"
+            "kanji": "消極的",
+            "reading": "ショウキョクテキ",
+            "english": "passive",
+            "appearance": 0
         },
         {
             "id": 389,
-            "kanji": "張",
-            "kunyomi": "はる/はり/ばり",
-            "onyomi": "チョウ",
-            "english": "lengthen"
+            "kanji": "適当",
+            "reading": "テキトウ",
+            "english": "appropriate",
+            "appearance": 0
         },
         {
             "id": 390,
-            "kanji": "映",
-            "kunyomi": "うつる/うつす/はえる",
-            "onyomi": "エイ",
-            "english": "reflect"
+            "kanji": "正確",
+            "reading": "セイカク",
+            "english": "accurate",
+            "appearance": 0
         },
         {
             "id": 391,
-            "kanji": "限",
-            "kunyomi": "かぎる/かぎり",
-            "onyomi": "ゲン",
-            "english": "limit"
+            "kanji": "確か",
+            "reading": "たしか",
+            "english": "certain",
+            "appearance": 0
         },
         {
             "id": 392,
-            "kanji": "親",
-            "kunyomi": "おや/したしい/したしむ",
-            "onyomi": "シン",
-            "english": "parent"
+            "kanji": "曖昧",
+            "reading": "アイマイ",
+            "english": "ambiguous",
+            "appearance": 0
         },
         {
             "id": 393,
-            "kanji": "額",
-            "kunyomi": "ひたい",
-            "onyomi": "ガク",
-            "english": "forehead"
+            "kanji": "詳しい",
+            "reading": "くわしい",
+            "english": "detailed",
+            "appearance": 0
         },
         {
             "id": 394,
-            "kanji": "監",
-            "kunyomi": "",
-            "onyomi": "カン",
-            "english": "oversee"
+            "kanji": "珍しい",
+            "reading": "めずらしい",
+            "english": "unusual",
+            "appearance": 0
         },
         {
             "id": 395,
-            "kanji": "環",
-            "kunyomi": "わ",
-            "onyomi": "カン",
-            "english": "ring"
+            "kanji": "物足りない",
+            "reading": "ものたりない",
+            "english": "unsatisfying",
+            "appearance": 0
         },
         {
             "id": 396,
-            "kanji": "験",
-            "kunyomi": "ためし/あかし/しるし",
-            "onyomi": "ケン/ゲン",
-            "english": "verification"
+            "kanji": "素晴らしい",
+            "reading": "すばらしい",
+            "english": "wonderful",
+            "appearance": 0
         },
         {
             "id": 397,
-            "kanji": "追",
-            "kunyomi": "おう",
-            "onyomi": "ツイ",
-            "english": "chase"
+            "kanji": "美しい",
+            "reading": "うつくしい",
+            "english": "beautiful",
+            "appearance": 0
         },
         {
             "id": 398,
-            "kanji": "審",
-            "kunyomi": "つまびらか/つぶさに",
-            "onyomi": "シン",
-            "english": "hearing"
+            "kanji": "可愛らしい",
+            "reading": "かわいらしい",
+            "english": "adorable",
+            "appearance": 0
         },
         {
             "id": 399,
-            "kanji": "商",
-            "kunyomi": "あきなう",
-            "onyomi": "ショウ",
-            "english": "make a deal"
+            "kanji": "格好いい",
+            "reading": "かっこいい",
+            "english": "cool",
+            "appearance": 0
         },
         {
             "id": 400,
-            "kanji": "葉",
-            "kunyomi": "は",
-            "onyomi": "ヨウ",
-            "english": "leaf"
+            "kanji": "優しい",
+            "reading": "やさしい",
+            "english": "kind",
+            "appearance": 0
         },
         {
             "id": 401,
-            "kanji": "義",
-            "kunyomi": "",
-            "onyomi": "ギ",
-            "english": "righteousness"
+            "kanji": "厳しい",
+            "reading": "きびしい",
+            "english": "strict",
+            "appearance": 0
         },
         {
             "id": 402,
-            "kanji": "伝",
-            "kunyomi": "つて/つたわる/つたえる",
-            "onyomi": "デン/テン",
-            "english": "transmit"
+            "kanji": "細かい",
+            "reading": "こまかい",
+            "english": "fine",
+            "appearance": 0
         },
         {
             "id": 403,
-            "kanji": "働",
-            "kunyomi": "はたらく",
-            "onyomi": "ドウ",
-            "english": "work"
+            "kanji": "柔らかい",
+            "reading": "やわらかい",
+            "english": "soft",
+            "appearance": 0
         },
         {
             "id": 404,
-            "kanji": "形",
-            "kunyomi": "かた/かたち/がた",
-            "onyomi": "ケイ/ギョウ",
-            "english": "shape"
+            "kanji": "硬い",
+            "reading": "かたい",
+            "english": "hard",
+            "appearance": 0
         },
         {
             "id": 405,
-            "kanji": "景",
-            "kunyomi": "",
-            "onyomi": "ケイ",
-            "english": "scenery"
+            "kanji": "濃い",
+            "reading": "こい",
+            "english": "strong",
+            "appearance": 0
         },
         {
             "id": 406,
-            "kanji": "落",
-            "kunyomi": "おちる/おち/おとす",
-            "onyomi": "ラク",
-            "english": "fall"
+            "kanji": "薄い",
+            "reading": "うすい",
+            "english": "thin",
+            "appearance": 0
         },
         {
             "id": 407,
-            "kanji": "欧",
-            "kunyomi": "うたう/はく",
-            "onyomi": "オウ",
-            "english": "europe"
+            "kanji": "浅い",
+            "reading": "あさい",
+            "english": "shallow",
+            "appearance": 0
         },
         {
             "id": 408,
-            "kanji": "担",
-            "kunyomi": "かつぐ/になう",
-            "onyomi": "タン",
-            "english": "shouldering"
+            "kanji": "深い",
+            "reading": "ふかい",
+            "english": "deep",
+            "appearance": 0
         },
         {
             "id": 409,
-            "kanji": "好",
-            "kunyomi": "このむ/すく/よい",
-            "onyomi": "コウ",
-            "english": "fond"
+            "kanji": "眩しい",
+            "reading": "まぶしい",
+            "english": "dazzling",
+            "appearance": 0
         },
         {
             "id": 410,
-            "kanji": "退",
-            "kunyomi": "しりぞく/しりぞける/ひく",
-            "onyomi": "タイ",
-            "english": "retreat"
+            "kanji": "涼しい",
+            "reading": "すずしい",
+            "english": "cool",
+            "appearance": 0
         },
         {
             "id": 411,
-            "kanji": "準",
-            "kunyomi": "じゅんじる/じゅんずる/なぞらえる",
-            "onyomi": "ジュン",
-            "english": "semi-"
+            "kanji": "蒸し暑い",
+            "reading": "むしあつい",
+            "english": "humid",
+            "appearance": 0
         },
         {
             "id": 412,
-            "kanji": "賞",
-            "kunyomi": "ほめる",
-            "onyomi": "ショウ",
-            "english": "prize"
+            "kanji": "暖かい",
+            "reading": "あたたかい",
+            "english": "warm",
+            "appearance": 0
         },
         {
             "id": 413,
-            "kanji": "訴",
-            "kunyomi": "うったえる",
-            "onyomi": "ソ",
-            "english": "accusation"
+            "kanji": "清潔",
+            "reading": "セイケツ",
+            "english": "clean",
+            "appearance": 0
         },
         {
             "id": 414,
-            "kanji": "辺",
-            "kunyomi": "べ/あたり/ほとり",
-            "onyomi": "ヘン",
-            "english": "environs"
+            "kanji": "新鮮",
+            "reading": "シンセン",
+            "english": "fresh",
+            "appearance": 0
         },
         {
             "id": 415,
-            "kanji": "造",
-            "kunyomi": "つくる/つくり/づくり",
-            "onyomi": "ゾウ",
-            "english": "create"
+            "kanji": "豊か",
+            "reading": "ゆたか",
+            "english": "abundant",
+            "appearance": 0
         },
         {
             "id": 416,
-            "kanji": "英",
-            "kunyomi": "はなぶさ",
-            "onyomi": "エイ",
-            "english": "england"
+            "kanji": "突然",
+            "reading": "トツゼン",
+            "english": "suddenly",
+            "appearance": 0
         },
         {
             "id": 417,
-            "kanji": "被",
-            "kunyomi": "こうむる/おおう/かぶる",
-            "onyomi": "ヒ",
-            "english": "incur"
+            "kanji": "急に",
+            "reading": "きゅうに",
+            "english": "suddenly",
+            "appearance": 0
         },
         {
             "id": 418,
-            "kanji": "株",
-            "kunyomi": "かぶ",
-            "onyomi": "シュ",
-            "english": "stocks"
+            "kanji": "早速",
+            "reading": "サッソク",
+            "english": "right away",
+            "appearance": 0
         },
         {
             "id": 419,
-            "kanji": "頭",
-            "kunyomi": "あたま/かしら/がしら",
-            "onyomi": "トウ/ズ",
-            "english": "head"
+            "kanji": "直ちに",
+            "reading": "ただちに",
+            "english": "immediately",
+            "appearance": 0
         },
         {
             "id": 420,
-            "kanji": "技",
-            "kunyomi": "わざ",
-            "onyomi": "ギ",
-            "english": "skill"
+            "kanji": "次第に",
+            "reading": "しだいに",
+            "english": "gradually",
+            "appearance": 0
         },
         {
             "id": 421,
-            "kanji": "低",
-            "kunyomi": "ひくい/ひくめる/ひくまる",
-            "onyomi": "テイ",
-            "english": "lower"
+            "kanji": "徐々に",
+            "reading": "じょじょに",
+            "english": "gradually",
+            "appearance": 0
         },
         {
             "id": 422,
-            "kanji": "毎",
-            "kunyomi": "ごと/ごとに",
-            "onyomi": "マイ",
-            "english": "every"
+            "kanji": "相変わらず",
+            "reading": "あいかわらず",
+            "english": "as usual",
+            "appearance": 0
         },
         {
             "id": 423,
-            "kanji": "医",
-            "kunyomi": "いやす/いする/くすし",
-            "onyomi": "イ",
-            "english": "doctor"
+            "kanji": "普段",
+            "reading": "フダン",
+            "english": "usually",
+            "appearance": 0
         },
         {
             "id": 424,
-            "kanji": "復",
-            "kunyomi": "また",
-            "onyomi": "フク",
-            "english": "restore"
+            "kanji": "時々",
+            "reading": "ときどき",
+            "english": "sometimes",
+            "appearance": 0
         },
         {
             "id": 425,
-            "kanji": "仕",
-            "kunyomi": "つかえる",
-            "onyomi": "シ/ジ",
-            "english": "attend"
+            "kanji": "滅多に",
+            "reading": "めったに",
+            "english": "rarely",
+            "appearance": 0
         },
         {
             "id": 426,
-            "kanji": "去",
-            "kunyomi": "さる",
-            "onyomi": "キョ/コ",
-            "english": "gone"
+            "kanji": "頻繁に",
+            "reading": "ひんぱんに",
+            "english": "frequently",
+            "appearance": 0
         },
         {
             "id": 427,
-            "kanji": "姿",
-            "kunyomi": "すがた",
-            "onyomi": "シ",
-            "english": "figure"
+            "kanji": "絶対に",
+            "reading": "ぜったいに",
+            "english": "absolutely",
+            "appearance": 0
         },
         {
             "id": 428,
-            "kanji": "味",
-            "kunyomi": "あじ/あじわう",
-            "onyomi": "ミ",
-            "english": "flavor"
+            "kanji": "必ず",
+            "reading": "かならず",
+            "english": "without fail",
+            "appearance": 0
         },
         {
             "id": 429,
-            "kanji": "負",
-            "kunyomi": "まける/まかす/おう",
-            "onyomi": "フ",
-            "english": "defeat"
+            "kanji": "恐らく",
+            "reading": "おそらく",
+            "english": "probably",
+            "appearance": 0
         },
         {
             "id": 430,
-            "kanji": "閣",
-            "kunyomi": "",
-            "onyomi": "カク",
-            "english": "tower"
+            "kanji": "多分",
+            "reading": "タブン",
+            "english": "probably",
+            "appearance": 0
         },
         {
             "id": 431,
-            "kanji": "韓",
-            "kunyomi": "から/いげた",
-            "onyomi": "カン",
-            "english": "korea"
+            "kanji": "意外に",
+            "reading": "いがいに",
+            "english": "unexpectedly",
+            "appearance": 0
         },
         {
             "id": 432,
-            "kanji": "渡",
-            "kunyomi": "わたる/わたす",
-            "onyomi": "ト",
-            "english": "transit"
+            "kanji": "実は",
+            "reading": "じつは",
+            "english": "actually",
+            "appearance": 0
         },
         {
             "id": 433,
-            "kanji": "失",
-            "kunyomi": "うしなう/うせる",
-            "onyomi": "シツ",
-            "english": "lose"
+            "kanji": "実際に",
+            "reading": "じっさいに",
+            "english": "in practice",
+            "appearance": 0
         },
         {
             "id": 434,
-            "kanji": "移",
-            "kunyomi": "うつる/うつす",
-            "onyomi": "イ",
-            "english": "shift"
+            "kanji": "確かに",
+            "reading": "たしかに",
+            "english": "indeed",
+            "appearance": 0
         },
         {
             "id": 435,
-            "kanji": "差",
-            "kunyomi": "さす/さし",
-            "onyomi": "サ",
-            "english": "distinction"
+            "kanji": "特に",
+            "reading": "とくに",
+            "english": "especially",
+            "appearance": 0
         },
         {
             "id": 436,
-            "kanji": "衆",
-            "kunyomi": "おおい",
-            "onyomi": "シュウ/シュ",
-            "english": "masses"
+            "kanji": "基本的に",
+            "reading": "きほんてきに",
+            "english": "basically",
+            "appearance": 0
         },
         {
             "id": 437,
-            "kanji": "個",
-            "kunyomi": "",
-            "onyomi": "コ/カ",
-            "english": "individual"
+            "kanji": "比較的",
+            "reading": "ヒカクテキ",
+            "english": "relatively",
+            "appearance": 0
         },
         {
             "id": 438,
-            "kanji": "門",
-            "kunyomi": "かど/と",
-            "onyomi": "モン",
-            "english": "gate"
+            "kanji": "結構",
+            "reading": "ケッコウ",
+            "english": "quite",
+            "appearance": 0
         },
         {
             "id": 439,
-            "kanji": "写",
-            "kunyomi": "うつ/うつす/うつる",
-            "onyomi": "シャ/ジャ",
-            "english": "copy"
+            "kanji": "随分",
+            "reading": "ズイブン",
+            "english": "considerably",
+            "appearance": 0
         },
         {
             "id": 440,
-            "kanji": "評",
-            "kunyomi": "",
-            "onyomi": "ヒョウ",
-            "english": "evaluate"
+            "kanji": "大体",
+            "reading": "ダイタイ",
+            "english": "roughly",
+            "appearance": 0
         },
         {
             "id": 441,
-            "kanji": "課",
-            "kunyomi": "",
-            "onyomi": "カ",
-            "english": "chapter"
+            "kanji": "全く",
+            "reading": "まったく",
+            "english": "entirely",
+            "appearance": 0
         },
         {
             "id": 442,
-            "kanji": "末",
-            "kunyomi": "すえ",
-            "onyomi": "マツ/バツ",
-            "english": "end"
+            "kanji": "全然",
+            "reading": "ゼンゼン",
+            "english": "not at all",
+            "appearance": 0
         },
         {
             "id": 443,
-            "kanji": "守",
-            "kunyomi": "もり/まもる/まもり",
-            "onyomi": "シュ/ス",
-            "english": "guard"
+            "kanji": "別に",
+            "reading": "べつに",
+            "english": "not particularly",
+            "appearance": 0
         },
         {
             "id": 444,
-            "kanji": "若",
-            "kunyomi": "わかい/わか/もしくわ",
-            "onyomi": "ジャク/ニャク",
-            "english": "young"
+            "kanji": "例えば",
+            "reading": "たとえば",
+            "english": "for example",
+            "appearance": 0
         },
         {
             "id": 445,
-            "kanji": "脳",
-            "kunyomi": "のうずる",
-            "onyomi": "ノウ/ドウ",
-            "english": "brain"
+            "kanji": "結局",
+            "reading": "ケッキョク",
+            "english": "after all",
+            "appearance": 0
         },
         {
             "id": 446,
-            "kanji": "極",
-            "kunyomi": "きわめる/きわまる/きわまり",
-            "onyomi": "キョク/ゴク",
-            "english": "poles"
+            "kanji": "逆に",
+            "reading": "ぎゃくに",
+            "english": "conversely",
+            "appearance": 0
         },
         {
             "id": 447,
-            "kanji": "種",
-            "kunyomi": "たね/ぐさ",
-            "onyomi": "シュ",
-            "english": "species"
+            "kanji": "一応",
+            "reading": "イチオウ",
+            "english": "just in case",
+            "appearance": 0
         },
         {
             "id": 448,
-            "kanji": "美",
-            "kunyomi": "うつくしい",
-            "onyomi": "ビ/ミ",
-            "english": "beauty"
+            "kanji": "一緒に",
+            "reading": "いっしょに",
+            "english": "together",
+            "appearance": 0
         },
         {
             "id": 449,
-            "kanji": "岡",
-            "kunyomi": "おか",
-            "onyomi": "コウ",
-            "english": "mount"
+            "kanji": "思わず",
+            "reading": "おもわず",
+            "english": "involuntarily",
+            "appearance": 0
         },
         {
             "id": 450,
-            "kanji": "影",
-            "kunyomi": "かげ",
-            "onyomi": "エイ",
-            "english": "shadow"
+            "kanji": "せっかく",
+            "reading": "せっかく",
+            "english": "after all that effort",
+            "appearance": 0
         },
         {
             "id": 451,
-            "kanji": "命",
-            "kunyomi": "いのち",
-            "onyomi": "メイ/ミョウ",
-            "english": "fate"
+            "kanji": "初めまして",
+            "reading": "はじめまして",
+            "english": "nice to meet you",
+            "appearance": 0
         },
         {
             "id": 452,
-            "kanji": "含",
-            "kunyomi": "ふくむ/ふくめる",
-            "onyomi": "ガン",
-            "english": "contain"
+            "kanji": "宜しくお願いします",
+            "reading": "よろしくおねがいします",
+            "english": "pleased to meet you",
+            "appearance": 0
         },
         {
             "id": 453,
-            "kanji": "福",
-            "kunyomi": "",
-            "onyomi": "フク",
-            "english": "blessing"
+            "kanji": "お世話になります",
+            "reading": "おせわになります",
+            "english": "thanks for your support",
+            "appearance": 0
         },
         {
             "id": 454,
-            "kanji": "蔵",
-            "kunyomi": "くら/おさめる/かくれる",
-            "onyomi": "ゾウ/ソウ",
-            "english": "storehouse"
+            "kanji": "お疲れ様です",
+            "reading": "おつかれさまです",
+            "english": "thanks for your work",
+            "appearance": 0
         },
         {
             "id": 455,
-            "kanji": "量",
-            "kunyomi": "はかる",
-            "onyomi": "リョウ",
-            "english": "quantity"
+            "kanji": "お先に失礼します",
+            "reading": "おさきにしつれいします",
+            "english": "excuse me for leaving",
+            "appearance": 0
         },
         {
             "id": 456,
-            "kanji": "望",
-            "kunyomi": "のぞむ/もち",
-            "onyomi": "ボウ/モウ",
-            "english": "ambition"
+            "kanji": "ご無沙汰しています",
+            "reading": "ごぶさたしています",
+            "english": "long time no see",
+            "appearance": 0
         },
         {
             "id": 457,
-            "kanji": "松",
-            "kunyomi": "まつ",
-            "onyomi": "ショウ",
-            "english": "pine tree"
+            "kanji": "お久しぶりです",
+            "reading": "おひさしぶりです",
+            "english": "long time no see",
+            "appearance": 0
         },
         {
             "id": 458,
-            "kanji": "非",
-            "kunyomi": "あらず",
-            "onyomi": "ヒ",
-            "english": "un-"
+            "kanji": "お邪魔します",
+            "reading": "おじゃまします",
+            "english": "excuse my intrusion",
+            "appearance": 0
         },
         {
             "id": 459,
-            "kanji": "撃",
-            "kunyomi": "うつ",
-            "onyomi": "ゲキ",
-            "english": "beat"
+            "kanji": "失礼します",
+            "reading": "しつれいします",
+            "english": "excuse me",
+            "appearance": 0
         },
         {
             "id": 460,
-            "kanji": "佐",
-            "kunyomi": "",
-            "onyomi": "サ",
-            "english": "assistant"
+            "kanji": "申し訳ありません",
+            "reading": "もうしわけありません",
+            "english": "I'm sorry",
+            "appearance": 0
         },
         {
             "id": 461,
-            "kanji": "核",
-            "kunyomi": "",
-            "onyomi": "カク",
-            "english": "nucleus"
+            "kanji": "お待たせしました",
+            "reading": "おまたせしました",
+            "english": "sorry for the wait",
+            "appearance": 0
         },
         {
             "id": 462,
-            "kanji": "観",
-            "kunyomi": "みる/しめす",
-            "onyomi": "カン",
-            "english": "outlook"
+            "kanji": "少々お待ちください",
+            "reading": "しょうしょうおまちください",
+            "english": "please wait",
+            "appearance": 0
         },
         {
             "id": 463,
-            "kanji": "察",
-            "kunyomi": "",
-            "onyomi": "サツ",
-            "english": "guess"
+            "kanji": "お大事に",
+            "reading": "おだいじに",
+            "english": "get well soon",
+            "appearance": 0
         },
         {
             "id": 464,
-            "kanji": "整",
-            "kunyomi": "ととのえる/ととのう",
-            "onyomi": "セイ",
-            "english": "organize"
+            "kanji": "お気を付けて",
+            "reading": "おきをつけて",
+            "english": "take care",
+            "appearance": 0
         },
         {
             "id": 465,
-            "kanji": "段",
-            "kunyomi": "",
-            "onyomi": "ダン/タン",
-            "english": "grade"
+            "kanji": "気にしないで",
+            "reading": "きにしないで",
+            "english": "don't worry",
+            "appearance": 0
         },
         {
             "id": 466,
-            "kanji": "横",
-            "kunyomi": "よこ",
-            "onyomi": "オウ",
-            "english": "sideways"
+            "kanji": "無理しないで",
+            "reading": "むりしないで",
+            "english": "don't overdo it",
+            "appearance": 0
         },
         {
             "id": 467,
-            "kanji": "融",
-            "kunyomi": "とける/とかす",
-            "onyomi": "ユウ",
-            "english": "dissolve"
+            "kanji": "ご馳走様でした",
+            "reading": "ごちそうさまでした",
+            "english": "thanks for the meal",
+            "appearance": 0
         },
         {
             "id": 468,
-            "kanji": "型",
-            "kunyomi": "かた/がた",
-            "onyomi": "ケイ",
-            "english": "mould"
+            "kanji": "頂きます",
+            "reading": "いただきます",
+            "english": "thanks for the food",
+            "appearance": 0
         },
         {
             "id": 469,
-            "kanji": "白",
-            "kunyomi": "しろ/しら/しろい",
-            "onyomi": "ハク/ビャク",
-            "english": "white"
+            "kanji": "行ってきます",
+            "reading": "いってきます",
+            "english": "I'm off",
+            "appearance": 0
         },
         {
             "id": 470,
-            "kanji": "深",
-            "kunyomi": "ふかい/ぶかい/ふかまる",
-            "onyomi": "シン",
-            "english": "deep"
+            "kanji": "行ってらっしゃい",
+            "reading": "いってらっしゃい",
+            "english": "see you later",
+            "appearance": 0
         },
         {
             "id": 471,
-            "kanji": "字",
-            "kunyomi": "あざ/あざな/な",
-            "onyomi": "ジ",
-            "english": "character"
+            "kanji": "お帰りなさい",
+            "reading": "おかえりなさい",
+            "english": "welcome home",
+            "appearance": 0
         },
         {
             "id": 472,
-            "kanji": "答",
-            "kunyomi": "こたえる/こたえ",
-            "onyomi": "トウ",
-            "english": "solution"
+            "kanji": "お元気で",
+            "reading": "おげんきで",
+            "english": "take care",
+            "appearance": 0
         },
         {
             "id": 473,
-            "kanji": "夜",
-            "kunyomi": "よ/よる",
-            "onyomi": "ヤ",
-            "english": "night"
+            "kanji": "お陰様で",
+            "reading": "おかげさまで",
+            "english": "thanks to you",
+            "appearance": 0
         },
         {
             "id": 474,
-            "kanji": "製",
-            "kunyomi": "",
-            "onyomi": "セイ",
-            "english": "made in..."
+            "kanji": "助かりました",
+            "reading": "たすかりました",
+            "english": "that helped",
+            "appearance": 0
         },
         {
             "id": 475,
-            "kanji": "票",
-            "kunyomi": "",
-            "onyomi": "ヒョウ",
-            "english": "ballot"
+            "kanji": "了解しました",
+            "reading": "りょうかいしました",
+            "english": "understood",
+            "appearance": 0
         },
         {
             "id": 476,
-            "kanji": "況",
-            "kunyomi": "まして/いわんや/おもむき",
-            "onyomi": "キョウ",
-            "english": "condition"
+            "kanji": "承知しました",
+            "reading": "しょうちしました",
+            "english": "certainly",
+            "appearance": 0
         },
         {
             "id": 477,
-            "kanji": "音",
-            "kunyomi": "おと/ね",
-            "onyomi": "オン/イン",
-            "english": "sound"
+            "kanji": "構いません",
+            "reading": "かまいません",
+            "english": "I don't mind",
+            "appearance": 0
         },
         {
             "id": 478,
-            "kanji": "申",
-            "kunyomi": "もうす/もうし/さる",
-            "onyomi": "シン",
-            "english": "have the honor to"
+            "kanji": "気を付ける",
+            "reading": "きをつける",
+            "english": "be careful",
+            "appearance": 0
         },
         {
             "id": 479,
-            "kanji": "様",
-            "kunyomi": "さま/さん",
-            "onyomi": "ヨウ/ショウ",
-            "english": "esq."
+            "kanji": "気になる",
+            "reading": "きになる",
+            "english": "be concerned",
+            "appearance": 0
         },
         {
             "id": 480,
-            "kanji": "財",
-            "kunyomi": "たから",
-            "onyomi": "ザイ/サイ",
-            "english": "property"
+            "kanji": "気に入る",
+            "reading": "きにいる",
+            "english": "take a liking to",
+            "appearance": 0
         },
         {
             "id": 481,
-            "kanji": "港",
-            "kunyomi": "みなと",
-            "onyomi": "コウ",
-            "english": "harbor"
+            "kanji": "気がする",
+            "reading": "きがする",
+            "english": "have a feeling",
+            "appearance": 0
         },
         {
             "id": 482,
-            "kanji": "識",
-            "kunyomi": "しる/しるす",
-            "onyomi": "シキ",
-            "english": "discriminating"
+            "kanji": "気が付く",
+            "reading": "きがつく",
+            "english": "notice",
+            "appearance": 0
         },
         {
             "id": 483,
-            "kanji": "注",
-            "kunyomi": "そそぐ/さす/つぐ",
-            "onyomi": "チュウ",
-            "english": "pour"
+            "kanji": "気を使う",
+            "reading": "きをつかう",
+            "english": "be considerate",
+            "appearance": 0
         },
         {
             "id": 484,
-            "kanji": "呼",
-            "kunyomi": "よぶ",
-            "onyomi": "コ",
-            "english": "call"
+            "kanji": "役に立つ",
+            "reading": "やくにたつ",
+            "english": "be useful",
+            "appearance": 0
         },
         {
             "id": 485,
-            "kanji": "渉",
-            "kunyomi": "わたる",
-            "onyomi": "ショウ",
-            "english": "ford"
+            "kanji": "念のため",
+            "reading": "ねんのため",
+            "english": "just in case",
+            "appearance": 0
         },
         {
             "id": 486,
-            "kanji": "達",
-            "kunyomi": "たち",
-            "onyomi": "タツ/ダ",
-            "english": "accomplished"
+            "kanji": "時間がかかる",
+            "reading": "じかんがかかる",
+            "english": "take time",
+            "appearance": 0
         },
         {
             "id": 487,
-            "kanji": "良",
-            "kunyomi": "よい/いい",
-            "onyomi": "リョウ",
-            "english": "good"
+            "kanji": "時間を作る",
+            "reading": "じかんをつくる",
+            "english": "make time",
+            "appearance": 0
         },
         {
             "id": 488,
-            "kanji": "響",
-            "kunyomi": "ひびく",
-            "onyomi": "キョウ",
-            "english": "echo"
+            "kanji": "都合が悪い",
+            "reading": "つごうがわるい",
+            "english": "be unavailable",
+            "appearance": 0
         },
         {
             "id": 489,
-            "kanji": "阪",
-            "kunyomi": "さか",
-            "onyomi": "ハン",
-            "english": "heights"
+            "kanji": "予定を立てる",
+            "reading": "よていをたてる",
+            "english": "make plans",
+            "appearance": 0
         },
         {
             "id": 490,
-            "kanji": "帰",
-            "kunyomi": "かえる/かえす/おくる",
-            "onyomi": "キ",
-            "english": "homecoming"
+            "kanji": "約束を守る",
+            "reading": "やくそくをまもる",
+            "english": "keep a promise",
+            "appearance": 0
         },
         {
             "id": 491,
-            "kanji": "針",
-            "kunyomi": "はり",
-            "onyomi": "シン",
-            "english": "needle"
+            "kanji": "連絡を取る",
+            "reading": "れんらくをとる",
+            "english": "get in touch",
+            "appearance": 0
         },
         {
             "id": 492,
-            "kanji": "専",
-            "kunyomi": "もっぱら",
-            "onyomi": "セン",
-            "english": "specialty"
+            "kanji": "相談に乗る",
+            "reading": "そうだんにのる",
+            "english": "offer advice",
+            "appearance": 0
         },
         {
             "id": 493,
-            "kanji": "推",
-            "kunyomi": "おす",
-            "onyomi": "スイ",
-            "english": "conjecture"
+            "kanji": "道に迷う",
+            "reading": "みちにまよう",
+            "english": "get lost",
+            "appearance": 0
         },
         {
             "id": 494,
-            "kanji": "谷",
-            "kunyomi": "たに/きわまる",
-            "onyomi": "コク",
-            "english": "valley"
+            "kanji": "席を外す",
+            "reading": "せきをはずす",
+            "english": "step away",
+            "appearance": 0
         },
         {
             "id": 495,
-            "kanji": "古",
-            "kunyomi": "ふる/ふるい/ふるす",
-            "onyomi": "コ",
-            "english": "old"
+            "kanji": "席が空く",
+            "reading": "せきがあく",
+            "english": "a seat opens up",
+            "appearance": 0
         },
         {
             "id": 496,
-            "kanji": "候",
-            "kunyomi": "そうろう",
-            "onyomi": "コウ",
-            "english": "climate"
+            "kanji": "お腹が空く",
+            "reading": "おなかがすく",
+            "english": "get hungry",
+            "appearance": 0
         },
         {
             "id": 497,
-            "kanji": "史",
-            "kunyomi": "",
-            "onyomi": "シ",
-            "english": "history"
+            "kanji": "喉が渇く",
+            "reading": "のどがかわく",
+            "english": "get thirsty",
+            "appearance": 0
         },
         {
             "id": 498,
-            "kanji": "天",
-            "kunyomi": "あま/あまつ/あめ",
-            "onyomi": "テン",
-            "english": "heavens"
+            "kanji": "風邪を引く",
+            "reading": "かぜをひく",
+            "english": "catch a cold",
+            "appearance": 0
         },
         {
             "id": 499,
-            "kanji": "階",
-            "kunyomi": "きざはし",
-            "onyomi": "カイ",
-            "english": "storey"
+            "kanji": "熱が出る",
+            "reading": "ねつがでる",
+            "english": "develop a fever",
+            "appearance": 0
         },
         {
             "id": 500,
-            "kanji": "程",
-            "kunyomi": "ほど",
-            "onyomi": "テイ",
-            "english": "extent"
-        },
-        {
-            "id": 501,
-            "kanji": "問題",
-            "kunyomi": "",
-            "onyomi": "モンダイ",
-            "english": "problem"
-        },
-        {
-            "id": 502,
-            "kanji": "時間",
-            "kunyomi": "",
-            "onyomi": "ジカン",
-            "english": "time"
-        },
-        {
-            "id": 503,
-            "kanji": "場合",
-            "kunyomi": "ばあい",
-            "onyomi": "",
-            "english": "case"
-        },
-        {
-            "id": 504,
-            "kanji": "必要",
-            "kunyomi": "",
-            "onyomi": "ヒツヨウ",
-            "english": "necessity"
-        },
-        {
-            "id": 505,
-            "kanji": "情報",
-            "kunyomi": "",
-            "onyomi": "ジョウホウ",
-            "english": "information"
-        },
-        {
-            "id": 506,
-            "kanji": "関係",
-            "kunyomi": "",
-            "onyomi": "カンケイ",
-            "english": "relationship"
-        },
-        {
-            "id": 507,
-            "kanji": "委員",
-            "kunyomi": "",
-            "onyomi": "イイン",
-            "english": "committee member"
-        },
-        {
-            "id": 508,
-            "kanji": "世界",
-            "kunyomi": "",
-            "onyomi": "セカイ",
-            "english": "world"
-        },
-        {
-            "id": 509,
-            "kanji": "社会",
-            "kunyomi": "",
-            "onyomi": "シャカイ",
-            "english": "society"
-        },
-        {
-            "id": 510,
-            "kanji": "記事",
-            "kunyomi": "",
-            "onyomi": "キジ",
-            "english": "article"
-        },
-        {
-            "id": 511,
-            "kanji": "意味",
-            "kunyomi": "",
-            "onyomi": "イミ",
-            "english": "meaning"
-        },
-        {
-            "id": 512,
-            "kanji": "会社",
-            "kunyomi": "",
-            "onyomi": "カイシャ",
-            "english": "company"
-        },
-        {
-            "id": 513,
-            "kanji": "人間",
-            "kunyomi": "",
-            "onyomi": "ニンゲン",
-            "english": "human"
-        },
-        {
-            "id": 514,
-            "kanji": "現在",
-            "kunyomi": "",
-            "onyomi": "ゲンザイ",
-            "english": "present"
-        },
-        {
-            "id": 515,
-            "kanji": "企業",
-            "kunyomi": "",
-            "onyomi": "キギョウ",
-            "english": "enterprise"
-        },
-        {
-            "id": 516,
-            "kanji": "可能",
-            "kunyomi": "",
-            "onyomi": "カノウ",
-            "english": "possibility"
-        },
-        {
-            "id": 517,
-            "kanji": "研究",
-            "kunyomi": "",
-            "onyomi": "ケンキュウ",
-            "english": "research"
-        },
-        {
-            "id": 518,
-            "kanji": "投稿",
-            "kunyomi": "",
-            "onyomi": "トウコウ",
-            "english": "submission"
-        },
-        {
-            "id": 519,
-            "kanji": "今回",
-            "kunyomi": "",
-            "onyomi": "コンカイ",
-            "english": "occasion"
-        },
-        {
-            "id": 520,
-            "kanji": "言葉",
-            "kunyomi": "ことば",
-            "onyomi": "",
-            "english": "word"
-        },
-        {
-            "id": 521,
-            "kanji": "経済",
-            "kunyomi": "",
-            "onyomi": "ケイザイ",
-            "english": "economy"
-        },
-        {
-            "id": 522,
-            "kanji": "最近",
-            "kunyomi": "",
-            "onyomi": "サイキン",
-            "english": "recently"
-        },
-        {
-            "id": 523,
-            "kanji": "結果",
-            "kunyomi": "",
-            "onyomi": "ケッカ",
-            "english": "result"
-        },
-        {
-            "id": 524,
-            "kanji": "生活",
-            "kunyomi": "",
-            "onyomi": "セイカツ",
-            "english": "life"
-        },
-        {
-            "id": 525,
-            "kanji": "時代",
-            "kunyomi": "",
-            "onyomi": "ジダイ",
-            "english": "era"
-        },
-        {
-            "id": 526,
-            "kanji": "政府",
-            "kunyomi": "",
-            "onyomi": "セイフ",
-            "english": "government"
-        },
-        {
-            "id": 527,
-            "kanji": "非常",
-            "kunyomi": "",
-            "onyomi": "ヒジョウ",
-            "english": "emergency"
-        },
-        {
-            "id": 528,
-            "kanji": "内容",
-            "kunyomi": "",
-            "onyomi": "ナイヨウ",
-            "english": "content"
-        },
-        {
-            "id": 529,
-            "kanji": "説明",
-            "kunyomi": "",
-            "onyomi": "セツメイ",
-            "english": "explanation"
-        },
-        {
-            "id": 530,
-            "kanji": "教育",
-            "kunyomi": "",
-            "onyomi": "キョウイク",
-            "english": "education"
-        },
-        {
-            "id": 531,
-            "kanji": "女性",
-            "kunyomi": "",
-            "onyomi": "ジョセイ",
-            "english": "woman"
-        },
-        {
-            "id": 532,
-            "kanji": "方法",
-            "kunyomi": "",
-            "onyomi": "ホウホウ",
-            "english": "method"
-        },
-        {
-            "id": 533,
-            "kanji": "利用",
-            "kunyomi": "",
-            "onyomi": "リヨウ",
-            "english": "use"
-        },
-        {
-            "id": 534,
-            "kanji": "紹介",
-            "kunyomi": "",
-            "onyomi": "ショウカイ",
-            "english": "introduction"
-        },
-        {
-            "id": 535,
-            "kanji": "技術",
-            "kunyomi": "",
-            "onyomi": "ギジュツ",
-            "english": "technology"
-        },
-        {
-            "id": 536,
-            "kanji": "活動",
-            "kunyomi": "",
-            "onyomi": "カツドウ",
-            "english": "activity"
-        },
-        {
-            "id": 537,
-            "kanji": "状況",
-            "kunyomi": "",
-            "onyomi": "ジョウキョウ",
-            "english": "situation"
-        },
-        {
-            "id": 538,
-            "kanji": "管理",
-            "kunyomi": "",
-            "onyomi": "カンリ",
-            "english": "management"
-        },
-        {
-            "id": 539,
-            "kanji": "環境",
-            "kunyomi": "",
-            "onyomi": "カンキョウ",
-            "english": "environment"
-        },
-        {
-            "id": 540,
-            "kanji": "地域",
-            "kunyomi": "",
-            "onyomi": "チイキ",
-            "english": "region"
-        },
-        {
-            "id": 541,
-            "kanji": "実際",
-            "kunyomi": "",
-            "onyomi": "ジッサイ",
-            "english": "reality"
-        },
-        {
-            "id": 542,
-            "kanji": "個人",
-            "kunyomi": "",
-            "onyomi": "コジン",
-            "english": "individual"
-        },
-        {
-            "id": 543,
-            "kanji": "意見",
-            "kunyomi": "",
-            "onyomi": "イケン",
-            "english": "opinion"
-        },
-        {
-            "id": 544,
-            "kanji": "状態",
-            "kunyomi": "",
-            "onyomi": "ジョウタイ",
-            "english": "condition"
-        },
-        {
-            "id": 545,
-            "kanji": "存在",
-            "kunyomi": "",
-            "onyomi": "ソンザイ",
-            "english": "existence"
-        },
-        {
-            "id": 546,
-            "kanji": "最後",
-            "kunyomi": "",
-            "onyomi": "サイゴ",
-            "english": "end"
-        },
-        {
-            "id": 547,
-            "kanji": "彼女",
-            "kunyomi": "かのじょ",
-            "onyomi": "",
-            "english": "girlfriend"
-        },
-        {
-            "id": 548,
-            "kanji": "理解",
-            "kunyomi": "",
-            "onyomi": "リカイ",
-            "english": "understanding"
-        },
-        {
-            "id": 549,
-            "kanji": "部分",
-            "kunyomi": "",
-            "onyomi": "ブブン",
-            "english": "portion"
-        },
-        {
-            "id": 550,
-            "kanji": "制度",
-            "kunyomi": "",
-            "onyomi": "セイド",
-            "english": "system"
-        },
-        {
-            "id": 551,
-            "kanji": "使用",
-            "kunyomi": "",
-            "onyomi": "シヨウ",
-            "english": "use"
-        },
-        {
-            "id": 552,
-            "kanji": "事業",
-            "kunyomi": "",
-            "onyomi": "ジギョウ",
-            "english": "business"
-        },
-        {
-            "id": 553,
-            "kanji": "固定",
-            "kunyomi": "",
-            "onyomi": "コテイ",
-            "english": "fixation"
-        },
-        {
-            "id": 554,
-            "kanji": "調査",
-            "kunyomi": "",
-            "onyomi": "チョウサ",
-            "english": "investigation"
-        },
-        {
-            "id": 555,
-            "kanji": "基本",
-            "kunyomi": "",
-            "onyomi": "キホン",
-            "english": "foundation"
-        },
-        {
-            "id": 556,
-            "kanji": "関連",
-            "kunyomi": "",
-            "onyomi": "カンレン",
-            "english": "connection"
-        },
-        {
-            "id": 557,
-            "kanji": "開発",
-            "kunyomi": "",
-            "onyomi": "カイハツ",
-            "english": "development"
-        },
-        {
-            "id": 558,
-            "kanji": "音楽",
-            "kunyomi": "",
-            "onyomi": "オンガク",
-            "english": "music"
-        },
-        {
-            "id": 559,
-            "kanji": "作品",
-            "kunyomi": "",
-            "onyomi": "サクヒン",
-            "english": "work"
-        },
-        {
-            "id": 560,
-            "kanji": "重要",
-            "kunyomi": "",
-            "onyomi": "ジュウヨウ",
-            "english": "importance"
-        },
-        {
-            "id": 561,
-            "kanji": "最初",
-            "kunyomi": "",
-            "onyomi": "サイショ",
-            "english": "beginning"
-        },
-        {
-            "id": 562,
-            "kanji": "国民",
-            "kunyomi": "",
-            "onyomi": "コクミン",
-            "english": "citizen"
-        },
-        {
-            "id": 563,
-            "kanji": "事件",
-            "kunyomi": "",
-            "onyomi": "ジケン",
-            "english": "incident"
-        },
-        {
-            "id": 564,
-            "kanji": "質問",
-            "kunyomi": "",
-            "onyomi": "シツモン",
-            "english": "question"
-        },
-        {
-            "id": 565,
-            "kanji": "主義",
-            "kunyomi": "",
-            "onyomi": "シュギ",
-            "english": "doctrine"
-        },
-        {
-            "id": 566,
-            "kanji": "理由",
-            "kunyomi": "",
-            "onyomi": "リユウ",
-            "english": "reason"
-        },
-        {
-            "id": 567,
-            "kanji": "場所",
-            "kunyomi": "ばしょ",
-            "onyomi": "",
-            "english": "place"
-        },
-        {
-            "id": 568,
-            "kanji": "機能",
-            "kunyomi": "",
-            "onyomi": "キノウ",
-            "english": "function"
-        },
-        {
-            "id": 569,
-            "kanji": "労働",
-            "kunyomi": "",
-            "onyomi": "ロウドウ",
-            "english": "labor"
-        },
-        {
-            "id": 570,
-            "kanji": "相手",
-            "kunyomi": "あいて",
-            "onyomi": "",
-            "english": "partner"
-        },
-        {
-            "id": 571,
-            "kanji": "国際",
-            "kunyomi": "",
-            "onyomi": "コクサイ",
-            "english": "international"
-        },
-        {
-            "id": 572,
-            "kanji": "自身",
-            "kunyomi": "",
-            "onyomi": "ジシン",
-            "english": "oneself"
-        },
-        {
-            "id": 573,
-            "kanji": "計画",
-            "kunyomi": "",
-            "onyomi": "ケイカク",
-            "english": "plan"
-        },
-        {
-            "id": 574,
-            "kanji": "政治",
-            "kunyomi": "",
-            "onyomi": "セイジ",
-            "english": "politics"
-        },
-        {
-            "id": 575,
-            "kanji": "今後",
-            "kunyomi": "",
-            "onyomi": "コンゴ",
-            "english": "hereafter"
-        },
-        {
-            "id": 576,
-            "kanji": "文化",
-            "kunyomi": "",
-            "onyomi": "ブンカ",
-            "english": "culture"
-        },
-        {
-            "id": 577,
-            "kanji": "大変",
-            "kunyomi": "",
-            "onyomi": "タイヘン",
-            "english": "hardship"
-        },
-        {
-            "id": 578,
-            "kanji": "評価",
-            "kunyomi": "",
-            "onyomi": "ヒョウカ",
-            "english": "evaluation"
-        },
-        {
-            "id": 579,
-            "kanji": "対応",
-            "kunyomi": "",
-            "onyomi": "タイオウ",
-            "english": "response"
-        },
-        {
-            "id": 580,
-            "kanji": "自由",
-            "kunyomi": "",
-            "onyomi": "ジユウ",
-            "english": "freedom"
-        },
-        {
-            "id": 581,
-            "kanji": "歴史",
-            "kunyomi": "",
-            "onyomi": "レキシ",
-            "english": "history"
-        },
-        {
-            "id": 582,
-            "kanji": "全体",
-            "kunyomi": "",
-            "onyomi": "ゼンタイ",
-            "english": "entirety"
-        },
-        {
-            "id": 583,
-            "kanji": "報告",
-            "kunyomi": "",
-            "onyomi": "ホウコク",
-            "english": "report"
-        },
-        {
-            "id": 584,
-            "kanji": "程度",
-            "kunyomi": "",
-            "onyomi": "テイド",
-            "english": "degree"
-        },
-        {
-            "id": 585,
-            "kanji": "人々",
-            "kunyomi": "ひとびと",
-            "onyomi": "",
-            "english": "people"
-        },
-        {
-            "id": 586,
-            "kanji": "予定",
-            "kunyomi": "",
-            "onyomi": "ヨテイ",
-            "english": "schedule"
-        },
-        {
-            "id": 587,
-            "kanji": "代表",
-            "kunyomi": "",
-            "onyomi": "ダイヒョウ",
-            "english": "representative"
-        },
-        {
-            "id": 588,
-            "kanji": "経験",
-            "kunyomi": "",
-            "onyomi": "ケイケン",
-            "english": "experience"
-        },
-        {
-            "id": 589,
-            "kanji": "以外",
-            "kunyomi": "",
-            "onyomi": "イガイ",
-            "english": "exception"
-        },
-        {
-            "id": 590,
-            "kanji": "価格",
-            "kunyomi": "",
-            "onyomi": "カカク",
-            "english": "price"
-        },
-        {
-            "id": 591,
-            "kanji": "投資",
-            "kunyomi": "",
-            "onyomi": "トウシ",
-            "english": "investment"
-        },
-        {
-            "id": 592,
-            "kanji": "経営",
-            "kunyomi": "",
-            "onyomi": "ケイエイ",
-            "english": "management"
-        },
-        {
-            "id": 593,
-            "kanji": "自然",
-            "kunyomi": "",
-            "onyomi": "シゼン",
-            "english": "nature"
-        },
-        {
-            "id": 594,
-            "kanji": "商品",
-            "kunyomi": "",
-            "onyomi": "ショウヒン",
-            "english": "product"
-        },
-        {
-            "id": 595,
-            "kanji": "発表",
-            "kunyomi": "",
-            "onyomi": "ハッピョウ",
-            "english": "announcement"
-        },
-        {
-            "id": 596,
-            "kanji": "目的",
-            "kunyomi": "",
-            "onyomi": "モクテキ",
-            "english": "purpose"
-        },
-        {
-            "id": 597,
-            "kanji": "影響",
-            "kunyomi": "",
-            "onyomi": "エイキョウ",
-            "english": "influence"
-        },
-        {
-            "id": 598,
-            "kanji": "地方",
-            "kunyomi": "",
-            "onyomi": "チホウ",
-            "english": "region"
-        },
-        {
-            "id": 599,
-            "kanji": "選手",
-            "kunyomi": "",
-            "onyomi": "センシュ",
-            "english": "athlete"
-        },
-        {
-            "id": 600,
-            "kanji": "確認",
-            "kunyomi": "",
-            "onyomi": "カクニン",
-            "english": "confirmation"
-        },
-        {
-            "id": 601,
-            "kanji": "中心",
-            "kunyomi": "",
-            "onyomi": "チュウシン",
-            "english": "center"
-        },
-        {
-            "id": 602,
-            "kanji": "市場",
-            "kunyomi": "",
-            "onyomi": "シジョウ",
-            "english": "market"
-        },
-        {
-            "id": 603,
-            "kanji": "提供",
-            "kunyomi": "",
-            "onyomi": "テイキョウ",
-            "english": "provision"
-        },
-        {
-            "id": 604,
-            "kanji": "事実",
-            "kunyomi": "",
-            "onyomi": "ジジツ",
-            "english": "fact"
-        },
-        {
-            "id": 605,
-            "kanji": "簡単",
-            "kunyomi": "",
-            "onyomi": "カンタン",
-            "english": "simple"
-        },
-        {
-            "id": 606,
-            "kanji": "当然",
-            "kunyomi": "",
-            "onyomi": "トウゼン",
-            "english": "naturally"
-        },
-        {
-            "id": 607,
-            "kanji": "以下",
-            "kunyomi": "",
-            "onyomi": "イカ",
-            "english": "below"
-        },
-        {
-            "id": 608,
-            "kanji": "責任",
-            "kunyomi": "",
-            "onyomi": "セキニン",
-            "english": "responsibility"
-        },
-        {
-            "id": 609,
-            "kanji": "議論",
-            "kunyomi": "",
-            "onyomi": "ギロン",
-            "english": "discussion"
-        },
-        {
-            "id": 610,
-            "kanji": "以前",
-            "kunyomi": "",
-            "onyomi": "イゼン",
-            "english": "previously"
-        },
-        {
-            "id": 611,
-            "kanji": "判断",
-            "kunyomi": "",
-            "onyomi": "ハンダン",
-            "english": "judgment"
-        },
-        {
-            "id": 612,
-            "kanji": "専門",
-            "kunyomi": "",
-            "onyomi": "センモン",
-            "english": "specialty"
-        },
-        {
-            "id": 613,
-            "kanji": "家族",
-            "kunyomi": "",
-            "onyomi": "カゾク",
-            "english": "family"
-        },
-        {
-            "id": 614,
-            "kanji": "期待",
-            "kunyomi": "",
-            "onyomi": "キタイ",
-            "english": "expectation"
-        },
-        {
-            "id": 615,
-            "kanji": "効果",
-            "kunyomi": "",
-            "onyomi": "コウカ",
-            "english": "effect"
-        },
-        {
-            "id": 616,
-            "kanji": "検討",
-            "kunyomi": "",
-            "onyomi": "ケントウ",
-            "english": "consideration"
-        },
-        {
-            "id": 617,
-            "kanji": "普通",
-            "kunyomi": "",
-            "onyomi": "フツウ",
-            "english": "normal"
-        },
-        {
-            "id": 618,
-            "kanji": "組織",
-            "kunyomi": "",
-            "onyomi": "ソシキ",
-            "english": "organization"
-        },
-        {
-            "id": 619,
-            "kanji": "政策",
-            "kunyomi": "",
-            "onyomi": "セイサク",
-            "english": "policy"
-        },
-        {
-            "id": 620,
-            "kanji": "行動",
-            "kunyomi": "",
-            "onyomi": "コウドウ",
-            "english": "action"
-        },
-        {
-            "id": 621,
-            "kanji": "年間",
-            "kunyomi": "",
-            "onyomi": "ネンカン",
-            "english": "year span"
-        },
-        {
-            "id": 622,
-            "kanji": "当時",
-            "kunyomi": "",
-            "onyomi": "トウジ",
-            "english": "then"
-        },
-        {
-            "id": 623,
-            "kanji": "販売",
-            "kunyomi": "",
-            "onyomi": "ハンバイ",
-            "english": "sales"
-        },
-        {
-            "id": 624,
-            "kanji": "購入",
-            "kunyomi": "",
-            "onyomi": "コウニュウ",
-            "english": "purchase"
-        },
-        {
-            "id": 625,
-            "kanji": "科学",
-            "kunyomi": "",
-            "onyomi": "カガク",
-            "english": "science"
-        },
-        {
-            "id": 626,
-            "kanji": "監督",
-            "kunyomi": "",
-            "onyomi": "カントク",
-            "english": "supervision"
-        },
-        {
-            "id": 627,
-            "kanji": "意識",
-            "kunyomi": "",
-            "onyomi": "イシキ",
-            "english": "consciousness"
-        },
-        {
-            "id": 628,
-            "kanji": "生産",
-            "kunyomi": "",
-            "onyomi": "セイサン",
-            "english": "production"
-        },
-        {
-            "id": 629,
-            "kanji": "表現",
-            "kunyomi": "",
-            "onyomi": "ヒョウゲン",
-            "english": "expression"
-        },
-        {
-            "id": 630,
-            "kanji": "戦争",
-            "kunyomi": "",
-            "onyomi": "センソウ",
-            "english": "war"
-        },
-        {
-            "id": 631,
-            "kanji": "決定",
-            "kunyomi": "",
-            "onyomi": "ケッテイ",
-            "english": "decision"
-        },
-        {
-            "id": 632,
-            "kanji": "法律",
-            "kunyomi": "",
-            "onyomi": "ホウリツ",
-            "english": "law"
-        },
-        {
-            "id": 633,
-            "kanji": "機関",
-            "kunyomi": "",
-            "onyomi": "キカン",
-            "english": "institution"
-        },
-        {
-            "id": 634,
-            "kanji": "対象",
-            "kunyomi": "",
-            "onyomi": "タイショウ",
-            "english": "target"
-        },
-        {
-            "id": 635,
-            "kanji": "現実",
-            "kunyomi": "",
-            "onyomi": "ゲンジツ",
-            "english": "reality"
-        },
-        {
-            "id": 636,
-            "kanji": "対策",
-            "kunyomi": "",
-            "onyomi": "タイサク",
-            "english": "countermeasure"
-        },
-        {
-            "id": 637,
-            "kanji": "作業",
-            "kunyomi": "",
-            "onyomi": "サギョウ",
-            "english": "task"
-        },
-        {
-            "id": 638,
-            "kanji": "価値",
-            "kunyomi": "",
-            "onyomi": "カチ",
-            "english": "value"
-        },
-        {
-            "id": 639,
-            "kanji": "大臣",
-            "kunyomi": "",
-            "onyomi": "ダイジン",
-            "english": "minister"
-        },
-        {
-            "id": 640,
-            "kanji": "国家",
-            "kunyomi": "",
-            "onyomi": "コッカ",
-            "english": "nation"
-        },
-        {
-            "id": 641,
-            "kanji": "試合",
-            "kunyomi": "しあい",
-            "onyomi": "",
-            "english": "match"
-        },
-        {
-            "id": 642,
-            "kanji": "会議",
-            "kunyomi": "",
-            "onyomi": "カイギ",
-            "english": "meeting"
-        },
-        {
-            "id": 643,
-            "kanji": "指摘",
-            "kunyomi": "",
-            "onyomi": "シテキ",
-            "english": "indication"
-        },
-        {
-            "id": 644,
-            "kanji": "製品",
-            "kunyomi": "",
-            "onyomi": "セイヒン",
-            "english": "product"
-        },
-        {
-            "id": 645,
-            "kanji": "変化",
-            "kunyomi": "",
-            "onyomi": "ヘンカ",
-            "english": "change"
-        },
-        {
-            "id": 646,
-            "kanji": "結局",
-            "kunyomi": "",
-            "onyomi": "ケッキョク",
-            "english": "ultimately"
-        },
-        {
-            "id": 647,
-            "kanji": "消費",
-            "kunyomi": "",
-            "onyomi": "ショウヒ",
-            "english": "consumption"
-        },
-        {
-            "id": 648,
-            "kanji": "保険",
-            "kunyomi": "",
-            "onyomi": "ホケン",
-            "english": "insurance"
-        },
-        {
-            "id": 649,
-            "kanji": "具体",
-            "kunyomi": "",
-            "onyomi": "グタイ",
-            "english": "concreteness"
-        },
-        {
-            "id": 650,
-            "kanji": "人生",
-            "kunyomi": "",
-            "onyomi": "ジンセイ",
-            "english": "lifetime"
-        },
-        {
-            "id": 651,
-            "kanji": "表示",
-            "kunyomi": "",
-            "onyomi": "ヒョウジ",
-            "english": "display"
-        },
-        {
-            "id": 652,
-            "kanji": "精神",
-            "kunyomi": "",
-            "onyomi": "セイシン",
-            "english": "spirit"
-        },
-        {
-            "id": 653,
-            "kanji": "過去",
-            "kunyomi": "",
-            "onyomi": "カコ",
-            "english": "past"
-        },
-        {
-            "id": 654,
-            "kanji": "我々",
-            "kunyomi": "われわれ",
-            "onyomi": "",
-            "english": "we"
-        },
-        {
-            "id": 655,
-            "kanji": "能力",
-            "kunyomi": "",
-            "onyomi": "ノウリョク",
-            "english": "ability"
-        },
-        {
-            "id": 656,
-            "kanji": "指導",
-            "kunyomi": "",
-            "onyomi": "シドウ",
-            "english": "guidance"
-        },
-        {
-            "id": 657,
-            "kanji": "更新",
-            "kunyomi": "",
-            "onyomi": "コウシン",
-            "english": "update"
-        },
-        {
-            "id": 658,
-            "kanji": "公開",
-            "kunyomi": "",
-            "onyomi": "コウカイ",
-            "english": "disclosure"
-        },
-        {
-            "id": 659,
-            "kanji": "担当",
-            "kunyomi": "",
-            "onyomi": "タントウ",
-            "english": "responsibility"
-        },
-        {
-            "id": 660,
-            "kanji": "旅行",
-            "kunyomi": "",
-            "onyomi": "リョコウ",
-            "english": "travel"
-        },
-        {
-            "id": 661,
-            "kanji": "大切",
-            "kunyomi": "たいせつ",
-            "onyomi": "",
-            "english": "important"
-        },
-        {
-            "id": 662,
-            "kanji": "行政",
-            "kunyomi": "",
-            "onyomi": "ギョウセイ",
-            "english": "administration"
-        },
-        {
-            "id": 663,
-            "kanji": "安全",
-            "kunyomi": "",
-            "onyomi": "アンゼン",
-            "english": "safety"
-        },
-        {
-            "id": 664,
-            "kanji": "外国",
-            "kunyomi": "",
-            "onyomi": "ガイコク",
-            "english": "abroad"
-        },
-        {
-            "id": 665,
-            "kanji": "資料",
-            "kunyomi": "",
-            "onyomi": "シリョウ",
-            "english": "materials"
-        },
-        {
-            "id": 666,
-            "kanji": "行為",
-            "kunyomi": "",
-            "onyomi": "コウイ",
-            "english": "act"
-        },
-        {
-            "id": 667,
-            "kanji": "登録",
-            "kunyomi": "",
-            "onyomi": "トウロク",
-            "english": "registration"
-        },
-        {
-            "id": 668,
-            "kanji": "設定",
-            "kunyomi": "",
-            "onyomi": "セッテイ",
-            "english": "setting"
-        },
-        {
-            "id": 669,
-            "kanji": "成功",
-            "kunyomi": "",
-            "onyomi": "セイコウ",
-            "english": "success"
-        },
-        {
-            "id": 670,
-            "kanji": "努力",
-            "kunyomi": "",
-            "onyomi": "ドリョク",
-            "english": "effort"
-        },
-        {
-            "id": 671,
-            "kanji": "団体",
-            "kunyomi": "",
-            "onyomi": "ダンタイ",
-            "english": "group"
-        },
-        {
-            "id": 672,
-            "kanji": "支援",
-            "kunyomi": "",
-            "onyomi": "シエン",
-            "english": "support"
-        },
-        {
-            "id": 673,
-            "kanji": "自己",
-            "kunyomi": "",
-            "onyomi": "ジコ",
-            "english": "self"
-        },
-        {
-            "id": 674,
-            "kanji": "年度",
-            "kunyomi": "",
-            "onyomi": "ネンド",
-            "english": "fiscal year"
-        },
-        {
-            "id": 675,
-            "kanji": "運動",
-            "kunyomi": "",
-            "onyomi": "ウンドウ",
-            "english": "exercise"
-        },
-        {
-            "id": 676,
-            "kanji": "構造",
-            "kunyomi": "",
-            "onyomi": "コウゾウ",
-            "english": "structure"
-        },
-        {
-            "id": 677,
-            "kanji": "特別",
-            "kunyomi": "",
-            "onyomi": "トクベツ",
-            "english": "special"
-        },
-        {
-            "id": 678,
-            "kanji": "解決",
-            "kunyomi": "",
-            "onyomi": "カイケツ",
-            "english": "resolution"
-        },
-        {
-            "id": 679,
-            "kanji": "完全",
-            "kunyomi": "",
-            "onyomi": "カンゼン",
-            "english": "completeness"
-        },
-        {
-            "id": 680,
-            "kanji": "男性",
-            "kunyomi": "",
-            "onyomi": "ダンセイ",
-            "english": "man"
-        },
-        {
-            "id": 681,
-            "kanji": "結構",
-            "kunyomi": "",
-            "onyomi": "ケッコウ",
-            "english": "fine"
-        },
-        {
-            "id": 682,
-            "kanji": "産業",
-            "kunyomi": "",
-            "onyomi": "サンギョウ",
-            "english": "industry"
-        },
-        {
-            "id": 683,
-            "kanji": "人気",
-            "kunyomi": "",
-            "onyomi": "ニンキ",
-            "english": "popularity"
-        },
-        {
-            "id": 684,
-            "kanji": "最終",
-            "kunyomi": "",
-            "onyomi": "サイシュウ",
-            "english": "final"
-        },
-        {
-            "id": 685,
-            "kanji": "保護",
-            "kunyomi": "",
-            "onyomi": "ホゴ",
-            "english": "protection"
-        },
-        {
-            "id": 686,
-            "kanji": "開催",
-            "kunyomi": "",
-            "onyomi": "カイサイ",
-            "english": "hosting"
-        },
-        {
-            "id": 687,
-            "kanji": "方向",
-            "kunyomi": "",
-            "onyomi": "ホウコウ",
-            "english": "direction"
-        },
-        {
-            "id": 688,
-            "kanji": "改革",
-            "kunyomi": "",
-            "onyomi": "カイカク",
-            "english": "reform"
-        },
-        {
-            "id": 689,
-            "kanji": "検索",
-            "kunyomi": "",
-            "onyomi": "ケンサク",
-            "english": "search"
-        },
-        {
-            "id": 690,
-            "kanji": "健康",
-            "kunyomi": "",
-            "onyomi": "ケンコウ",
-            "english": "health"
-        },
-        {
-            "id": 691,
-            "kanji": "障害",
-            "kunyomi": "",
-            "onyomi": "ショウガイ",
-            "english": "obstacle"
-        },
-        {
-            "id": 692,
-            "kanji": "協力",
-            "kunyomi": "",
-            "onyomi": "キョウリョク",
-            "english": "cooperation"
-        },
-        {
-            "id": 693,
-            "kanji": "時期",
-            "kunyomi": "",
-            "onyomi": "ジキ",
-            "english": "period"
-        },
-        {
-            "id": 694,
-            "kanji": "料理",
-            "kunyomi": "",
-            "onyomi": "リョウリ",
-            "english": "cooking"
-        },
-        {
-            "id": 695,
-            "kanji": "医療",
-            "kunyomi": "",
-            "onyomi": "イリョウ",
-            "english": "healthcare"
-        },
-        {
-            "id": 696,
-            "kanji": "金融",
-            "kunyomi": "",
-            "onyomi": "キンユウ",
-            "english": "finance"
-        },
-        {
-            "id": 697,
-            "kanji": "試験",
-            "kunyomi": "",
-            "onyomi": "シケン",
-            "english": "exam"
-        },
-        {
-            "id": 698,
-            "kanji": "立場",
-            "kunyomi": "たちば",
-            "onyomi": "",
-            "english": "standpoint"
-        },
-        {
-            "id": 699,
-            "kanji": "契約",
-            "kunyomi": "",
-            "onyomi": "ケイヤク",
-            "english": "contract"
-        },
-        {
-            "id": 700,
-            "kanji": "条件",
-            "kunyomi": "",
-            "onyomi": "ジョウケン",
-            "english": "condition"
-        },
-        {
-            "id": 701,
-            "kanji": "放送",
-            "kunyomi": "",
-            "onyomi": "ホウソウ",
-            "english": "broadcast"
-        },
-        {
-            "id": 702,
-            "kanji": "全国",
-            "kunyomi": "",
-            "onyomi": "ゼンコク",
-            "english": "nationwide"
-        },
-        {
-            "id": 703,
-            "kanji": "作成",
-            "kunyomi": "",
-            "onyomi": "サクセイ",
-            "english": "creation"
-        },
-        {
-            "id": 704,
-            "kanji": "成長",
-            "kunyomi": "",
-            "onyomi": "セイチョウ",
-            "english": "growth"
-        },
-        {
-            "id": 705,
-            "kanji": "施設",
-            "kunyomi": "",
-            "onyomi": "シセツ",
-            "english": "facility"
-        },
-        {
-            "id": 706,
-            "kanji": "登場",
-            "kunyomi": "",
-            "onyomi": "トウジョウ",
-            "english": "appearance"
-        },
-        {
-            "id": 707,
-            "kanji": "知識",
-            "kunyomi": "",
-            "onyomi": "チシキ",
-            "english": "knowledge"
-        },
-        {
-            "id": 708,
-            "kanji": "携帯",
-            "kunyomi": "",
-            "onyomi": "ケイタイ",
-            "english": "mobile phone"
-        },
-        {
-            "id": 709,
-            "kanji": "実現",
-            "kunyomi": "",
-            "onyomi": "ジツゲン",
-            "english": "realization"
-        },
-        {
-            "id": 710,
-            "kanji": "友人",
-            "kunyomi": "",
-            "onyomi": "ユウジン",
-            "english": "friend"
-        },
-        {
-            "id": 711,
-            "kanji": "海外",
-            "kunyomi": "",
-            "onyomi": "カイガイ",
-            "english": "overseas"
-        },
-        {
-            "id": 712,
-            "kanji": "原因",
-            "kunyomi": "",
-            "onyomi": "ゲンイン",
-            "english": "cause"
-        },
-        {
-            "id": 713,
-            "kanji": "実施",
-            "kunyomi": "",
-            "onyomi": "ジッシ",
-            "english": "implementation"
-        },
-        {
-            "id": 714,
-            "kanji": "認識",
-            "kunyomi": "",
-            "onyomi": "ニンシキ",
-            "english": "recognition"
-        },
-        {
-            "id": 715,
-            "kanji": "段階",
-            "kunyomi": "",
-            "onyomi": "ダンカイ",
-            "english": "stage"
-        },
-        {
-            "id": 716,
-            "kanji": "発生",
-            "kunyomi": "",
-            "onyomi": "ハッセイ",
-            "english": "occurrence"
-        },
-        {
-            "id": 717,
-            "kanji": "反対",
-            "kunyomi": "",
-            "onyomi": "ハンタイ",
-            "english": "opposition"
-        },
-        {
-            "id": 718,
-            "kanji": "期間",
-            "kunyomi": "",
-            "onyomi": "キカン",
-            "english": "duration"
-        },
-        {
-            "id": 719,
-            "kanji": "主張",
-            "kunyomi": "",
-            "onyomi": "シュチョウ",
-            "english": "assertion"
-        },
-        {
-            "id": 720,
-            "kanji": "変更",
-            "kunyomi": "",
-            "onyomi": "ヘンコウ",
-            "english": "modification"
-        },
-        {
-            "id": 721,
-            "kanji": "番組",
-            "kunyomi": "ばんぐみ",
-            "onyomi": "",
-            "english": "program"
-        },
-        {
-            "id": 722,
-            "kanji": "今度",
-            "kunyomi": "",
-            "onyomi": "コンド",
-            "english": "next time"
-        },
-        {
-            "id": 723,
-            "kanji": "準備",
-            "kunyomi": "",
-            "onyomi": "ジュンビ",
-            "english": "preparation"
-        },
-        {
-            "id": 724,
-            "kanji": "処理",
-            "kunyomi": "",
-            "onyomi": "ショリ",
-            "english": "processing"
-        },
-        {
-            "id": 725,
-            "kanji": "絶対",
-            "kunyomi": "",
-            "onyomi": "ゼッタイ",
-            "english": "absolutely"
-        },
-        {
-            "id": 726,
-            "kanji": "結婚",
-            "kunyomi": "",
-            "onyomi": "ケッコン",
-            "english": "marriage"
-        },
-        {
-            "id": 727,
-            "kanji": "社長",
-            "kunyomi": "",
-            "onyomi": "シャチョウ",
-            "english": "president"
-        },
-        {
-            "id": 728,
-            "kanji": "体験",
-            "kunyomi": "",
-            "onyomi": "タイケン",
-            "english": "experience"
-        },
-        {
-            "id": 729,
-            "kanji": "基準",
-            "kunyomi": "",
-            "onyomi": "キジュン",
-            "english": "standard"
-        },
-        {
-            "id": 730,
-            "kanji": "発言",
-            "kunyomi": "",
-            "onyomi": "ハツゲン",
-            "english": "remark"
-        },
-        {
-            "id": 731,
-            "kanji": "都市",
-            "kunyomi": "",
-            "onyomi": "トシ",
-            "english": "city"
-        },
-        {
-            "id": 732,
-            "kanji": "機会",
-            "kunyomi": "",
-            "onyomi": "キカイ",
-            "english": "opportunity"
-        },
-        {
-            "id": 733,
-            "kanji": "展開",
-            "kunyomi": "",
-            "onyomi": "テンカイ",
-            "english": "development"
-        },
-        {
-            "id": 734,
-            "kanji": "授業",
-            "kunyomi": "",
-            "onyomi": "ジュギョウ",
-            "english": "lesson"
-        },
-        {
-            "id": 735,
-            "kanji": "自体",
-            "kunyomi": "",
-            "onyomi": "ジタイ",
-            "english": "itself"
-        },
-        {
-            "id": 736,
-            "kanji": "興味",
-            "kunyomi": "",
-            "onyomi": "キョウミ",
-            "english": "interest"
-        },
-        {
-            "id": 737,
-            "kanji": "掲載",
-            "kunyomi": "",
-            "onyomi": "ケイサイ",
-            "english": "publication"
-        },
-        {
-            "id": 738,
-            "kanji": "編集",
-            "kunyomi": "",
-            "onyomi": "ヘンシュウ",
-            "english": "editing"
-        },
-        {
-            "id": 739,
-            "kanji": "選択",
-            "kunyomi": "",
-            "onyomi": "センタク",
-            "english": "choice"
-        },
-        {
-            "id": 740,
-            "kanji": "週間",
-            "kunyomi": "",
-            "onyomi": "シュウカン",
-            "english": "week span"
-        },
-        {
-            "id": 741,
-            "kanji": "負担",
-            "kunyomi": "",
-            "onyomi": "フタン",
-            "english": "burden"
-        },
-        {
-            "id": 742,
-            "kanji": "文字",
-            "kunyomi": "",
-            "onyomi": "モジ",
-            "english": "character"
-        },
-        {
-            "id": 743,
-            "kanji": "最大",
-            "kunyomi": "",
-            "onyomi": "サイダイ",
-            "english": "maximum"
-        },
-        {
-            "id": 744,
-            "kanji": "無料",
-            "kunyomi": "",
-            "onyomi": "ムリョウ",
-            "english": "free"
-        },
-        {
-            "id": 745,
-            "kanji": "相談",
-            "kunyomi": "",
-            "onyomi": "ソウダン",
-            "english": "consultation"
-        },
-        {
-            "id": 746,
-            "kanji": "注意",
-            "kunyomi": "",
-            "onyomi": "チュウイ",
-            "english": "caution"
-        },
-        {
-            "id": 747,
-            "kanji": "全部",
-            "kunyomi": "",
-            "onyomi": "ゼンブ",
-            "english": "everything"
-        },
-        {
-            "id": 748,
-            "kanji": "開始",
-            "kunyomi": "",
-            "onyomi": "カイシ",
-            "english": "start"
-        },
-        {
-            "id": 749,
-            "kanji": "分析",
-            "kunyomi": "",
-            "onyomi": "ブンセキ",
-            "english": "analysis"
-        },
-        {
-            "id": 750,
-            "kanji": "詳細",
-            "kunyomi": "",
-            "onyomi": "ショウサイ",
-            "english": "details"
-        },
-        {
-            "id": 751,
-            "kanji": "将来",
-            "kunyomi": "",
-            "onyomi": "ショウライ",
-            "english": "future"
-        },
-        {
-            "id": 752,
-            "kanji": "予算",
-            "kunyomi": "",
-            "onyomi": "ヨサン",
-            "english": "budget"
-        },
-        {
-            "id": 753,
-            "kanji": "目標",
-            "kunyomi": "",
-            "onyomi": "モクヒョウ",
-            "english": "goal"
-        },
-        {
-            "id": 754,
-            "kanji": "通信",
-            "kunyomi": "",
-            "onyomi": "ツウシン",
-            "english": "communication"
-        },
-        {
-            "id": 755,
-            "kanji": "分野",
-            "kunyomi": "",
-            "onyomi": "ブンヤ",
-            "english": "field"
-        },
-        {
-            "id": 756,
-            "kanji": "国内",
-            "kunyomi": "",
-            "onyomi": "コクナイ",
-            "english": "domestic"
-        },
-        {
-            "id": 757,
-            "kanji": "時刻",
-            "kunyomi": "",
-            "onyomi": "ジコク",
-            "english": "time"
-        },
-        {
-            "id": 758,
-            "kanji": "発見",
-            "kunyomi": "",
-            "onyomi": "ハッケン",
-            "english": "discovery"
-        },
-        {
-            "id": 759,
-            "kanji": "最高",
-            "kunyomi": "",
-            "onyomi": "サイコウ",
-            "english": "highest"
-        },
-        {
-            "id": 760,
-            "kanji": "利益",
-            "kunyomi": "",
-            "onyomi": "リエキ",
-            "english": "profit"
-        },
-        {
-            "id": 761,
-            "kanji": "終了",
-            "kunyomi": "",
-            "onyomi": "シュウリョウ",
-            "english": "completion"
-        },
-        {
-            "id": 762,
-            "kanji": "事務",
-            "kunyomi": "",
-            "onyomi": "ジム",
-            "english": "administration"
-        },
-        {
-            "id": 763,
-            "kanji": "出版",
-            "kunyomi": "",
-            "onyomi": "シュッパン",
-            "english": "publishing"
-        },
-        {
-            "id": 764,
-            "kanji": "連絡",
-            "kunyomi": "",
-            "onyomi": "レンラク",
-            "english": "contact"
-        },
-        {
-            "id": 765,
-            "kanji": "大会",
-            "kunyomi": "",
-            "onyomi": "タイカイ",
-            "english": "tournament"
-        },
-        {
-            "id": 766,
-            "kanji": "練習",
-            "kunyomi": "",
-            "onyomi": "レンシュウ",
-            "english": "practice"
-        },
-        {
-            "id": 767,
-            "kanji": "様々",
-            "kunyomi": "さまざま",
-            "onyomi": "",
-            "english": "various"
-        },
-        {
-            "id": 768,
-            "kanji": "同様",
-            "kunyomi": "",
-            "onyomi": "ドウヨウ",
-            "english": "similar"
-        },
-        {
-            "id": 769,
-            "kanji": "共通",
-            "kunyomi": "",
-            "onyomi": "キョウツウ",
-            "english": "common"
-        },
-        {
-            "id": 770,
-            "kanji": "現代",
-            "kunyomi": "",
-            "onyomi": "ゲンダイ",
-            "english": "modernity"
-        },
-        {
-            "id": 771,
-            "kanji": "被害",
-            "kunyomi": "",
-            "onyomi": "ヒガイ",
-            "english": "damage"
-        },
-        {
-            "id": 772,
-            "kanji": "住宅",
-            "kunyomi": "",
-            "onyomi": "ジュウタク",
-            "english": "housing"
-        },
-        {
-            "id": 773,
-            "kanji": "選挙",
-            "kunyomi": "",
-            "onyomi": "センキョ",
-            "english": "election"
-        },
-        {
-            "id": 774,
-            "kanji": "大事",
-            "kunyomi": "",
-            "onyomi": "ダイジ",
-            "english": "importance"
-        },
-        {
-            "id": 775,
-            "kanji": "批判",
-            "kunyomi": "",
-            "onyomi": "ヒハン",
-            "english": "criticism"
-        },
-        {
-            "id": 776,
-            "kanji": "報道",
-            "kunyomi": "",
-            "onyomi": "ホウドウ",
-            "english": "reporting"
-        },
-        {
-            "id": 777,
-            "kanji": "心配",
-            "kunyomi": "",
-            "onyomi": "シンパイ",
-            "english": "worry"
-        },
-        {
-            "id": 778,
-            "kanji": "残念",
-            "kunyomi": "",
-            "onyomi": "ザンネン",
-            "english": "regret"
-        },
-        {
-            "id": 779,
-            "kanji": "業界",
-            "kunyomi": "",
-            "onyomi": "ギョウカイ",
-            "english": "industry"
-        },
-        {
-            "id": 780,
-            "kanji": "相当",
-            "kunyomi": "",
-            "onyomi": "ソウトウ",
-            "english": "considerable"
-        },
-        {
-            "id": 781,
-            "kanji": "議員",
-            "kunyomi": "",
-            "onyomi": "ギイン",
-            "english": "legislator"
-        },
-        {
-            "id": 782,
-            "kanji": "業務",
-            "kunyomi": "",
-            "onyomi": "ギョウム",
-            "english": "duties"
-        },
-        {
-            "id": 783,
-            "kanji": "攻撃",
-            "kunyomi": "",
-            "onyomi": "コウゲキ",
-            "english": "attack"
-        },
-        {
-            "id": 784,
-            "kanji": "世紀",
-            "kunyomi": "",
-            "onyomi": "セイキ",
-            "english": "century"
-        },
-        {
-            "id": 785,
-            "kanji": "演奏",
-            "kunyomi": "",
-            "onyomi": "エンソウ",
-            "english": "performance"
-        },
-        {
-            "id": 786,
-            "kanji": "家庭",
-            "kunyomi": "",
-            "onyomi": "カテイ",
-            "english": "household"
-        },
-        {
-            "id": 787,
-            "kanji": "構成",
-            "kunyomi": "",
-            "onyomi": "コウセイ",
-            "english": "composition"
-        },
-        {
-            "id": 788,
-            "kanji": "取引",
-            "kunyomi": "とりひき",
-            "onyomi": "",
-            "english": "transaction"
-        },
-        {
-            "id": 789,
-            "kanji": "市民",
-            "kunyomi": "",
-            "onyomi": "シミン",
-            "english": "citizen"
-        },
-        {
-            "id": 790,
-            "kanji": "資金",
-            "kunyomi": "",
-            "onyomi": "シキン",
-            "english": "funds"
-        },
-        {
-            "id": 791,
-            "kanji": "運営",
-            "kunyomi": "",
-            "onyomi": "ウンエイ",
-            "english": "operation"
-        },
-        {
-            "id": 792,
-            "kanji": "導入",
-            "kunyomi": "",
-            "onyomi": "ドウニュウ",
-            "english": "introduction"
-        },
-        {
-            "id": 793,
-            "kanji": "予想",
-            "kunyomi": "",
-            "onyomi": "ヨソウ",
-            "english": "prediction"
-        },
-        {
-            "id": 794,
-            "kanji": "発売",
-            "kunyomi": "",
-            "onyomi": "ハツバイ",
-            "english": "release"
-        },
-        {
-            "id": 795,
-            "kanji": "人数",
-            "kunyomi": "",
-            "onyomi": "ニンズウ",
-            "english": "headcount"
-        },
-        {
-            "id": 796,
-            "kanji": "回数",
-            "kunyomi": "",
-            "onyomi": "カイスウ",
-            "english": "frequency"
-        },
-        {
-            "id": 797,
-            "kanji": "木曜日",
-            "kunyomi": "もくようび",
-            "onyomi": "",
-            "english": "Thursday"
-        },
-        {
-            "id": 798,
-            "kanji": "水曜日",
-            "kunyomi": "すいようび",
-            "onyomi": "",
-            "english": "Wednesday"
-        },
-        {
-            "id": 799,
-            "kanji": "曜日",
-            "kunyomi": "",
-            "onyomi": "ヨウビ",
-            "english": "weekday"
-        },
-        {
-            "id": 800,
-            "kanji": "枚数",
-            "kunyomi": "",
-            "onyomi": "マイスウ",
-            "english": "sheet count"
+            "kanji": "調子が悪い",
+            "reading": "ちょうしがわるい",
+            "english": "feel unwell",
+            "appearance": 0
         }
     ]
 }
