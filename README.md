@@ -1,18 +1,20 @@
 # Kanji-lockscreen-widget
-A widget that tests you kanji readings using anki-style flashcards. Refreshs automatically every hour with 2 styles of home screen and lockscreen respectively
-
-each phrases has 3 states:
-1: Kanji only
-2: kanji, its reading and english meaning, plus feedback button
-3: final state display kanji, reading and meaning
+A widget that tests you kanji readings using anki-style flashcards. Refreshs automatically every hour with 2 styles for home screen and lockscreen respectively
 
 
-feedback button changes the familiarity rank of each kanji, adjusting its appearance frequency
+Each phrase has 3 states:
+1. Kanji only
+2. kanji, its reading and english meaning, plus feedback button
+3. final state displaying kanji, reading and meaning
+<br>
+
+New kanji selection: RNG chooses familiarity rank. then random kanji within that rank is chosen.  
+Feedback button changes the familiarity rank of each kanji, adjusting its appearance frequency
+
+ 
+---
 
 
-
-
-Images:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/47f2f690-870d-4029-9492-499fcc686128" alt="homescreen 1" width="30%" />
   &nbsp;&nbsp;
