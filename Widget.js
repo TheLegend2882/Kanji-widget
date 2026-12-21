@@ -90,11 +90,12 @@ if (data.refresh < Date.now()) {
 
     //pick a new kanji and reset the state
     console.log("time to refresh")
+    const halfHour = 30 * 60 * 1000;
     data.state = 1
-    data.refresh = Date.now() + 30 * 60 * 1000,
+    data.refresh = (Math.floor(Date.now()/halfHour)*halfHour) + 30 * 60 * 1000,
     data.pos = randID 
 
-    console.log(kanjiList[randID].id,fullList[data.rank][data.pos].id)
+    // console.log(kanjiList[randID].id,fullList[data.rank][data.pos].id)
 
     data.id = kanjiList[randID].id
     data.kanji = kanjiList[randID].kanji
