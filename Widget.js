@@ -9,7 +9,6 @@
 //quirk: widget refreshes after every button press
 
 
-
 const writeData = {
     "state" : 1,
     "refresh" : Date.now()
@@ -23,6 +22,7 @@ const writeData = {
     const data = JSON.parse(fm.readString(path))
     console.log(data)
 // #endregion
+
 
 
 //concept: RNG multiplied by total valid weight (0 if empty), then each check compares against each weight
@@ -74,7 +74,6 @@ function randomRank(fullList) {
 }
 
 
-
 //check if the widget should be reset
 if (data.refresh < Date.now()) {
 
@@ -112,128 +111,94 @@ const english = data.english[0].toUpperCase() + data.english.slice(1)
 const appearance = data.appearance
 
 
-function displayKanji(kanji,vertstack,size) {
-    const kanjirow = vertstack.addStack()
-        kanjirow.addSpacer()
-        const kanjitext = kanjirow.addText(kanji) 
-            kanjitext.font = new Font("hiraginoSans-W6",size)
-            kanjitext.lineLimit = 1
-            kanjitext.minimumScaleFactor = 0.25
-            kanjitext.centerAlignText()
-        kanjirow.addSpacer()
+//helper function which is called by the other 3
+function displayText (content,vertstack, {font, lineLimit=1}) {
+    const row = vertstack.addStack()
+    row.addSpacer()
+    const text = row.addText(content)
+        text.font = font
+        text.lineLimit = lineLimit
+        text.minimumScaleFactor = 0.25
+        text.leftAlignText()
+    row.addSpacer()
+}
 
-    return kanjitext;
+function displayKanji(kanji,vertstack,size) {
+    displayText(kanji,vertstack, {
+        font: new Font("hiraginoSans-W6",size)
+    })
 }
 
 function displayEnglish(english,vertstack,size) {
-    const englishrow = vertstack.addStack()
-            englishrow.addSpacer()
-            const englishtext = englishrow.addText(english)
-                englishtext.font = Font.semiboldSystemFont(size)
-                englishtext.lineLimit = 0
-                englishtext.minimumScaleFactor = 0.25
-                englishtext.leftAlignText()
-            englishrow.addSpacer()
-
-    return englishtext;
+    displayText(english,vertstack, {
+        font: Font.semiboldSystemFont(size),
+        lineLimit: 0
+    })
 }
 
 function displayKana(kana,vertstack,size) {
-    const kanarow = vertstack.addStack()
-        kanarow.addSpacer()
-        const kanatext = kanarow.addText(kana)
-            kanatext.font = new Font("hiraginoSans-W4",size)
-            kanatext.lineLimit = 1
-            kanatext.minimumScaleFactor = 0.25
-            kanatext.leftAlignText()
-        kanarow.addSpacer()
-    
-    return kanatext;
+    displayText(kana,vertstack, {
+        font: new Font("hiraginoSans-W4",size)
+    })
 }
 
 
+
+//nextRankPos should only be 1/-1
+function changeKanjiRank(fullList, nextRankPos) {
+
+    //promote rank of kanji
+        const ranks = ["fresh","unfamiliar","normal","familiar"]
+        const rankCount = ["rank_4_count","rank_3_count","rank_2_count","rank_1_count"]
+        const currentRankPos = ranks.indexOf(data.rank) //returns position in array       
+        const listLength = fullList.info[rankCount[currentRankPos]]
+
+
+        //swap temp with last element to pop in O(1)
+        const temp = fullList[data.rank][data.pos]
+        fullList[data.rank][data.pos] = fullList[data.rank][listLength-1]
+
+        //pop last element without swapping temp in
+        fullList[data.rank].pop()
+        fullList.info[rankCount[currentRankPos]]--
+
+        //append temp to NEXT rank
+        fullList[ranks[currentRankPos+nextRankPos]].push(temp)
+        fullList.info[rankCount[currentRankPos+nextRankPos]]++
+
+        //update data rank and pos
+        data.rank = ranks[currentRankPos+nextRankPos]
+        data.pos = fullList[data.rank].length - 1
+
+}
 
 if (args.widgetAction?.id === "Reveal") {
     data.state = 2
     fm.writeString(path,JSON.stringify(data))
 }
 
-else if (args.widgetAction?.id === "Good") {
+else if (args.widgetAction?.id === "Good" || args.widgetAction?.id === "Bad") {
     data.state = 3
     
     //read the kanji json
     const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
-
-    //increment both insteances of appearance
+    
+    //increment both instances of appearance
     data.appearance = ++fullList[data.rank][data.pos].appearance
 
-    //promote rank of kanji
-    if (data.rank!="familiar") {
-        const ranks = ["fresh","unfamiliar","normal","familiar"]
-        const rankCount = ["rank_4_count","rank_3_count","rank_2_count","rank_1_count"]
-        const currentRankPos = ranks.indexOf(data.rank) //returns position in array       
-        const listLength = fullList.info[rankCount[currentRankPos]]
+
+    if (args.widgetAction?.id === "Good" && data.rank!="familiar") {
         console.log("swapping and popping for promote")
-
-        //swap temp with last element to pop in O(1)
-        const temp = fullList[data.rank][data.pos]
-        fullList[data.rank][data.pos] = fullList[data.rank][listLength-1]
-
-        //pop last element without swapping temp in
-        fullList[data.rank].pop()
-        fullList.info[rankCount[currentRankPos]]--
-
-        //append temp to next rank
-        fullList[ranks[currentRankPos+1]].push(temp)
-        fullList.info[rankCount[currentRankPos+1]]++
-
-        //update data rank and pos
-        data.rank = ranks[currentRankPos+1]
-        data.pos = fullList[data.rank].length - 1
+        changeKanjiRank(fullList,1)
     }
-
-    fm.writeString(path,JSON.stringify(data))
-    fm.writeString(fm.joinPath(fm.documentsDirectory(),"kanji.json"),JSON.stringify(fullList))
-}
-
-else if (args.widgetAction?.id === "Bad") {
-    data.state = 3
-
-    //read the kanji json
-    const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
-
-    //increment both insteances of appearance
-    data.appearance = ++fullList[data.rank][data.pos].appearance
-
-    //demote rank of kanji
-    if (data.rank!="fresh") {
-        const ranks = ["fresh","unfamiliar","normal","familiar"]
-        const rankCount = ["rank_4_count","rank_3_count","rank_2_count","rank_1_count"]
-        const currentRankPos = ranks.indexOf(data.rank) //returns position in array       
-        const listLength = fullList.info[rankCount[currentRankPos]]
+    else if (args.widgetAction?.id === "Bad" && data.rank!="fresh") {
         console.log("swapping and popping for demote")
-
-        //swap temp with last element to pop in O(1)
-        const temp = fullList[data.rank][data.pos]
-        fullList[data.rank][data.pos] = fullList[data.rank][listLength-1]
-
-        //pop last element without swapping temp in
-        fullList[data.rank].pop()
-        fullList.info[rankCount[currentRankPos]]--
-
-        //append temp to PREV rank
-        fullList[ranks[currentRankPos-1]].push(temp)
-        fullList.info[rankCount[currentRankPos-1]]++
-
-        //update data rank and pos
-        data.rank = ranks[currentRankPos-1]
-        data.pos = fullList[data.rank].length - 1
+        changeKanjiRank(fullList,-1)
     }
-
+    
     fm.writeString(path,JSON.stringify(data))
     fm.writeString(fm.joinPath(fm.documentsDirectory(),"kanji.json"),JSON.stringify(fullList))
 }
-
 
 
 const widget = new ListWidget();
