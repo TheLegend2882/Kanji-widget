@@ -12,14 +12,7 @@
 
 const writeData = {
     "state" : 1,
-    "refresh" : Date.now() - 60 * 60 * 1000,
-    "rank" : "fresh",
-    "pos" : 1,
-
-    "id": 1,
-    "kanji" : "海",
-    "reading" : "うみ,カイ",
-    "english" : "Ocean"
+    "refresh" : Date.now()
 }
 
 // #region import files 
@@ -32,39 +25,52 @@ const writeData = {
 // #endregion
 
 
-//temporary RNG for weighted selection, NEED TO ACCOUNT FOR EMPTY
-//rolls every refresh, but should only be effective when new kanji is selected
-
-function randomRank() {
-    const weight = Math.random()
+//concept: RNG multiplied by total valid weight (0 if empty), then each check compares against each weight
+function randomRank(fullList) {
+    
     let listLength, kanjiList
+    let rankWeights = [1,2,3,4]
+    
+    if (fullList.info.rank_1_count == 0) {
+        rankWeights[0] = 0 }
+    if (fullList.info.rank_2_count == 0) {
+        rankWeights[1] = 0 }
+    if (fullList.info.rank_3_count == 0) {
+        rankWeights[2] = 0 }
+    if (fullList.info.rank_4_count == 0) {
+        rankWeights[3] = 0 }
 
-    if (weight <= 0.4) {
+    let weight = Math.random() *  (rankWeights.reduce((acc,x) => acc+x, 0))
+    console.log(rankWeights)
+    console.log(weight)
+
+
+    if (weight < rankWeights[3]) {
         console.log("fresh tier")
         kanjiList = fullList.fresh
         listLength = fullList.info.rank_4_count
         data.rank = "fresh"
     }
-    else if (weight <= 0.7) {
+    else if ((weight -= rankWeights[3]) < rankWeights[2]) { //subtract fresh weight and recheck
         console.log("unfamiliar tier")
         kanjiList = fullList.unfamiliar
         listLength = fullList.info.rank_3_count
         data.rank = "unfamiliar"
     }
-    else if (weight <= 0.9) {
+    else if ((weight -= rankWeights[2]) < rankWeights[1]) { //subtract unfamiliar weight and recheck
         console.log("normal tier")
         kanjiList = fullList.normal
         listLength = fullList.info.rank_2_count
         data.rank = "normal"
     }
-    else if (weight <= 1.0) {
+    else if ((weight -= rankWeights[1]) < rankWeights[0]) { //subtract normal weight and recheck
         console.log("familiar tier")
         kanjiList = fullList.familiar
         listLength = fullList.info.rank_1_count
         data.rank = "familiar"
     }
 
-    return (listList,kanjiList)
+    return [listLength,kanjiList]
 }
 
 
@@ -76,8 +82,8 @@ if (data.refresh < Date.now()) {
     const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
 
     //select tier class
-    const listLength=500, kanjiList=fullList.fresh
-    // const (listLength,kanjiList) = randomRank()
+    // const listLength=500, kanjiList=fullList.fresh
+    const [listLength,kanjiList] = randomRank(fullList)
 
     //random kanji from selected rank list
     const randID = Math.floor(Math.random() * (listLength))
@@ -86,7 +92,7 @@ if (data.refresh < Date.now()) {
     //pick a new kanji and reset the state
     console.log("time to refresh")
     data.state = 1
-    data.refresh = Date.now() + 60 * 60 * 1000,
+    data.refresh = Date.now() + 30 * 60 * 1000,
     data.pos = randID 
 
     console.log(kanjiList[randID].id,fullList[data.rank][data.pos].id)
@@ -104,6 +110,7 @@ const kanji = data.kanji
 const kana = data.reading
 const english = data.english[0].toUpperCase() + data.english.slice(1)
 const appearance = data.appearance
+
 
 function displayKanji(kanji,vertstack,size) {
     const kanjirow = vertstack.addStack()
@@ -150,14 +157,15 @@ if (args.widgetAction?.id === "Reveal") {
     data.state = 2
     fm.writeString(path,JSON.stringify(data))
 }
+
 else if (args.widgetAction?.id === "Good") {
     data.state = 3
     
     //read the kanji json
     const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
 
-    //increment appearance
-    fullList[data.rank][data.pos].appearance++
+    //increment both insteances of appearance
+    data.appearance = ++fullList[data.rank][data.pos].appearance
 
     //promote rank of kanji
     if (data.rank!="familiar") {
@@ -194,8 +202,8 @@ else if (args.widgetAction?.id === "Bad") {
     //read the kanji json
     const fullList = JSON.parse(fm.readString(fm.joinPath(fm.documentsDirectory(),"kanji.json")))
 
-    //increment appearance
-    fullList[data.rank][data.pos].appearance++
+    //increment both insteances of appearance
+    data.appearance = ++fullList[data.rank][data.pos].appearance
 
     //demote rank of kanji
     if (data.rank!="fresh") {
